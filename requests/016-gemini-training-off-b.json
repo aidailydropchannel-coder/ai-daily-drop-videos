@@ -1,0 +1,30 @@
+{
+ "id": "016-gemini-training-off-b",
+ "items": [
+  {
+   "name": "s0_0",
+   "q": "woman smartphone smiling sunlight",
+   "kind": "video"
+  },
+  {
+   "name": "s0_2",
+   "q": "girl phone cafe daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "q": "woman thinking phone",
+   "kind": "video"
+  },
+  {
+   "name": "s3_1",
+   "q": "woman reading phone window",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "group friends smartphones park",
+   "kind": "video"
+  }
+ ]
+}

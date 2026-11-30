@@ -168,3 +168,16 @@
 - Engine test trick: stock clips for any old video can be re-downloaded from the GitHub release
   stock-<id>[-b]/<file>; a 1-scene script + 3 s silent vo_0.wav is enough for render.py preview frames.
 - The Sunday long-video task still does not exist and the nightly task is still Mon-Fri (owner action).
+
+## 2026-11-30 night run (video 016, Monday -> Tue 1 Dec)
+- Metricool: daily views (YTEV02) still filled only to 25 Nov (24 Nov 105, 25 Nov 95 - best days since week 1). New subs (YTEV01): 3 a day 23-26 Nov, 4 on 27 Nov (~25 total).
+- Very quiet consumer-AI window (26-30 Nov, US Thanksgiving week): no new free tool from a big brand. Muse-in-DMs (014) and Gemini Tasks (009) already done.
+  So the Tuesday "Free AI Tool #2" slot became a Gemini privacy tip (no series label - a setting is not a tool, and we do not stretch the series).
+  Free AI Tool #2 (promised in 015's description) moves to the next run that has a real free tool.
+- Video 016: Gemini's History vs AI-training split (Settings > Gemini History; chats kept ~2 months even with History off). you-can-now hook, brand word 1,
+  kicker "GEMINI · PRIVACY", bf_emma, 67 words at 1.15 = 23.5 s (first cut, 61 words, was 21.5 s: ~63-70 words is right for 22-25 s).
+- Unattended runs cannot fetch many sites (blog.google, 9to5google article pages, sammyfans: permission prompt times out / PROVENANCE_REQUIRED).
+  Only URLs that appeared in WebSearch results can be fetched; support.google.com worked. No official Google image could be read -> stock only.
+- Engine: a stat "value" + long suffix (" months") overflows the 1080 px width; keep suffixes short ("%", " GB") and move units into the label.
+  A 3-line CTA headline collides with the logo/follow pill: keep CTA headlines to 2 lines.
+- Stock robot: "light switch finger" = ghost hands, "calendar pages" = icon animation, "students laptop library" = anime, "woman reading phone window" = religious, "girl phone cafe daylight" = laptop desk. Bright, good: "woman smartphone smiling sunlight", "man looking phone office" (woman on stairs).

@@ -44,8 +44,7 @@
    ],
    "clips": [
     "s0_0.mp4@1",
-    "s0_1.mp4@1",
-    "s0_2.mp4@1"
+    "s1_1.mp4@1"
    ]
   },
   {
@@ -54,14 +53,14 @@
    "icon": "lock",
    "title": "One switch",
    "subtitle": "History and training together.",
-   "say": "Before, one switch did both jobs.",
+   "say": "Before, one switch did both. Save your history, and your chats could train the AI.",
    "footage": [
     "woman thinking phone",
     "man looking phone office"
    ],
    "clips": [
-    "s1_0.mp4@1",
-    "s1_1.mp4@1"
+    "s0_1.mp4@1",
+    "s0_2.mp4@1"
    ]
   },
   {
@@ -84,8 +83,8 @@
    "type": "stat",
    "kicker": "THE CATCH",
    "value": 2,
-   "suffix": " months",
-   "label": "chats still kept",
+   "suffix": "",
+   "label": "months: chats still kept",
    "note": "even with History off",
    "say": "The catch: even with History off, Google keeps chats for about two months.",
    "footage": [
@@ -94,7 +93,7 @@
    ],
    "clips": [
     "s3_0.mp4@1",
-    "s3_1.mp4@1"
+    "s2_1.mp4@4"
    ]
   },
   {
@@ -110,7 +109,7 @@
    ],
    "clips": [
     "s4_0.mp4@1",
-    "s4_1.mp4@1"
+    "s5_0.mp4@1"
    ]
   },
   {
@@ -118,17 +117,16 @@
    "kicker": "COMMENT BELOW",
    "headline": [
     "Will you",
-    "turn it",
-    "off?"
+    "opt out?"
    ],
-   "say": "Will you switch it off? Comment below, and follow AI Daily Drop.",
+   "say": "Will you opt out? Comment below, and follow AI Daily Drop.",
    "footage": [
     "woman laptop home",
     "man smiling smartphone"
    ],
    "clips": [
-    "s5_0.mp4@1",
-    "s5_1.mp4@1"
+    "s5_1.mp4@1",
+    "s0_0.mp4@5"
    ]
   }
  ],

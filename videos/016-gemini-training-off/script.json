@@ -1,0 +1,120 @@
+{
+ "id": "016-gemini-training-off",
+ "voice": "bf_emma",
+ "speed": 1.15,
+ "music": "singularity-the-grey-room-density-time",
+ "series": "",
+ "title": "Gemini Now Lets You Say No to AI Training 🔒",
+ "description": "Gemini now lets you keep your chat history and still stop Google from using your chats to train its AI. The old Keep Activity switch did both jobs; now History and training are separate settings under Settings > Gemini History. The catch: even with History off, Google keeps your chats with your account for about two months. Rolling out worldwide in the Gemini app over the coming weeks; work and school accounts are set by their admin.\nFull AI news every Sunday: AI News This Week on our channel.\n\nWill you switch AI training off? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for a new AI tip every week.\n\nSource: Google, Gemini Apps Help \"Manage & delete your Gemini Apps activity\" (Gemini History) + Android Central, \"You can now keep your Gemini history without feeding Google's training pipeline\" (November 17, 2026); Android Authority; Digital Trends\n\n#AItools #AInews #Shorts #Gemini #Privacy",
+ "tags": [
+  "Gemini",
+  "Gemini privacy",
+  "Gemini AI training",
+  "Gemini history",
+  "turn off AI training",
+  "Google Gemini",
+  "AI privacy",
+  "Gemini settings",
+  "AI tips",
+  "AI news",
+  "free AI tools"
+ ],
+ "sources": [
+  "https://support.google.com/gemini/answer/13278892?hl=en",
+  "https://www.androidcentral.com/apps-software/ai/you-can-now-keep-your-gemini-history-without-feeding-googles-training-pipeline",
+  "https://www.androidauthority.com/gemini-new-chat-history-settings-3736303/",
+  "https://www.digitaltrends.com/computing/gemini-users-can-finally-save-their-ai-chats-without-letting-google-use-them-for-training-but-theres-a-catch/",
+  "https://notebookcheck.net/Gemini-separates-history-from-AI-training-but-keeps-chats-longer.1452356.0.html"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "GEMINI · PRIVACY",
+   "headline": [
+    "Keep chats",
+    "but say NO",
+    "to training"
+   ],
+   "accent_line": 1,
+   "say": "Gemini now lets you keep your chats, but stop Google training AI on them.",
+   "footage": [
+    "woman smiling phone daylight",
+    "hand holding smartphone",
+    "young woman texting outdoors"
+   ]
+  },
+  {
+   "type": "feature",
+   "kicker": "BEFORE",
+   "icon": "lock",
+   "title": "One switch",
+   "subtitle": "History and training together.",
+   "say": "Before, one switch did both jobs.",
+   "footage": [
+    "light switch finger",
+    "man looking phone office"
+   ]
+  },
+  {
+   "type": "feature",
+   "kicker": "NOW · 2 SETTINGS",
+   "icon": "shield",
+   "title": "Split",
+   "subtitle": "Settings > Gemini History.",
+   "say": "Now they're split. Open Settings, then Gemini History, and switch training off.",
+   "footage": [
+    "finger tapping phone screen",
+    "person typing laptop"
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "THE CATCH",
+   "value": 2,
+   "suffix": " months",
+   "label": "chats still kept",
+   "note": "even with History off",
+   "say": "The catch: even with History off, Google keeps chats for about two months.",
+   "footage": [
+    "data center servers",
+    "calendar pages"
+   ]
+  },
+  {
+   "type": "feature",
+   "kicker": "WHO GETS IT",
+   "icon": "spark",
+   "title": "Worldwide",
+   "subtitle": "Rolling out in the Gemini app.",
+   "say": "It's rolling out worldwide. Work and school accounts follow their admin.",
+   "footage": [
+    "friends using phones",
+    "students laptop library"
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "COMMENT BELOW",
+   "headline": [
+    "Will you",
+    "turn it",
+    "off?"
+   ],
+   "say": "Will you switch it off? Comment below, and follow AI Daily Drop.",
+   "footage": [
+    "woman laptop home",
+    "man smiling smartphone"
+   ]
+  }
+ ],
+ "first_comment": "Be honest: do you read the privacy settings in AI apps? Yes or no 👇",
+ "thumb": {
+  "lines": [
+   "YOUR CHATS",
+   "TRAIN",
+   "GEMINI?"
+  ],
+  "accent": 1,
+  "badge": "NEW"
+ }
+}

@@ -4,7 +4,7 @@
   "bf_emma",
   "bm_george"
  ],
- "next_voice_index": 2,
+ "next_voice_index": 0,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -14,7 +14,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 3,
+ "next_music_index": 4,
  "videos": [
   {
    "id": "001v2",
@@ -283,12 +283,29 @@
    "metricool_uuid": "-5017300657270471822",
    "cloudinary": "ai-daily-drop/016-gemini-training-off",
    "thumbnail": "ai-daily-drop/016-gemini-training-off-thumb",
-   "status": "scheduled"
+   "status": "published"
+  },
+  {
+   "id": "017-gemini-skills",
+   "story": "Gemini skills replace Gems: save a prompt once, run it with / + name in any chat (Customize > Skills > Create); free for 18+ personal Google accounts; Gems read-only since 17 Nov, removed 17 Dec 2026 and auto-moved to skills (Gemini Apps Help 'About the transition from Gems to skills' + Google blog 30 Sep 2026; PCWorld; TechRepublic)",
+   "pillar": "ai-trick",
+   "hook_style": "you-can-now",
+   "voice": "bm_george",
+   "music": "fascination-gregory-allison",
+   "length_s": 25.7,
+   "slot_pkt": "2026-12-02T16:00",
+   "slot": "A",
+   "metricool_post_id": 449917013,
+   "metricool_uuid": "9065050093812600744",
+   "cloudinary": "ai-daily-drop/017-gemini-skills",
+   "thumbnail": "ai-daily-drop/017-gemini-skills-thumb",
+   "status": "scheduled",
+   "title": "Gemini Skills: Your Favourite Prompt in One Slash ⚡"
   }
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 1
+  "2026-12": 2
  },
  "hook_styles": [
   "shock-claim",
@@ -298,7 +315,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 17,
+ "next_video_number": 18,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",

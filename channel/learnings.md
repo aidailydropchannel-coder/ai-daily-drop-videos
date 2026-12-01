@@ -181,3 +181,12 @@
 - Engine: a stat "value" + long suffix (" months") overflows the 1080 px width; keep suffixes short ("%", " GB") and move units into the label.
   A 3-line CTA headline collides with the logo/follow pill: keep CTA headlines to 2 lines.
 - Stock robot: "light switch finger" = ghost hands, "calendar pages" = icon animation, "students laptop library" = anime, "woman reading phone window" = religious, "girl phone cafe daylight" = laptop desk. Bright, good: "woman smartphone smiling sunlight", "man looking phone office" (woman on stairs).
+
+## 2026-12-01 night run (video 017, Tuesday -> Wed 2 Dec)
+- Metricool: daily views (YTEV02) now filled to 28 Nov: 26 Nov 48, 27 Nov 66, 28 Nov 14 (weak weekend start). New subs (YTEV01): 3 a day 24-26 Nov, 4 on 27 Nov, 4 on 1 Dec.
+- Quiet window again (28 Nov-1 Dec): Google Search History AI-training opt-out (too close to 016), Siri news partners (iOS beta), Gemini GIFs (20 Nov; free vs paid contradicts between Google's X post and Help page -> skipped, and we did ChatGPT GIFs in Nov).
+  Picked a timely evergreen trick instead: Gemini skills, because Gems are removed on 17 Dec (urgency + broad + free). Verified on support.google.com (works in unattended runs) + PCWorld/TechRepublic.
+- Video 017: you-can-now hook ("Gemini now runs your favourite prompt with one slash"), kicker "GEMINI · FREE", bm_george, 66 words at 1.15 = 25.7 s (bm_george reads a bit slower than bf_emma: aim ~62 words for him).
+- Engine: renders were cut off at scene 5 (the 590 s tool limit; a nohup background render was also killed when the call ended).
+  Added RESUME=1 to render.py: `RESUME=1 python3 engine/make_short.py render <id>` keeps finished scene_N.mp4 files and continues. Delete build/<id>/scene_*.mp4 first if the script or clips changed.
+- Stock robot: "calendar desk planner" = animated weekday text (unusable), "woman thinking phone" = dim bedroom. Good: "woman writing notebook desk" (outdoor cafe, bright), "friends looking phone" (bright woman with earphones).

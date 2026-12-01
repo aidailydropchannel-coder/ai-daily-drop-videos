@@ -32,3 +32,20 @@ watch time; series/playlists; posting cadence; what monetised faceless channels 
 Sources: https://arxiv.org/html/2611.13002 ; https://unityfilms.net/youtube-shorts-analytics/
 Next topics to rotate: retention editing; titles/thumbnails CTR (long video); long-video watch time; series/playlists;
 posting cadence; what monetised faceless channels did.
+
+## 2026-12-02 - Retention editing and loops (evidence: weak-medium)
+- YouTube's own docs (via truefuturemedia's summary of YouTube Help): ranking signals for Shorts include the share of
+  viewers who chose to view (vs swiped away), average view duration and average percentage viewed. YouTube publishes no
+  target number and no ideal length. Since 24 Aug 2026 views count from the first frame on every format, so raw views
+  overstate attention; engaged views (which exclude loops/quick swipes) are the fair comparison.
+- Replays of a Short count as views; segment retention can pass 100% when people rewatch (YouTube docs, quoted by virvid).
+- Loop craft (virvid 2026, author's framework, unsourced): end with a line that echoes the hook word or poses the question
+  the opening answers; avoid a spoken goodbye/"follow for more" as the final beat, a black or frozen last frame, and music
+  with a closing note; keep loop-friendly Shorts under ~25-35 s; put the CTA in the caption. Cited third-party numbers
+  (Zebracat: Shorts under 20-25 s complete most often) agree with our own length pattern (analysis 2026-11-28).
+- Takeaway for us: keep 22-25 s, cut the end CTA to <= 12 words that loop back to the hook, and judge by engaged % and
+  average % viewed, not raw views.
+Sources: https://www.truefuturemedia.com/articles/youtube-shorts-algorithm-data-backed-guide ;
+https://virvid.ai/blog/looping-structure-shorts-retention-2026
+Next topics to rotate: titles/thumbnails CTR (long video); long-video watch time; series/playlists; posting cadence;
+what monetised faceless channels did; Shorts in YouTube search (30% of our Shorts views).

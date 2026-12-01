@@ -1,8 +1,7 @@
 {
  "voice_rotation": [
   "am_michael",
-  "bf_emma",
-  "bm_george"
+  "bf_emma"
  ],
  "next_voice_index": 0,
  "music_rotation": [
@@ -340,5 +339,7 @@
  "series_counters": {
   "Free AI Tool": 1,
   "3 AI Tools You Missed": 1
- }
+ },
+ "long_voice": "bm_george",
+ "voice_note": "2 Dec 2026 growth analysis: bm_george dropped from Shorts (lowest engaged % in every week, 4 Shorts); he stays the narrator of the Sunday long video (long_voice)."
 }

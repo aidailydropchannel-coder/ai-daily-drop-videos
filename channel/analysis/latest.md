@@ -1,28 +1,37 @@
-# Latest growth analysis - 2026-11-28 (Sat, automated)
+# Latest growth analysis - 2026-12-02 (Wed, automated)
 
-## Numbers (YouTube Analytics via vidIQ, to 27 Nov)
-~2,580 views (13 Shorts + long video #1), ~21 subscribers gained (Metricool daily count; 3-4 a day since 23 Nov).
-Channel runs at ~100 views a day. Every Short since 006 stops at 14-150 views; avg viewed 38-65%.
-Best new Short: 012 Free AI Tool #1 (25.1 s, 65% viewed, 25% engaged). Weakest: 013 Google Vids (69 views, 17% engaged).
-014/015 not in analytics yet. Long video L001: 64 views, 107 s average, 2 subs.
-Full table: channel/analysis/2026-11-28.md.
+## Numbers (YouTube Analytics via vidIQ, to 1 Dec)
+~2,724 views (15 Shorts + long video #1), about 29 subscribers (Metricool daily counts; 28-30 Nov not reported yet).
+Views slowed to ~36 a day (28 Nov - 1 Dec) from ~100 a day on 24-25 Nov. New Shorts get 14-160 views; only 10-29% of
+views are engaged (most viewers swipe in the first seconds). Newest: 014 3 AI Tools #1 = 29 views (10% engaged, worst);
+015 Black Friday = 53 views (13%). Best recent: 012 Free AI Tool #1 = 158 views, 25% engaged, 63% viewed.
+~30% of Shorts views come from YouTube search (product names: "ai mode", "gemini black friday", "ai news").
+Full table: channel/analysis/2026-12-02.md.
 
 ## Rules for the next videos
-1. **Length 22-25 s** (~62-70 words at 1.15; a 3-tools episode max ~72 words). Pattern over 13 Shorts: shorter = watched
-   further (<= 27 s: 56% viewed; 31-37 s: 43%). Cut any sentence that does not add a fact.
-2. Frame 0 = full bold headline + caption + a bright, moving shot. Scene-0 footage: well-lit faces, phone screens,
-   daylight. No dark interiors, night scenes or dim car shots. (Engine now outlines the headline, so bright shots are safe.)
-3. **Brand in the first second:** scene-0 `kicker` = famous brand + benefit ("CHATGPT · FREE", "GOOGLE · NEW",
-   max ~16 chars). The first spoken sentence names the brand within its first 4 words AND states the concrete result
-   ("Google Vids now makes a free AI video of you."). Never open with a brand-less question ("Want a video of you...?").
-4. Topic must be something most phone users already use or want free (ChatGPT, Gemini, Google, Instagram, WhatsApp,
-   YouTube, phones). Skip niche model/car/enterprise news. When it fits, name who it is for ("for students",
-   "for your next job interview") - one product, one concrete result.
-5. 3 AI Tools You Missed: put the broadest item first and give it ~half the time; the other two get one line each.
-6. Show the real product with official company images when possible (max 2 stills, no big text in them for scene 0).
-7. Hooks: `number`, `question` (brand first) and `you-can-now`. Avoid `warning` for now.
-8. Post every Short at 16:00 PKT.
-9. Use the numbered series names in titles and thumbnails (Free AI Tool #N, 3 AI Tools You Missed #N).
-10. Last scene: name the next episode ("Free AI Tool #3 drops next Tuesday - follow so you don't miss it") and keep
-    the comment question. Make the last line lead back into the first where possible (re-watches count).
-11. Description first line after the summary: "Full AI news every Sunday: AI News This Week on our channel."
+1. **Length 22-25 s.** Run `python3 engine/make_short.py lint <id>` after writing the script (render runs it too) and fix
+   every RULE WARNING before rendering.
+2. **Voices for Shorts: am_michael and bf_emma only** (state.json voice_rotation). bm_george had the lowest engaged % in
+   every week; he narrates only the Sunday long video (state.json long_voice).
+3. **Brand variety:** never more than 2 Google/Gemini Shorts in a row (012-017 were 5 of 6). Next Shorts should lead with
+   ChatGPT/OpenAI, Instagram/WhatsApp/Meta, YouTube, TikTok, Claude, Apple/Samsung phones, or a free tool everyone can try,
+   when a verified story exists. Gemini again only if it is clearly the biggest free story.
+4. Frame 0 = full bold headline + caption + a bright, moving shot. Headline in ALL CAPS, 2-3 short lines (017 style).
+   **Fresh scene-0 shot every time:** never reuse the same stock person/look as any Short of the last 7 days
+   (014, 015, 017 all opened on a near-identical young woman with a phone). Prefer the product on a phone screen,
+   hands using a phone/laptop, or an official company image (max 2 stills); faces only if clearly different.
+5. **Brand in the first second:** scene-0 `kicker` = brand + benefit ("CHATGPT · FREE"); the first spoken sentence names
+   the brand in its first 4 words AND states the concrete result. Never open with a brand-less question.
+6. **Last line = short loop back, max 12 words:** the comment question that echoes the hook's key word + "Follow AI Daily
+   Drop." (e.g. hook "ChatGPT now ...", end "Would you let ChatGPT do that? Follow AI Daily Drop."). Put "next episode on
+   Tuesday" only in the description, not in the voice. Test for 4 Shorts (018-021), then compare engaged %.
+7. Topic must be something most phone users already use or want free. One product, one concrete result; name who it is for
+   when it fits ("for students").
+8. 3 AI Tools You Missed: the broadest item first and ~half the time; the other two get one line each. If the week has no
+   broad item, make a single-tool Short instead (014 with three equal items got 29 views).
+9. **Titles for search:** product name as the first word(s), plain words people type ("ChatGPT", "Gemini free",
+   "Instagram AI"), <= 60 chars, then the benefit. The first description line repeats the product name.
+10. Hooks: `number`, `question` (brand first), `you-can-now`, `shock-claim`. Avoid `warning` for now.
+11. Post every Short at 16:00 PKT. Before scheduling, check the previous day's Metricool post for status ERROR.
+12. Use the numbered series names in titles and thumbnails (Free AI Tool #N, 3 AI Tools You Missed #N).
+13. Description first line after the summary: "Full AI news every Sunday: AI News This Week on our channel."

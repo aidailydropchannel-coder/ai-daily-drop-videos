@@ -102,10 +102,30 @@ def sheet(vid):
     S.save(bd / "sheet.jpg", quality=85); print("sheet:", bd / "sheet.jpg")
 
 
+def lint(spec):
+    """Warn about breaks of channel/analysis/latest.md rules before spending time on a render."""
+    import re
+    warns = []
+    scenes = spec.get("scenes", [])
+    words = sum(len(re.findall(r"[\w'’]+", sc.get("say", ""))) for sc in scenes)
+    # this counter: ~3.0-3.3 words/s at speed 1.15 (012: 69 w = 25.1 s, 016: 76 w = 23.5 s)
+    if words > 77: warns.append(f"{words} spoken words (likely over 25 s; aim for 22-25 s)")
+    if scenes and scenes[-1].get("type") == "cta":
+        n = len(re.findall(r"[\w'’]+", scenes[-1].get("say", "")))
+        if n > 12: warns.append(f"CTA line has {n} words (max ~12: question + 'Follow AI Daily Drop')")
+    if spec.get("voice") == "bm_george": warns.append("bm_george is not used for Shorts any more (latest.md)")
+    for k in ("title", "description"):
+        if re.search(r"[<>]", spec.get(k, "")): warns.append(f"'<' or '>' in {k} (YouTube rejects it; use →)")
+    if len(spec.get("title", "")) > 60: warns.append("title over 60 characters")
+    for w in warns: print("RULE WARNING:", w)
+    return warns
+
+
 def render(vid):
     import voice as V, numpy as np
     from render import render as do_render
     spec = load(vid); bd = build_dir(vid)
+    lint(spec)
     v = V.Voice()
     for i, sc in enumerate(spec["scenes"]):
         a = v.speak(sc["say"], spec["voice"], spec.get("speed", 1.15))
@@ -131,3 +151,4 @@ if __name__ == "__main__":
         stock(vid, retry, only)
     elif cmd == "render": render(vid)
     elif cmd == "sheet": sheet(vid)
+    elif cmd == "lint": lint(load(vid))

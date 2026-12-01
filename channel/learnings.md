@@ -194,3 +194,14 @@
   YouTube forbids < and > in descriptions. 017 had the same problem ("Customize > Skills > Create") and was fixed before going live.
   Both texts now use "→". 016 moved to Sat 5 Dec 16:00 by updating the same Metricool post (no new post). New rule added to CLAUDE.md.
   Every run: check getScheduledPosts for status ERROR on the previous day's post.
+
+## 2026-12-02 growth analysis (Wed 02:10 PKT)
+- vidIQ 3 Nov-1 Dec (15 credits, 60 left to 12 Dec): ~2,724 views (+144 since 28 Nov, ~36 a day). 014 (3 AI Tools #1) = 29 views,
+  10% engaged (worst since 008); 015 = 53 views, 13% engaged, 1 sub. 012 grew to 158 views (25% engaged). L001 66 views, 2 subs.
+- Traffic (Shorts, 17 Nov-1 Dec): Shorts feed 545, YouTube search 238 (~30%; "ai news", "ai mode", "gemini black friday").
+- Pattern (4 Shorts, all 3 weeks): bm_george lowest engaged % -> removed from Shorts voice_rotation; long_voice = bm_george.
+- Signals: 5 of 6 Shorts were Google/Gemini; scene-0 stock looks nearly identical (014/015/017 same kind of woman + phone);
+  13-15-word spoken end CTA. Rules added in latest.md (brand variety, fresh scene-0 shot, <= 12-word loop-back end line).
+- Engine: `make_short.py lint <id>` (also runs at render start) warns on length (> ~77 words by its counter), CTA > 12 words,
+  bm_george on a Short, < or > in title/description, title > 60 chars. Counter calibration: ~3.0-3.3 words/s at 1.15.
+- Sunday long-video task still does not exist and the nightly task is still Mon-Fri: no long video on 29 Nov.

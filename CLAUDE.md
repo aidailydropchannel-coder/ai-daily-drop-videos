@@ -48,10 +48,13 @@ Copy the format of `videos/001v2/script.json`. Rules that make people stay:
 - Last line should loop back to the opening or ask a question that invites comments.
 - Rotate hook styles (record which in state): `shock-claim`, `question`, `you-can-now`, `number`, `vs`, `warning`.
 - One idea per scene, plain words, short sentences. Include 1-2 concrete numbers when the source has them.
-- End with a question to drive comments + "Follow AI Daily Drop".
+- End with a question to drive comments + "Follow AI Daily Drop" in <= 12 words, echoing the hook word (loop);
+  "next episode" details go in the description, not the voice.
 - Scene types: hook, flow, feature, stat, cta (see engine/render.py). Use 2-3 `footage` search phrases per scene
   (concrete, visual, 2-4 words: "hand scrolling smartphone", "woman laptop office", "city traffic night").
-- Voice: next in `state.json` voice_rotation (am_michael -> bf_emma -> bm_george). Music: next in music_rotation.
+- Voice: next in `state.json` voice_rotation (Shorts: am_michael -> bf_emma; bm_george is only the long-video narrator,
+  `long_voice`). Music: next in music_rotation.
+- Before rendering run `python3 engine/make_short.py lint <id>` and fix every RULE WARNING (length, CTA, voice, < >).
 - Title <= 60 chars with the hook + 1 emoji; description with 2-3 sentence summary, the question, follow line,
   "Source: <name>, <title> (<date>)", and hashtags `#AItools #AInews #Shorts` + 2 topic tags. 8-12 tags.
 - Never put "<" or ">" in the title or description: YouTube rejects the upload ("invalid video description"; 016 failed). Write menu paths with "→".
@@ -125,7 +128,7 @@ Shorts views do not count toward the 4,000 watch hours; this video does, so make
    company press images in total. Graphics: headline, stat, feature, flow, bullets, cta (see engine/render_long.py).
    Title <= 60 chars: "AI News This Week: <biggest benefit> + N More" style (keyword first, benefit + curiosity,
    must match the thumbnail's number). description_intro, sources_text, hashtags, 12-15 tags, first_comment (a poll).
-   Voice + music: next in the rotations (shared with Shorts).
+   Voice: `long_voice` in state.json (bm_george). Music: next in music_rotation (shared with Shorts).
 4. `python3 engine/make_long.py voice <id>` (length + spelled-out words -> CUSTOM in voice.py), then
    `python3 engine/make_long.py stock <id>`; look at build/<id>/sheet.jpg AND the tag lines. Replace bad shots
    (text, logos, cartoons, religious/political, off-topic, dark) with `stock <id> --retry b --only g2_1_1,...` or by

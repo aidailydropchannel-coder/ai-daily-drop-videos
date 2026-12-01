@@ -91,3 +91,11 @@ compliance audit is approved (unaudited API uploads are locked to private, so it
 - 3 AI Tools You Missed: lead with the broadest item and give it ~half the video; the other two get one line each.
 - Topic angle to test (from niche outliers, signal only): one free product + a concrete result for a named group
   ("for students", "for your job interview", "for office work").
+
+## Update 2026-12-02 (growth analysis: ~2,724 views, ~29 subs)
+- Reach is the problem: ~36 views a day, Shorts stall at 14-160 views, 10-29% engaged. ~30% of Shorts views come from
+  YouTube search by product name -> keyword-first titles matter.
+- Voices: Shorts use am_michael + bf_emma; bm_george (lowest engaged % in every week) narrates only the Sunday long video.
+- Brand variety: max 2 Google/Gemini Shorts in a row; aim to cover ChatGPT, Meta apps, YouTube/TikTok, Claude, phones.
+- End line: <= 12 words, loops back to the hook word + "Follow AI Daily Drop." (next-episode info in the description).
+- Scene-0 shot must look different from every Short of the last 7 days (no repeated stock "woman with phone").

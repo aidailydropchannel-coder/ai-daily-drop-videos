@@ -1,0 +1,70 @@
+{
+ "id": "017-gemini-skills",
+ "items": [
+  {
+   "name": "s0_0",
+   "q": "woman smartphone smiling sunlight",
+   "kind": "video"
+  },
+  {
+   "name": "s0_1",
+   "q": "hand holding smartphone",
+   "kind": "video"
+  },
+  {
+   "name": "s0_2",
+   "q": "young woman typing phone",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "q": "student studying notes",
+   "kind": "video"
+  },
+  {
+   "name": "s1_1",
+   "q": "woman writing notebook desk",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "finger tapping phone screen",
+   "kind": "video"
+  },
+  {
+   "name": "s2_1",
+   "q": "person typing laptop",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "q": "man looking phone office",
+   "kind": "video"
+  },
+  {
+   "name": "s3_1",
+   "q": "woman using laptop smiling",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "calendar desk planner",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "woman thinking phone",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "friends looking phone",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "man smiling smartphone",
+   "kind": "video"
+  }
+ ]
+}

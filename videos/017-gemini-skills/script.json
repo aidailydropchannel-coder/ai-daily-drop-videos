@@ -1,0 +1,119 @@
+{
+ "id": "017-gemini-skills",
+ "voice": "bm_george",
+ "speed": 1.15,
+ "music": "fascination-gregory-allison",
+ "series": "",
+ "title": "Gemini Skills: Your Favourite Prompt in One Slash ⚡",
+ "description": "Gemini skills let you save a prompt once and run it again by typing a slash and its name in any chat. Create one under Customize > Skills > Create; Gemini can also apply a skill on its own when it fits. Skills are free for adults (18+) with a personal Google account, and they replace Gems: Gems became read-only on 17 November and are removed on 17 December 2026, moving to skills automatically.\nFull AI news every Sunday: AI News This Week on our channel.\n\nWhich prompt would you save as a skill? Tell us in the comments!\n\n🔔 Follow AI Daily Drop: 3 AI Tools You Missed #2 drops tomorrow.\n\nSource: Google, Gemini Apps Help, \"About the transition from Gems to skills\" + Google blog, \"Let skills in Gemini tackle your most repetitive tasks\" (September 30, 2026); PCWorld; TechRepublic\n\n#AItools #AInews #Shorts #Gemini #AItips",
+ "tags": [
+  "Gemini",
+  "Gemini skills",
+  "Gemini Gems",
+  "Gems to skills",
+  "Google Gemini",
+  "Gemini tips",
+  "Gemini tricks",
+  "AI prompts",
+  "AI tips",
+  "free AI tools",
+  "AI news"
+ ],
+ "sources": [
+  "https://support.google.com/gemini/answer/18560919?hl=en",
+  "https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/",
+  "https://www.pcworld.com/article/3246807/adios-gems-googles-new-gemini-skills-wont-be-paywalled.html",
+  "https://www.techrepublic.com/article/news-gemini-gems-skills-migration/"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "GEMINI · FREE",
+   "headline": [
+    "1 SLASH",
+    "RUNS YOUR",
+    "PROMPT"
+   ],
+   "accent_line": 0,
+   "say": "Gemini now runs your favourite prompt with one slash.",
+   "footage": [
+    "woman smartphone smiling sunlight",
+    "hand holding smartphone",
+    "young woman typing phone"
+   ]
+  },
+  {
+   "type": "feature",
+   "kicker": "IT'S CALLED",
+   "icon": "bookmark",
+   "title": "Skills",
+   "subtitle": "Save a prompt once.",
+   "say": "It's called skills, and it's free. Save instructions once, like quiz me on my notes.",
+   "footage": [
+    "student studying notes",
+    "woman writing notebook desk"
+   ]
+  },
+  {
+   "type": "flow",
+   "kicker": "HOW TO MAKE ONE",
+   "left": "Customize",
+   "right": "Skills > Create",
+   "icon_left": "pen",
+   "icon_right": "spark",
+   "say": "Open Customize, then Skills, tap Create, and name it.",
+   "footage": [
+    "finger tapping phone screen",
+    "person typing laptop"
+   ]
+  },
+  {
+   "type": "feature",
+   "kicker": "HOW TO USE IT",
+   "icon": "spark",
+   "title": "/ + name",
+   "subtitle": "In any Gemini chat.",
+   "say": "Next time, type slash and the name. Done.",
+   "footage": [
+    "man looking phone office",
+    "woman using laptop smiling"
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "USING GEMS?",
+   "value": 17,
+   "suffix": "",
+   "label": "December: Gems removed",
+   "note": "they move to skills",
+   "say": "Using Gems? They turn into skills, and Gems vanish December seventeenth.",
+   "footage": [
+    "calendar desk planner",
+    "woman thinking phone"
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "COMMENT BELOW",
+   "headline": [
+    "Which prompt",
+    "to save?"
+   ],
+   "say": "Which prompt would you save? Comment, and follow for 3 AI Tools You Missed tomorrow.",
+   "footage": [
+    "friends looking phone",
+    "man smiling smartphone"
+   ]
+  }
+ ],
+ "first_comment": "Did you ever make a Gem in Gemini? Yes or no 👇",
+ "thumb": {
+  "lines": [
+   "GEMINI",
+   "SKILLS",
+   "IN 1 SLASH"
+  ],
+  "accent": 1,
+  "badge": "FREE"
+ }
+}

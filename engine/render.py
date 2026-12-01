@@ -5,7 +5,7 @@ animated brand visuals, word-synced captions, voiceover and ducked background mu
 
     python3 render.py <script.json> <build_dir> <music_dir> <out.mp4> [--frames 0.5,1.2]
 """
-import json, math, re, subprocess, sys, wave
+import json, math, os, re, subprocess, sys, wave
 from pathlib import Path
 
 import numpy as np
@@ -594,6 +594,8 @@ def render(script_path, build, music_dir, out, preview_frames=None, stock_dir=No
     parts = []
     for i, sc in enumerate(objs):
         n = int(round(durs[i] * FPS)); tmp = build / f"scene_{i}.tmp.mp4"; dst = build / f"scene_{i}.mp4"
+        if os.environ.get("RESUME") and dst.exists():  # resume a render that was cut off (long runs time out)
+            parts.append(dst); print(f"scene {i} kept", flush=True); continue
         p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                               "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
                               "-pix_fmt", "yuv420p", str(tmp)], stdin=subprocess.PIPE)

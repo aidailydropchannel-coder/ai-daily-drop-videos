@@ -40,6 +40,11 @@
     "woman smartphone smiling sunlight",
     "hand holding smartphone",
     "young woman typing phone"
+   ],
+   "clips": [
+    "s0_0.mp4@1",
+    "s0_2.mp4@1",
+    "s0_1.mp4@1"
    ]
   },
   {
@@ -52,6 +57,10 @@
    "footage": [
     "student studying notes",
     "woman writing notebook desk"
+   ],
+   "clips": [
+    "s1_0.mp4@1",
+    "s1_1.mp4@1"
    ]
   },
   {
@@ -65,6 +74,10 @@
    "footage": [
     "finger tapping phone screen",
     "person typing laptop"
+   ],
+   "clips": [
+    "s2_0.mp4@1",
+    "s2_1.mp4@1"
    ]
   },
   {
@@ -77,6 +90,10 @@
    "footage": [
     "man looking phone office",
     "woman using laptop smiling"
+   ],
+   "clips": [
+    "s3_0.mp4@1",
+    "s3_1.mp4@1"
    ]
   },
   {
@@ -90,6 +107,10 @@
    "footage": [
     "calendar desk planner",
     "woman thinking phone"
+   ],
+   "clips": [
+    "s3_0.mp4@4",
+    "s1_1.mp4@4"
    ]
   },
   {
@@ -103,6 +124,10 @@
    "footage": [
     "friends looking phone",
     "man smiling smartphone"
+   ],
+   "clips": [
+    "s5_0.mp4@1",
+    "s0_0.mp4@5"
    ]
   }
  ],

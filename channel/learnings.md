@@ -190,3 +190,7 @@
 - Engine: renders were cut off at scene 5 (the 590 s tool limit; a nohup background render was also killed when the call ended).
   Added RESUME=1 to render.py: `RESUME=1 python3 engine/make_short.py render <id>` keeps finished scene_N.mp4 files and continues. Delete build/<id>/scene_*.mp4 first if the script or clips changed.
 - Stock robot: "calendar desk planner" = animated weekday text (unusable), "woman thinking phone" = dim bedroom. Good: "woman writing notebook desk" (outdoor cafe, bright), "friends looking phone" (bright woman with earphones).
+- **016 did NOT go live on 1 Dec**: Metricool status ERROR "The request metadata specifies an invalid video description." Cause: "Settings > Gemini History" -
+  YouTube forbids < and > in descriptions. 017 had the same problem ("Customize > Skills > Create") and was fixed before going live.
+  Both texts now use "→". 016 moved to Sat 5 Dec 16:00 by updating the same Metricool post (no new post). New rule added to CLAUDE.md.
+  Every run: check getScheduledPosts for status ERROR on the previous day's post.

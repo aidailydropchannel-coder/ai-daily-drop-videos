@@ -277,13 +277,14 @@
    "voice": "bf_emma",
    "music": "singularity-the-grey-room-density-time",
    "length_s": 23.5,
-   "slot_pkt": "2026-12-01T16:00",
+   "slot_pkt": "2026-12-05T16:00",
    "slot": "A",
-   "metricool_post_id": 448264647,
+   "metricool_post_id": 449917873,
    "metricool_uuid": "-5017300657270471822",
    "cloudinary": "ai-daily-drop/016-gemini-training-off",
    "thumbnail": "ai-daily-drop/016-gemini-training-off-thumb",
-   "status": "published"
+   "status": "rescheduled",
+   "note": "1 Dec post FAILED on YouTube: \"invalid video description\" (> characters). Fixed text, moved to Sat 5 Dec 16:00 via update (same Metricool post)."
   },
   {
    "id": "017-gemini-skills",
@@ -295,7 +296,7 @@
    "length_s": 25.7,
    "slot_pkt": "2026-12-02T16:00",
    "slot": "A",
-   "metricool_post_id": 449917013,
+   "metricool_post_id": 449917859,
    "metricool_uuid": "9065050093812600744",
    "cloudinary": "ai-daily-drop/017-gemini-skills",
    "thumbnail": "ai-daily-drop/017-gemini-skills-thumb",

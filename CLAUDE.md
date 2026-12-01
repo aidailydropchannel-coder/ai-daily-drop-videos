@@ -54,6 +54,7 @@ Copy the format of `videos/001v2/script.json`. Rules that make people stay:
 - Voice: next in `state.json` voice_rotation (am_michael -> bf_emma -> bm_george). Music: next in music_rotation.
 - Title <= 60 chars with the hook + 1 emoji; description with 2-3 sentence summary, the question, follow line,
   "Source: <name>, <title> (<date>)", and hashtags `#AItools #AInews #Shorts` + 2 topic tags. 8-12 tags.
+- Never put "<" or ">" in the title or description: YouTube rejects the upload ("invalid video description"; 016 failed). Write menu paths with "→".
 - SEO: the main keyword (tool/company name) in the first 3 words of the title AND the first line of the description.
 - Pinned-style first comment: write `"first_comment"` in script.json - a short question or poll ("Free or paid: which
   would you pick? 👇") that is different from the question in the video. Pass it as Metricool `firstCommentText`.

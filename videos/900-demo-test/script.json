@@ -1,0 +1,8 @@
+{"id":"900-demo-test","voice":"am_michael","speed":1.15,"music":"pulsar-the-grey-room-density-time","title":"test","description":"test","tags":[],
+ "thumb":{"lines":["AI BUILT","THIS CAFE"],"accent":1,"badge":"AI"},
+ "scenes":[
+  {"type":"hook","kicker":"NANO BANANA · FREE","headline":["AI made","this in","10 sec"],"accent_line":2,"say":"Google's free AI made this picture in ten seconds. Watch.","footage":["hand scrolling smartphone"]},
+  {"type":"prompt","kicker":"STEP 1","prompt":"A tiny coffee shop inside a giant pumpkin on a rainy street at dusk","say":"I typed one sentence. A tiny coffee shop, inside a giant pumpkin, on a rainy street.","footage":["typing keyboard close up"]},
+  {"type":"result","label":"AI RESULT","note":"Made with Nano Banana","say":"And this is what it made. Look at the glowing windows, and the people inside.","footage":[{"url":"https://res.cloudinary.com/yzkb4wbw/image/upload/v1796191183/ai-daily-drop/test-result-pumpkin-cafe.png","q":"AI result"}]},
+  {"type":"cta","kicker":"YOUR TURN","headline":["What should","I make next?"],"say":"What should I make next? Comment, and follow AI Daily Drop.","footage":["people using smartphone street"]}
+ ]}

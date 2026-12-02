@@ -3,7 +3,7 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 0,
+ "next_voice_index": 1,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 4,
+ "next_music_index": 5,
  "videos": [
   {
    "id": "001v2",
@@ -299,13 +299,34 @@
    "metricool_uuid": "9065050093812600744",
    "cloudinary": "ai-daily-drop/017-gemini-skills",
    "thumbnail": "ai-daily-drop/017-gemini-skills-thumb",
+   "status": "published",
+   "title": "Gemini Skills: Your Favourite Prompt in One Slash ⚡",
+   "youtube_id": "PuMtT7G1-yY"
+  },
+  {
+   "id": "018-chatgpt-christmas-card",
+   "story": "DEMO: custom Christmas card from one sentence - image made with OpenAI GPT Image 2 via Cloudinary (prompt shown on screen, text spelled right); viewers can try it in ChatGPT, image creation on the Free plan with usage limits (OpenAI Help Center 'ChatGPT Free Tier FAQ', checked 2 Dec 2026)",
+   "format": "demo",
+   "pillar": "ai-trick",
+   "hook_style": "shock-claim",
+   "voice": "am_michael",
+   "music": "snowfall-asher-fulero",
+   "length_s": 21.6,
+   "slot_pkt": "2026-12-03T16:00",
+   "slot": "A",
+   "metricool_post_id": 451479979,
+   "metricool_uuid": "-2654967030084845457",
+   "cloudinary": "ai-daily-drop/018-chatgpt-christmas-card",
+   "thumbnail": "ai-daily-drop/018-chatgpt-christmas-card-thumb",
+   "ai_image": "ai-daily-drop/018-chatgpt-christmas-card-result",
    "status": "scheduled",
-   "title": "Gemini Skills: Your Favourite Prompt in One Slash ⚡"
+   "title": "ChatGPT Christmas Card From 1 Sentence (Free) 🎄",
+   "review": "FIX (5 fixes applied)"
   }
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 2
+  "2026-12": 3
  },
  "hook_styles": [
   "shock-claim",
@@ -315,7 +336,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 18,
+ "next_video_number": 19,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",

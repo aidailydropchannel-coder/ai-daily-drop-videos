@@ -205,3 +205,20 @@
 - Engine: `make_short.py lint <id>` (also runs at render start) warns on length (> ~77 words by its counter), CTA > 12 words,
   bm_george on a Short, < or > in title/description, title > 60 chars. Counter calibration: ~3.0-3.3 words/s at 1.15.
 - Sunday long-video task still does not exist and the nightly task is still Mon-Fri: no long video on 29 Nov.
+
+## 2026-12-02 night run (video 018, Wednesday -> Thu 3 Dec, first DEMO "show the result")
+- Metricool: 017 published fine (PuMtT7G1-yY), no ERROR. 016 still pending for Sat 5 Dec. Subs (YTEV01): 4 on 1 Dec; daily views filled only to 28 Nov (14).
+- Research (free): ChatGPT Dots now in Plus $20 + global (9to5Mac 2 Dec; paid, so skipped); YouTube 2026 Recap with AI-written personal stories, free worldwide
+  since 1 Dec (good broad NEWS candidate for Fri if verified on blog.youtube); Claude app on Apple Watch (not verified yet).
+- DEMO model choice: brand-variety rule (015, 017 Google + 016 Gemini on Sat) beat the "nano-banana" default, so the image was made with
+  OpenAI GPT Image 2 (5 image units; 41 of 50 left) and the "try it" line points to ChatGPT (Free plan includes image creation, Help Center FAQ).
+  The voice says "OpenAI's image AI made this", not "ChatGPT made this", because the image came from the API, not the ChatGPT app.
+- GPT Image 2 spelled "Merry Christmas, Grandma!" perfectly at 2K 9:16 - text-in-image is a strong DEMO payoff.
+- Independent review: FIX. Applied: (1) voice claimed the AI "added cocoa and fairy lights" although the prompt asked for them -> removed (never
+  credit the AI with what the prompt asked for); (2) headline covered the card's own lettering -> new render.py scene keys `headline_y` /
+  `kicker_y` (scene 0: 335 / 255) + the image shifted down 440 px (mirrored top strip) so the gold text sits between headline and captions;
+  (3) off-topic blazer clip and (4) unrelated woman-on-pillar CTA clip replaced; (5) kicker "CHATGPT · FREE" -> "OPENAI · TRY FREE".
+- Length 21.6 s (64 words, am_michael with natural pacing). isAiGeneratedContent true (photo-like card).
+- Stock robot: "typing keyboard close up" = dark gaming keyboard; "woman typing smartphone smiling" = chest crop, no phone; "family opening gift box" = bright red gift (good).
+- The stock command's git push took several minutes and the 590 s tool limit killed the wait loop; the Action had finished. Downloading the
+  release without a new request: run stock() with git and sleep stubbed out (scratch script), or simply re-run later.

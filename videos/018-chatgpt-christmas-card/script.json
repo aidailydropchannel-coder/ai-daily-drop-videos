@@ -26,7 +26,7 @@
  "scenes": [
   {
    "type": "hook",
-   "kicker": "CHATGPT · FREE",
+   "kicker": "OPENAI · TRY FREE",
    "headline": [
     "1 SENTENCE",
     "MADE THIS",
@@ -35,8 +35,16 @@
    "accent_line": 0,
    "say": "OpenAI's image AI made this Christmas card from one sentence.",
    "footage": [
-    {"url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796236672/ai-daily-drop/018-chatgpt-christmas-card-result.png", "q": "AI result"}
-   ]
+    {
+     "url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796236672/ai-daily-drop/018-chatgpt-christmas-card-result.png",
+     "q": "AI result"
+    }
+   ],
+   "clips": [
+    "s0_shift.png"
+   ],
+   "headline_y": 335,
+   "kicker_y": 255
   },
   {
    "type": "prompt",
@@ -47,15 +55,25 @@
    "footage": [
     "typing keyboard close up",
     "hands typing laptop daylight"
+   ],
+   "clips": [
+    "s1_1.mp4@1",
+    "s3_1.mp4@3"
    ]
   },
   {
    "type": "result",
    "label": "AI RESULT",
    "note": "Made with OpenAI GPT Image 2",
-   "say": "And look. It spelled every word right, and added cocoa and fairy lights.",
+   "say": "And look. It spelled every word right, even Grandma.",
    "footage": [
-    {"url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796236672/ai-daily-drop/018-chatgpt-christmas-card-result.png", "q": "AI result"}
+    {
+     "url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796236672/ai-daily-drop/018-chatgpt-christmas-card-result.png",
+     "q": "AI result"
+    }
+   ],
+   "clips": [
+    "s2_0.png"
    ]
   },
   {
@@ -68,6 +86,10 @@
    "footage": [
     "woman typing smartphone smiling",
     "hands holding phone sofa"
+   ],
+   "clips": [
+    "s3_1.mp4@1",
+    "s1_1.mp4@4"
    ]
   },
   {
@@ -81,6 +103,9 @@
    "footage": [
     "friends laughing looking phone",
     "family opening gift box"
+   ],
+   "clips": [
+    "s4_1.mp4@1"
    ]
   }
  ],

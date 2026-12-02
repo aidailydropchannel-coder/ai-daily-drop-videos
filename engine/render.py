@@ -410,7 +410,7 @@ class Scene:
             if acc: spr = glow(spr, radius=26, strength=0.45)
             self.lines.append(spr)
         # soft dark band behind the headline block (only drawn over footage)
-        top = 560 if self.s["type"] == "hook" else 600
+        top = self.s.get("headline_y", 560 if self.s["type"] == "hook" else 600)
         hgt = sum(h + 6 for h in self.line_h)
         y = np.arange(H)[:, None].astype(np.float32); x = np.linspace(-1, 1, W)[None, :]
         mid, half = top + hgt / 2, hgt / 2 + 90
@@ -419,7 +419,8 @@ class Scene:
         self.band = Image.fromarray(rgba, "RGBA")
 
     def draw_hook(self, c, t):
-        y = 560 if self.s["type"] == "hook" else 600
+        # optional per-scene "headline_y" moves the headline block (e.g. up, so an AI result's own text stays visible)
+        y = self.s.get("headline_y", 560 if self.s["type"] == "hook" else 600)
         if self.feeds:
             band = self.band
             pb = clamp(prog(t, 0.0, 0.3))
@@ -564,7 +565,7 @@ class Scene:
     def draw(self, c, t):
         if self.kicker:
             pk = ease_back(prog(t, 0.0, 0.4))
-            place(c, self.kicker, W / 2, 380, alpha=clamp(pk), scale=0.8 + 0.2 * pk)
+            place(c, self.kicker, W / 2, self.s.get("kicker_y", 380), alpha=clamp(pk), scale=0.8 + 0.2 * pk)
         getattr(self, "draw_" + self.s["type"])(c, t)
 
 

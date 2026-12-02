@@ -1,0 +1,47 @@
+{
+ "id": "018-chatgpt-christmas-card",
+ "items": [
+  {
+   "name": "s0_0",
+   "url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796236672/ai-daily-drop/018-chatgpt-christmas-card-result.png",
+   "q": "AI result",
+   "kind": "url"
+  },
+  {
+   "name": "s1_0",
+   "q": "typing keyboard close up",
+   "kind": "video"
+  },
+  {
+   "name": "s1_1",
+   "q": "hands typing laptop daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796236672/ai-daily-drop/018-chatgpt-christmas-card-result.png",
+   "q": "AI result",
+   "kind": "url"
+  },
+  {
+   "name": "s3_0",
+   "q": "woman typing smartphone smiling",
+   "kind": "video"
+  },
+  {
+   "name": "s3_1",
+   "q": "hands holding phone sofa",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "friends laughing looking phone",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "family opening gift box",
+   "kind": "video"
+  }
+ ]
+}

@@ -33,6 +33,11 @@ The "AI Daily Drop growth analysis" task (Wed + Sat nights) owns vidIQ credits, 
 2. Metricool (free, no credits) for quick numbers: `getAnalyticsDataByMetrics` brandId 7983937, channel totals
    `["YTEV01","YTEV02","YTEV05","YTEV06"]`; publication ids/status via `getScheduledPosts`.
 
+### 1b. Quick research step (free, every night)
+Before picking the story, spend a few searches on what is hot TODAY: web search for AI tools/features trending in the last
+24-48 h (news, "viral AI" posts, app-store top AI apps). Note 3 candidate topics with one line on why each could spread.
+Read channel/analysis/latest.md for the latest outlier findings from the analysis task (it owns vidIQ).
+
 ### 2. Pick today's story
 - The pillar for the posting day (tomorrow) comes from the weekly plan in `channel/strategy.md` (adjust if learnings say another pillar wins).
 - Search the web (extended mode when needed) for AI tool launches / AI news from the last 72 hours. Prefer things a normal
@@ -67,6 +72,20 @@ Copy the format of `videos/001v2/script.json`. Rules that make people stay:
   Badge optional and short (NEW, FREE, WARNING, VS). Must be true to the video - no clickbait lies.
 - New brand/tech words the voice may mispronounce: add them to CUSTOM in engine/voice.py (misaki symbols, see file).
 
+### 3a. Two formats (alternate; Tue + Thu = DEMO, Wed + Fri = NEWS)
+- **DEMO ("show the result")**: show a real, surprising AI result on screen. Make it with Cloudinary
+  `generate-image` (managed_asset, public_id `ai-daily-drop/<id>-result`, aspect 9:16, model family nano-banana) or
+  `generate-image-from-images` (before -> after, e.g. a Pixabay photo turned into a cartoon/3D/painting).
+  Free quota is ~50 image-generation units a month at ~4 per image: max ONE generated image per DEMO video, and check
+  the `limits.addons_quota` "remaining" number in the response; if under 8, make a NEWS video instead.
+  Structure: scene 0 = the RESULT image as background with the hook headline (payoff first!) -> `prompt` scene (the prompt
+  types itself out) -> `result` scene (the image full screen, label "AI RESULT", note "Made with <model>") ->
+  one line on how viewers can do it free (only claim "free" if it is free in the public app, e.g. the Gemini app) -> cta
+  asking what to make next. Put the image in `footage` as {"url": "<secure_url>", "q": "AI result"} for scene 0 and the result scene.
+  Never claim a time ("in 10 seconds") you did not measure. Set youtubeData isAiGeneratedContent TRUE when the result is
+  a realistic-looking image. Never make realistic images of real people, brands' logos or news events.
+- **NEWS**: the current format (one broad AI feature people can use), following the rules below.
+
 ### 3b. Make the first second stop the scroll (biggest problem: ~90% swiped away in week 1-2)
 - The engine shows the scene-1 headline and caption fully from frame 0. Write a headline that is a bold, concrete claim
   in <= 3 short lines (<= 11 characters each); no slow build-up.
@@ -89,6 +108,15 @@ for fine control (`file.mp4@start_seconds`).
 `python3 engine/make_short.py render <id>` -> videos/<id>/final.mp4 + check frames in build/<id>/.
 The render also writes videos/<id>/thumb.jpg. Look at the check frames AND the thumbnail: text readable, nothing overlapping, footage fits the words. Fix and re-render if not.
 Fix any word printed in "spelled-out words" warning.
+
+### 5b. Independent review (quality gate) - REQUIRED before publishing
+Spawn a fresh subagent (Agent tool, general-purpose, run_in_background false) that did NOT make the video. Give it only:
+the path of videos/<id>/final.mp4, videos/<id>/script.json, videos/<id>/thumb.jpg and channel/analysis/latest.md, and ask it
+to act as a strict YouTube Shorts viewer and editor: extract frames at 0, 0.5, 1, 2, 4 s and every 3 s after (ffmpeg),
+look at them, read the script, and answer PASS or FIX with at most 5 concrete fixes, checking: does frame 0 make you stop
+scrolling; is the payoff clear in 3 s; any dull/slow part; text readable and not overlapping; footage matches the words;
+looks generic or low-effort; facts plausible and sourced; title/thumbnail true to the video.
+Apply the FIX list once, re-render, then publish (no second review loop). Log the verdict in learnings.
 
 ### 6. Publish
 1. Commit + push (video, script, state). Then Cloudinary `upload-asset` (resource_type video) with
@@ -113,6 +141,13 @@ Fix any word printed in "spelled-out words" warning.
 - Thursday-night run: also the weekly report - totals vs last week (Shorts + the Sunday long video), best and worst video
   and why, the plan for next week.
 - Only ask the owner for help when blocked (expired connector, Metricool post limit, YouTube warning/strike, money).
+
+## Weekly long video (every Sunday) - NOW A SEARCH TUTORIAL, not weekly news
+Weekly news got 64 views; tutorials are searched for months. Pick the topic with ONE vidIQ keyword check (5 credits;
+`vidiq_keyword_research` mode research or questions) among: "how to use <ChatGPT/Gemini/Canva AI/...> for free",
+"best free AI tools for students/<job>", "<tool> tutorial for beginners". Prefer high volume + low competition and a
+title that matches the search words exactly. Same engine and steps below; the chapters are the tutorial steps; show
+real results (max 2 generated images, quota permitting). Ignore the "AI News This Week" wording below for topic and title.
 
 ## Weekly long video ("AI News This Week", every Sunday)
 Made by the Sunday 10:40 PKT task, scheduled for the same Sunday 21:00 PKT (if under 1 hour away: Monday 16:00 PKT).

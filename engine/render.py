@@ -529,6 +529,37 @@ class Scene:
         k = max(i for i, c0 in enumerate(self.cuts) if t >= c0 - 1e-6)
         return self.feeds[k].get(t - self.cuts[k]), t - self.cuts[k], k
 
+    # --- prompt: chat-style card where the AI prompt types itself out ("show the result" format) ---
+    def prep_prompt(self):
+        self.pf = F_SEMI(52)
+        self.plines = wrap(self.s["prompt"], self.pf, 760)
+        h = 120 + 70 * len(self.plines)
+        self.pcard = card(880, h); self.ph = h
+        self.plabel = text_sprite(self.s.get("label", "MY PROMPT"), F_BOLD(36), fill=ACC)
+
+    def draw_prompt(self, c, t):
+        p = ease_out(prog(t, 0.0, 0.3)); y0 = 820 - self.ph / 2
+        place(c, self.pcard, W / 2, 820 + (1 - p) * 40, alpha=p)
+        place(c, self.plabel, 100 + 40 + self.plabel.width / 2, y0 + 55, alpha=p)
+        total = sum(len(l) for l in self.plines); shown = int(total * clamp((t - 0.25) / max(0.6, self.d * 0.55)))
+        d = ImageDraw.Draw(c); y = y0 + 100
+        for l in self.plines:
+            s_ = l[:max(0, shown)]; shown -= len(l)
+            d.text((140, y), s_, font=self.pf, fill=WHITE)
+            if 0 <= shown + len(l) - len(s_) < 1 and len(s_) < len(l) and int(t * 3) % 2 == 0:
+                d.rectangle((140 + self.pf.getlength(s_) + 4, y + 6, 140 + self.pf.getlength(s_) + 10, y + 56), fill=ACC)
+            y += 70
+
+    # --- result: let the AI-made image fill the screen; small honest label ---
+    def prep_result(self):
+        self.rlabel = pill(self.s.get("label", "AI RESULT"), F_XBOLD(48), fg=BG, bg=ACC, pad=(36, 16))
+        self.rnote = glow(text_sprite(self.s.get("note", ""), F_SEMI(40), fill=WHITE), color=(0, 0, 0), radius=10, strength=1.3) if self.s.get("note") else None
+
+    def draw_result(self, c, t):
+        p = ease_back(prog(t, 0.05, 0.4))
+        place(c, self.rlabel, W / 2, 330, alpha=clamp(p), scale=0.8 + 0.2 * p)
+        if self.rnote: place(c, self.rnote, W / 2, 1180, alpha=clamp(p))
+
     # --- frame ---
     def draw(self, c, t):
         if self.kicker:

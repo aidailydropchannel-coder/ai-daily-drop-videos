@@ -163,6 +163,29 @@ class Voice:
         return np.concatenate(audio)
 
 
+def speak_natural(voice_obj, text, voice="af_heart", speed=1.15, seed=0):
+    """More human delivery: speak sentence by sentence (and long clauses separately) with slightly varied speed
+    and natural, varied pauses instead of one flat read. Questions/exclamations a touch livelier."""
+    import random
+    rnd = random.Random(seed)
+    parts = re.findall(r"[^.!?]+[.!?]*", text.strip())
+    out = []
+    for p in parts:
+        p = p.strip()
+        if not p: continue
+        clauses = re.split(r"(?<=,)\s+", p) if len(p.split()) > 9 else [p]
+        for ci, cl in enumerate(clauses):
+            sp = speed * rnd.uniform(0.97, 1.03) * (1.03 if p.endswith(("?", "!")) else 1.0)
+            a = voice_obj.speak(cl, voice, sp)
+            idx = np.where(np.abs(a) > 0.008)[0]
+            if len(idx): a = a[max(idx[0] - 120, 0): idx[-1] + 600]
+            out.append(a)
+            last = ci == len(clauses) - 1
+            gap = rnd.uniform(0.26, 0.40) if last else rnd.uniform(0.12, 0.20)
+            out.append(np.zeros(int(SR * gap), dtype=np.float32))
+    return np.concatenate(out[:-1]) if out else np.zeros(1, np.float32)
+
+
 def save_wav(path, audio):
     pcm = (np.clip(audio, -1, 1) * 32767).astype(np.int16)
     with wave.open(str(path), "wb") as w:

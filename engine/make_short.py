@@ -128,7 +128,7 @@ def render(vid):
     lint(spec)
     v = V.Voice()
     for i, sc in enumerate(spec["scenes"]):
-        a = v.speak(sc["say"], spec["voice"], spec.get("speed", 1.15))
+        a = V.speak_natural(v, sc["say"], spec["voice"], spec.get("speed", 1.15), seed=i)
         idx = np.where(np.abs(a) > 0.01)[0]; a = a[max(idx[0] - 240, 0): idx[-1] + 2400]
         V.save_wav(bd / f"vo_{i}.wav", a)
     if V.MISSING: print("WARNING spelled-out words (add to CUSTOM in voice.py):", sorted(V.MISSING))

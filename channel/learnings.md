@@ -222,3 +222,16 @@
 - Stock robot: "typing keyboard close up" = dark gaming keyboard; "woman typing smartphone smiling" = chest crop, no phone; "family opening gift box" = bright red gift (good).
 - The stock command's git push took several minutes and the 590 s tool limit killed the wait loop; the Action had finished. Downloading the
   release without a new request: run stock() with git and sleep stubbed out (scratch script), or simply re-run later.
+
+## 2026-12-03 night run (video 019, Thursday -> Fri 4 Dec, NEWS) + weekly report
+- Metricool: 018 (first DEMO) published fine (1MyAZO3rZc8), no ERROR; 016 still pending for Sat 5 Dec. Daily views (YTEV02) filled only to 30 Nov:
+  26 Nov 48, 27 Nov 66, 28 Nov 14, 29 Nov 18, 30 Nov 5 (151 for 26-30 Nov vs 686 for 19-25 Nov). New subs (YTEV01): 15 for 26 Nov-2 Dec vs 13 the week before.
+- Research (free): YouTube Recap 2026 (1 Dec, global) - blog.youtube says nothing about AI -> skipped as an AI story. ChatGPT live event search (30 Nov, free, US only) - too narrow.
+  Gemini 4 Live (2 Dec) - Google again. Picked Meta's 2 Dec rule: unlabeled realistic AI content gets no recommendations on Instagram/Facebook (broad, non-Google, affects every creator).
+- Meta's newsroom page could be fetched when its URL came from a WebSearch result (about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content/ carries the 2 Dec 2026 update);
+  the variant URL quoted inside MediaNama timed out (PROVENANCE_REQUIRED). Search for the official URL first.
+- Video 019: question hook, brand word 1, kicker "INSTAGRAM · NEW RULE", bf_emma, ~66 words = 24.5 s (first cut 25.7 s; the repeated brand in line 1 cost ~1 s).
+- Independent review: FIX. Applied: (1) shorter line 1, (2) 13-char headline line "WITH NO LABEL" touched the edges -> "NO LABEL?", (3) washed-out couple at frame 0 -> hand scrolling phone,
+  (4) scene-2 subtitle unreadable on a bright blurry clip -> kept the darker woman-on-stairs clip, (5) "hides" overstated -> title "Instagram Stops Recommending Unlabeled AI Posts", thumb "WON'T PUSH IT".
+- Stock robot: "phone screen social media" = dark purple bedroom; "photographer camera outdoor" = snowy mountains; "artist drawing tablet" = anime train; "friends laughing phone outdoor" = dog in park;
+  "group friends selfie" = kids running in alley; "person scrolling phone couch" = tagged ai generated; "phone camera taking photo street" = drone traffic. Good: "hand drawing sketchbook", "friends looking smartphone together" (hand + phone, bright).

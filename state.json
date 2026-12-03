@@ -3,7 +3,7 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 1,
+ "next_voice_index": 0,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 5,
+ "next_music_index": 6,
  "videos": [
   {
    "id": "001v2",
@@ -319,14 +319,34 @@
    "cloudinary": "ai-daily-drop/018-chatgpt-christmas-card",
    "thumbnail": "ai-daily-drop/018-chatgpt-christmas-card-thumb",
    "ai_image": "ai-daily-drop/018-chatgpt-christmas-card-result",
-   "status": "scheduled",
+   "status": "published",
    "title": "ChatGPT Christmas Card From 1 Sentence (Free) 🎄",
+   "review": "FIX (5 fixes applied)",
+   "youtube_id": "1MyAZO3rZc8"
+  },
+  {
+   "id": "019-instagram-ai-label",
+   "story": "Instagram/Facebook: unlabeled realistic AI images, videos and audio ineligible for recommendations from 2 Dec 2026; repeat offenders' accounts can lose recommendations; cartoons/stylized and minor AI edits exempt; fix = add AI label or request review (Meta Newsroom update 2 Dec 2026 on 'Our Approach to Labeling AI-Generated Content'; TechCrunch 2 Dec; MediaNama)",
+   "format": "news",
+   "pillar": "biggest-ai-news",
+   "hook_style": "question",
+   "voice": "bf_emma",
+   "music": "resolution-or-reflection-the-grey-room-clark-sims",
+   "length_s": 24.5,
+   "slot_pkt": "2026-12-04T16:00",
+   "slot": "A",
+   "metricool_post_id": 453046665,
+   "metricool_uuid": "6652328812408751163",
+   "cloudinary": "ai-daily-drop/019-instagram-ai-label",
+   "thumbnail": "ai-daily-drop/019-instagram-ai-label-thumb",
+   "status": "scheduled",
+   "title": "Instagram Stops Recommending Unlabeled AI Posts 🚫",
    "review": "FIX (5 fixes applied)"
   }
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 3
+  "2026-12": 4
  },
  "hook_styles": [
   "shock-claim",
@@ -336,7 +356,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 19,
+ "next_video_number": 20,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",

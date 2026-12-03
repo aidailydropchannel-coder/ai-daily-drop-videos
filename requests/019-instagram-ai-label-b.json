@@ -1,0 +1,35 @@
+{
+ "id": "019-instagram-ai-label-b",
+ "items": [
+  {
+   "name": "s0_1",
+   "q": "phone camera taking photo street",
+   "kind": "video"
+  },
+  {
+   "name": "s0_2",
+   "q": "photographer taking picture city",
+   "kind": "video"
+  },
+  {
+   "name": "s2_1",
+   "q": "man reading phone street",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "q": "hand drawing sketchbook",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "friends looking smartphone together",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "people taking photo smartphone",
+   "kind": "video"
+  }
+ ]
+}

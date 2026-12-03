@@ -38,8 +38,13 @@
    "say": "Instagram AI posts with no label? Instagram now hides them from new viewers.",
    "footage": [
     "hand scrolling smartphone feed",
-    "phone screen social media",
-    "photographer camera outdoor"
+    "phone camera taking photo street",
+    "photographer taking picture city"
+   ],
+   "clips": [
+    "s0_0.mp4@1",
+    "s0_1.mp4@1",
+    "s0_2.mp4@1"
    ]
   },
   {
@@ -52,6 +57,10 @@
    "footage": [
     "photo editing laptop",
     "smartphone taking photo"
+   ],
+   "clips": [
+    "s1_0.mp4@1",
+    "s1_1.mp4@1"
    ]
   },
   {
@@ -62,8 +71,12 @@
    "subtitle": "can lose reach",
    "say": "Keep doing it, and your whole account can stop being recommended.",
    "footage": [
-    "man looking phone worried",
-    "person scrolling phone couch"
+    "woman looking phone stairs",
+    "man reading phone street"
+   ],
+   "clips": [
+    "s2_0.mp4@1",
+    "s2_1.mp4@1"
    ]
   },
   {
@@ -74,8 +87,12 @@
    "subtitle": "+ small AI edits",
    "say": "Cartoons and small AI edits don't need a label.",
    "footage": [
-    "artist drawing tablet",
+    "hand drawing sketchbook",
     "colorful illustration painting"
+   ],
+   "clips": [
+    "s3_0.mp4@1",
+    "s3_1.mp4@1"
    ]
   },
   {
@@ -89,6 +106,10 @@
    "footage": [
     "finger tapping phone screen",
     "young man smartphone smiling"
+   ],
+   "clips": [
+    "s4_0.mp4@1",
+    "s4_1.mp4@1"
    ]
   },
   {
@@ -100,8 +121,12 @@
    ],
    "say": "Will you label your Instagram AI posts? Follow AI Daily Drop.",
    "footage": [
-    "friends laughing phone outdoor",
-    "group friends selfie"
+    "friends looking smartphone together",
+    "people taking photo smartphone"
+   ],
+   "clips": [
+    "s5_0.mp4@1",
+    "s5_1.mp4@1"
    ]
   }
  ],

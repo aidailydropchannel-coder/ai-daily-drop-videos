@@ -1,0 +1,70 @@
+{
+ "id": "019-instagram-ai-label",
+ "items": [
+  {
+   "name": "s0_0",
+   "q": "hand scrolling smartphone feed",
+   "kind": "video"
+  },
+  {
+   "name": "s0_1",
+   "q": "phone screen social media",
+   "kind": "video"
+  },
+  {
+   "name": "s0_2",
+   "q": "photographer camera outdoor",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "q": "photo editing laptop",
+   "kind": "video"
+  },
+  {
+   "name": "s1_1",
+   "q": "smartphone taking photo",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "man looking phone worried",
+   "kind": "video"
+  },
+  {
+   "name": "s2_1",
+   "q": "person scrolling phone couch",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "q": "artist drawing tablet",
+   "kind": "video"
+  },
+  {
+   "name": "s3_1",
+   "q": "colorful illustration painting",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "finger tapping phone screen",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "young man smartphone smiling",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "friends laughing phone outdoor",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "group friends selfie",
+   "kind": "video"
+  }
+ ]
+}

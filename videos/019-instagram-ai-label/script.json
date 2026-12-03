@@ -1,0 +1,118 @@
+{
+ "id": "019-instagram-ai-label",
+ "voice": "bf_emma",
+ "speed": 1.15,
+ "music": "resolution-or-reflection-the-grey-room-clark-sims",
+ "series": "",
+ "title": "Instagram Now Hides Unlabeled AI Posts 🚫",
+ "description": "Instagram now hides realistic AI posts that have no AI label: since December 2, 2026, Meta makes unlabeled realistic AI images, videos and audio ineligible for recommendations on Instagram and Facebook, so new viewers stop seeing them. Accounts that keep posting unlabeled AI content can lose recommendations too. Cartoons, clearly stylized art and small AI edits don't need a label; to fix a flagged post, add the AI label or request a review.\nFull AI news every Sunday: AI News This Week on our channel.\n\nWill you label your Instagram AI posts? Tell us in the comments!\n\n🔔 Follow AI Daily Drop: Free AI Tool #2 drops Tuesday.\n\nSource: Meta Newsroom, \"Our Approach to Labeling AI-Generated Content and Manipulated Media\" (update December 2, 2026); TechCrunch, \"Instagram cracks down on undisclosed realistic AI-generated content\" (December 2, 2026); MediaNama\n\n#AItools #AInews #Shorts #Instagram #AIlabel",
+ "tags": [
+  "Instagram",
+  "Instagram AI",
+  "Instagram AI label",
+  "Instagram AI rules",
+  "AI generated content",
+  "Instagram reach",
+  "Meta AI label",
+  "Instagram update",
+  "AI images",
+  "AI news",
+  "Instagram creators"
+ ],
+ "sources": [
+  "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content/",
+  "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
+  "https://www.medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook/",
+  "https://help.instagram.com/761121959519495"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "INSTAGRAM · NEW RULE",
+   "headline": [
+    "AI POSTS",
+    "WITH NO LABEL",
+    "GET HIDDEN"
+   ],
+   "accent_line": 2,
+   "say": "Instagram AI posts with no label? Instagram now hides them from new viewers.",
+   "footage": [
+    "hand scrolling smartphone feed",
+    "phone screen social media",
+    "photographer camera outdoor"
+   ]
+  },
+  {
+   "type": "feature",
+   "kicker": "SINCE DECEMBER 2",
+   "icon": "shield",
+   "title": "No label",
+   "subtitle": "= no recommendations",
+   "say": "Since December second, realistic AI photos, videos and audio without a label stop being recommended.",
+   "footage": [
+    "photo editing laptop",
+    "smartphone taking photo"
+   ]
+  },
+  {
+   "type": "feature",
+   "kicker": "KEEP DOING IT?",
+   "icon": "lock",
+   "title": "Whole account",
+   "subtitle": "can lose reach",
+   "say": "Keep doing it, and your whole account can stop being recommended.",
+   "footage": [
+    "man looking phone worried",
+    "person scrolling phone couch"
+   ]
+  },
+  {
+   "type": "feature",
+   "kicker": "NO LABEL NEEDED",
+   "icon": "pen",
+   "title": "Cartoons",
+   "subtitle": "+ small AI edits",
+   "say": "Cartoons and small AI edits don't need a label.",
+   "footage": [
+    "artist drawing tablet",
+    "colorful illustration painting"
+   ]
+  },
+  {
+   "type": "flow",
+   "kicker": "THE FIX",
+   "left": "AI label on",
+   "right": "Or ask review",
+   "icon_left": "spark",
+   "icon_right": "chat",
+   "say": "The fix: turn on the AI label when you post, or ask for a review.",
+   "footage": [
+    "finger tapping phone screen",
+    "young man smartphone smiling"
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "COMMENT BELOW",
+   "headline": [
+    "Will you",
+    "label yours?"
+   ],
+   "say": "Will you label your Instagram AI posts? Follow AI Daily Drop.",
+   "footage": [
+    "friends laughing phone outdoor",
+    "group friends selfie"
+   ]
+  }
+ ],
+ "first_comment": "Can you tell AI photos from real ones on your feed? Always, sometimes or never 👇",
+ "thumb": {
+  "lines": [
+   "NO AI LABEL?",
+   "INSTAGRAM",
+   "HIDES IT"
+  ],
+  "accent": 2,
+  "badge": "NEW"
+ }
+}

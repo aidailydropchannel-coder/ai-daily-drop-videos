@@ -339,9 +339,10 @@
    "metricool_uuid": "6652328812408751163",
    "cloudinary": "ai-daily-drop/019-instagram-ai-label",
    "thumbnail": "ai-daily-drop/019-instagram-ai-label-thumb",
-   "status": "scheduled",
+   "status": "published",
    "title": "Instagram Stops Recommending Unlabeled AI Posts 🚫",
-   "review": "FIX (5 fixes applied)"
+   "review": "FIX (5 fixes applied)",
+   "youtube_id": "S4zgj4voSek"
   }
  ],
  "posts_this_month": {
@@ -382,5 +383,14 @@
   "3 AI Tools You Missed": 1
  },
  "long_voice": "bm_george",
- "voice_note": "2 Dec 2026 growth analysis: bm_george dropped from Shorts (lowest engaged % in every week, 4 Shorts); he stays the narrator of the Sunday long video (long_voice)."
+ "voice_note": "2 Dec 2026 growth analysis: bm_george dropped from Shorts (lowest engaged % in every week, 4 Shorts); he stays the narrator of the Sunday long video (long_voice).",
+ "accent_rotation": [
+  "yellow",
+  "coral",
+  "lime",
+  "orange",
+  "cyan"
+ ],
+ "next_accent_index": 0,
+ "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake."
 }

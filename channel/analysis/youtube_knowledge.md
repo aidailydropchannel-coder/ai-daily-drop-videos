@@ -49,3 +49,24 @@ Sources: https://www.truefuturemedia.com/articles/youtube-shorts-algorithm-data-
 https://virvid.ai/blog/looping-structure-shorts-retention-2026
 Next topics to rotate: titles/thumbnails CTR (long video); long-video watch time; series/playlists; posting cadence;
 what monetised faceless channels did; Shorts in YouTube search (30% of our Shorts views).
+
+## 2026-12-05 - When the Shorts feed stops; templated / inauthentic content (evidence: medium for policy, weak for reach)
+- YouTube Help, channel monetization policies (inauthentic content, renamed from "repetitious" on 15 Jul 2025): "Generic or
+  repetitive content includes content that looks like it's made with a template"; "Channels where content feels
+  interchangeable from video to video are not allowed to monetize"; AI use is fine when "the final product must still
+  demonstrate your creative vision". The page covers monetization (YPP), not recommendations.
+- TechCrunch, 20 Jul 2026: YouTube's July 2026 clarification defines three inauthentic types (generic/template/easily
+  AI-made; distressing; AI personas of real people on sensitive topics); channels with too much of them lose YPP. Matt
+  Halprin: the target is AI videos that are "very generic and don't really have a narrative arc". No statement on reach.
+- Todd Sherman (Shorts lead, Creator Insider Q&A, Aug 2023, via outlierkit/TechCrunch): a new Short is shown to "a set of
+  people that may enjoy your video and depending on how that goes, it may get a lot more traffic"; early views are
+  "exploratory"; there is no reward for posting a set number of Shorts a day. YouTube gives no official reason for a
+  sudden drop to zero; third-party "shadowban" articles are speculation.
+- Takeaway for us: (1) every Short must look and feel different (accent, layout, structure, a real visual payoff), both for
+  viewers and for YPP review later; (2) the only lever we control for the feed test is the swipe decision in second 1.
+Sources: https://support.google.com/youtube/answer/1311392?hl=en ;
+https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/ ;
+https://outlierkit.com/resources/youtube-shorts-algorithm/ ;
+https://techcrunch.com/2023/08/25/youtube-demystifies-the-shorts-algorithm-views-and-answers-other-creator-questions/
+Next topics to rotate: titles/thumbnails CTR (long video); long-video watch time; series/playlists; what monetised
+faceless channels did; Shorts in YouTube search.

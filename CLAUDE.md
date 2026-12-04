@@ -32,6 +32,7 @@ The "AI Daily Drop growth analysis" task (Wed + Sat nights) owns vidIQ credits, 
 1. Read `channel/analysis/latest.md` and follow its "Rules for the next videos" exactly (they override older rules here).
 2. Metricool (free, no credits) for quick numbers: `getAnalyticsDataByMetrics` brandId 7983937, channel totals
    `["YTEV01","YTEV02","YTEV05","YTEV06"]`; publication ids/status via `getScheduledPosts`.
+   YTEV01 = the CURRENT subscriber total (never add its daily values up); new subs = YTEV05, lost = YTEV06.
 
 ### 1b. Quick research step (free, every night)
 Before picking the story, spend a few searches on what is hot TODAY: web search for AI tools/features trending in the last
@@ -55,7 +56,8 @@ Copy the format of `videos/001v2/script.json`. Rules that make people stay:
 - One idea per scene, plain words, short sentences. Include 1-2 concrete numbers when the source has them.
 - End with a question to drive comments + "Follow AI Daily Drop" in <= 12 words, echoing the hook word (loop);
   "next episode" details go in the description, not the voice.
-- Scene types: hook, flow, feature, stat, cta (see engine/render.py). Use 2-3 `footage` search phrases per scene
+- Scene types: hook, flow, feature, stat, cta, prompt, result (see engine/render.py). Set `"accent"` from state.json
+  accent_rotation (advance next_accent_index) and vary the scene order and headline_y so no two Shorts look alike. Use 2-3 `footage` search phrases per scene
   (concrete, visual, 2-4 words: "hand scrolling smartphone", "woman laptop office", "city traffic night").
 - Voice: next in `state.json` voice_rotation (Shorts: am_michael -> bf_emma; bm_george is only the long-video narrator,
   `long_voice`). Music: next in music_rotation.
@@ -106,6 +108,7 @@ for fine control (`file.mp4@start_seconds`).
 
 ### 5. Render and check
 `python3 engine/make_short.py render <id>` -> videos/<id>/final.mp4 + check frames in build/<id>/.
+It ends with a frame-0 check (brightness 100+, background detail 2+): fix any RULE WARNING it prints.
 The render also writes videos/<id>/thumb.jpg. Look at the check frames AND the thumbnail: text readable, nothing overlapping, footage fits the words. Fix and re-render if not.
 Fix any word printed in "spelled-out words" warning.
 

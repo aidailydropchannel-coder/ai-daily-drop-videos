@@ -235,3 +235,16 @@
   (4) scene-2 subtitle unreadable on a bright blurry clip -> kept the darker woman-on-stairs clip, (5) "hides" overstated -> title "Instagram Stops Recommending Unlabeled AI Posts", thumb "WON'T PUSH IT".
 - Stock robot: "phone screen social media" = dark purple bedroom; "photographer camera outdoor" = snowy mountains; "artist drawing tablet" = anime train; "friends laughing phone outdoor" = dog in park;
   "group friends selfie" = kids running in alley; "person scrolling phone couch" = tagged ai generated; "phone camera taking photo street" = drone traffic. Good: "hand drawing sketchbook", "friends looking smartphone together" (hand + phone, bright).
+
+## 2026-12-05 growth analysis (Sat 02:10 PKT)
+- vidIQ 7 Nov-4 Dec (15 credits, 45 left to 12 Dec): 2,737 views in Analytics + 37 public on 018/019. **Shorts feed: 2 views
+  28 Nov-4 Dec** (545 in 17 Nov-1 Dec); YouTube search 41. 017 = 4 views in 3 days, 018 (DEMO) = 29 in 2 days, 019 = 8 in 1 day.
+- **Correction: 4 subscribers, not ~29.** Metricool YTEV01 is the current total (aggregation LAST); earlier runs summed it.
+  Use YTEV05 (gained) / YTEV06 (lost) or vidIQ subscribersGained for new subs.
+- Frame-0 measurement: every stock opener 003-019 has background detail 0.6-1.4 (soft/bokeh + navy grade) and 015-019
+  brightness 77-90; 018's real AI image = detail 6.1. Frames at 0/1/3 s identical in 017 and 019.
+- YouTube inauthentic-content policy names template-looking, interchangeable videos as not monetizable: our identical
+  layout is a YPP risk even if it is not what killed reach.
+- Engine: script.json `"accent"` (yellow/coral/lime/orange/cyan; render + thumbnail) with state `accent_rotation`;
+  lint warns on a stock-only scene 0; render ends with a frame-0 brightness/detail check (`make_short.py frame0 <id>`).
+- Scheduled tasks checked: nightly Mon-Thu 23:34, Sunday tutorial 10:40 and this analysis are all live (scheduled_tasks.md done).

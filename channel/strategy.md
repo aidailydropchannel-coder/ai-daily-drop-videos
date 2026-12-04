@@ -77,14 +77,14 @@ compliance audit is approved (unaudited API uploads are locked to private, so it
   Sun: long video "AI News This Week".
 - The growth analysis task (Wed + Sat nights) reviews this plan every few days and may change it based on data.
 
-## Update 2026-11-25 (growth analysis: ~2,350 views, ~11 subs)
+## Update 2026-11-25 (growth analysis: ~2,350 views; subs misread, real total ~3)
 - Biggest problem now: reach. Engaged views rose to ~27% but new Shorts stall at 13-150 views (avg viewed 38-52%).
 - First second: brand name in a big scene-0 pill + in the first spoken words; bright scene-0 footage (engine now lifts
   brightness/saturation). End CTA names the next numbered episode.
 - Funnel: Shorts -> weekly long video (watch hours + 2 subs from 37 views on L001). Owner can link each Short to the latest
   long video with YouTube's "Related video" field (Studio only; Metricool cannot).
 
-## Update 2026-11-28 (growth analysis: ~2,580 views, ~21 subs)
+## Update 2026-11-28 (growth analysis: ~2,580 views; subs misread, real total ~3)
 - Pattern over 13 Shorts: <= 27 s Shorts average 56% viewed, 28-29 s 48%, 31-37 s 43%. New length target **22-25 s**
   (~62-70 words). Best so far: 012 "Free AI Tool #1" at 25.1 s = 65% viewed.
 - Engine: headline lines now have a dark outline + soft dark band so they stay readable on the brighter footage.
@@ -92,10 +92,19 @@ compliance audit is approved (unaudited API uploads are locked to private, so it
 - Topic angle to test (from niche outliers, signal only): one free product + a concrete result for a named group
   ("for students", "for your job interview", "for office work").
 
-## Update 2026-12-02 (growth analysis: ~2,724 views, ~29 subs)
+## Update 2026-12-02 (growth analysis: ~2,724 views; subs were misread as ~29, real total ~4)
 - Reach is the problem: ~36 views a day, Shorts stall at 14-160 views, 10-29% engaged. ~30% of Shorts views come from
   YouTube search by product name -> keyword-first titles matter.
 - Voices: Shorts use am_michael + bf_emma; bm_george (lowest engaged % in every week) narrates only the Sunday long video.
 - Brand variety: max 2 Google/Gemini Shorts in a row; aim to cover ChatGPT, Meta apps, YouTube/TikTok, Claude, phones.
 - End line: <= 12 words, loops back to the hook word + "Follow AI Daily Drop." (next-episode info in the description).
 - Scene-0 shot must look different from every Short of the last 7 days (no repeated stock "woman with phone").
+
+## Update 2026-12-05 (growth analysis: ~2,770 views, 4 subscribers)
+- The Shorts feed stopped testing our Shorts (2 feed views in 7 days). Search on product names is the only steady source.
+- Biggest lever: stop looking like a template. Each Short opens on the REAL thing (AI result or official product image),
+  sharp and bright, and changes on screen within 1 s; accent colour, headline position and scene order rotate per video.
+- DEMO ("show the result") is the lead format: 018 was the only new Short with feed-like early views (1 video, a signal).
+- YouTube's inauthentic-content policy (template-looking, interchangeable videos are not monetizable) is now a design
+  constraint: every video needs a visible point of view (a real result we made, a real test, a clear verdict).
+- Measure with engaged views, viewed-vs-swiped (Studio) and new subs (YTEV05 / vidIQ), never YTEV01 sums.

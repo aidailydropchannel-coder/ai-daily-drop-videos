@@ -117,15 +117,39 @@ def lint(spec):
     for k in ("title", "description"):
         if re.search(r"[<>]", spec.get(k, "")): warns.append(f"'<' or '>' in {k} (YouTube rejects it; use →)")
     if len(spec.get("title", "")) > 60: warns.append("title over 60 characters")
+    # 2026-12-05: the only recent Short whose frame 0 showed the real thing (018, AI result image) out-viewed the
+    # blurred-stock openers 3-7x. Scene 0 must show the product/result itself.
+    if scenes and not any(isinstance(f, dict) and f.get("url") for f in scenes[0].get("footage", [])):
+        warns.append("scene 0 has no real image (official product image or AI result as {\"url\": ...}) - stock-only opener")
+    if spec.get("accent", "cyan") not in ACCENT_NAMES: warns.append(f"accent '{spec.get('accent')}' unknown (use {ACCENT_NAMES})")
     for w in warns: print("RULE WARNING:", w)
     return warns
 
 
+ACCENT_NAMES = ["cyan", "yellow", "coral", "lime", "orange"]
+
+
+def frame0_check(path):
+    """Brightness + background detail of frame 0 (scroll-stop test). Calibrated 2026-12-05: blurred stock openers
+    (003-019) = mean 50-100, detail 0.6-1.4; 018 (sharp AI image) = 105 / 6.1; 012 (best of late Nov) = 141 / 1.0."""
+    import numpy as np
+    from PIL import Image, ImageFilter
+    sh("ffmpeg", "-loglevel", "error", "-y", "-ss", "0.1", "-i", str(path), "-frames:v", "1", "/tmp/_f0.png")
+    im = Image.open("/tmp/_f0.png").convert("L")
+    mean = float(np.asarray(im, np.float32).mean())
+    detail = float(np.asarray(im.filter(ImageFilter.FIND_EDGES), np.float32)[1450:1850].mean())
+    print(f"frame 0: brightness {mean:.0f} (aim 100+), background detail {detail:.1f} (aim 2+)")
+    if mean < 85: print("RULE WARNING: frame 0 is dark - use a brighter scene-0 image/clip")
+    if detail < 2: print("RULE WARNING: frame 0 background is soft/blurry - show a sharp product/result image")
+
+
 def render(vid):
-    import voice as V, numpy as np
-    from render import render as do_render
+    import os
     spec = load(vid); bd = build_dir(vid)
     lint(spec)
+    os.environ["AIDD_ACCENT"] = spec.get("accent", "cyan")   # must be set before render/thumbnail are imported
+    import voice as V, numpy as np
+    from render import render as do_render
     v = V.Voice()
     for i, sc in enumerate(spec["scenes"]):
         a = V.speak_natural(v, sc["say"], spec["voice"], spec.get("speed", 1.15), seed=i)
@@ -139,6 +163,7 @@ def render(vid):
         sh("ffmpeg", "-loglevel", "error", "-y", "-ss", str(t), "-i", str(out), "-frames:v", "1", "-vf", "scale=360:-2",
            str(bd / f"check_{t}.jpg"))
     print("check frames:", bd)
+    frame0_check(out)
     from thumbnail import make as make_thumb
     make_thumb(vid)
 
@@ -152,3 +177,4 @@ if __name__ == "__main__":
     elif cmd == "render": render(vid)
     elif cmd == "sheet": sheet(vid)
     elif cmd == "lint": lint(load(vid))
+    elif cmd == "frame0": frame0_check(ROOT / "videos" / vid / "final.mp4")

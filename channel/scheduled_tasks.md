@@ -1,3 +1,6 @@
+**Status 2026-12-05: DONE.** Checked by the growth analysis: "AI Daily Drop channel run" runs Mon-Thu 23:34 PKT and
+"AI Daily Drop weekly tutorial video" runs Sundays 10:40 PKT. Nothing left for the owner here.
+
 # Scheduled tasks (wanted setup, 22 Nov 2026)
 
 A scheduled run cannot create or change scheduled tasks without the owner's approval, so these two changes are

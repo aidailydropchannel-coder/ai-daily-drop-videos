@@ -14,8 +14,13 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 W, H, FPS = 1080, 1920, 30
 BG = (5, 11, 26)
 NAVY = (14, 42, 82)
-ACC = (34, 211, 238)
-ACC_LIGHT = (125, 236, 255)
+# Accent colour per video (2026-12-05 growth analysis: every Short looked identical; YouTube's inauthentic-content
+# policy names "content that looks like it's made with a template"). make_short.py sets AIDD_ACCENT from
+# script.json "accent" (see ACCENTS) before importing this module; default = the original cyan.
+ACCENTS = {"cyan": ((34, 211, 238), (125, 236, 255)), "yellow": ((255, 200, 0), (255, 226, 92)),
+           "coral": ((255, 77, 109), (255, 138, 160)), "lime": ((132, 225, 40), (190, 245, 120)),
+           "orange": ((255, 128, 24), (255, 178, 102))}
+ACC, ACC_LIGHT = ACCENTS.get(os.environ.get("AIDD_ACCENT", "cyan"), ACCENTS["cyan"])
 WHITE = (255, 255, 255)
 MUTED = (194, 206, 223)
 FONT_DIR = "/usr/share/fonts/opentype/inter/"

@@ -56,13 +56,22 @@
        "FOR $0"
       ],
       "accent": 1
-     }
+     },
+     "clips": [
+      "g0_0_0.png",
+      "g0_0_1.mp4@1",
+      "g0_0_2.mp4@1"
+     ]
     },
     {
      "say": "In the next five minutes, I'll show you how to start safely, the prompts that actually work, and the free limits nobody explains.",
      "footage": [
       "hands typing laptop",
       "young man phone street"
+     ],
+     "clips": [
+      "g0_1_0.mp4@1",
+      "g0_1_1.mp4@1"
      ]
     }
    ]
@@ -86,20 +95,32 @@
       "icon": "shield",
       "title": "Official only",
       "subtitle": "chatgpt.com, or the app made by OpenAI."
-     }
+     },
+     "clips": [
+      "g2_0_0.mp4@1",
+      "g2_0_1.mp4@1"
+     ]
     },
     {
      "say": "App stores are full of look-alike apps that charge a weekly fee. Before you install, check that the developer name says OpenAI.",
      "footage": [
       "man looking phone confused",
       "finger scrolling smartphone"
+     ],
+     "clips": [
+      "g2_1_0.mp4@1",
+      "g2_1_1.mp4@1"
      ]
     },
     {
      "say": "Sign up with your Google, Apple or Microsoft account, or with any email address. You don't need a card for the free plan.",
      "footage": [
       "woman phone cafe",
-      "credit card wallet"
+      "wallet cash hand"
+     ],
+     "clips": [
+      "g2_2_0.mp4@1",
+      "g2_2_1.mp4@1"
      ]
     },
     {
@@ -114,13 +135,20 @@
       "suffix": "",
       "label": "ChatGPT Free plan",
       "note": "No card needed · not a trial"
-     }
+     },
+     "clips": [
+      "g2_3_0.mp4@1"
+     ]
     },
     {
      "say": "Once you're in, you'll see one message box. Your old chats are saved in the side menu, so you can always come back to them later.",
      "footage": [
       "woman tablet sofa",
       "man laptop kitchen"
+     ],
+     "clips": [
+      "g2_4_0.mp4@1",
+      "g2_4_1.mp4@1"
      ]
     }
    ]
@@ -135,46 +163,63 @@
      "footage": [
       "bored man laptop",
       "typing keyboard closeup"
+     ],
+     "clips": [
+      "g3_0_0.mp4@1",
+      "g3_0_1.mp4@1"
      ]
     },
     {
      "say": "Use this simple formula instead: who ChatGPT should be, what you want, and how the answer should look.",
      "footage": [
       "notebook pen writing",
-      "woman thinking desk"
+      "woman writing notebook desk"
      ],
      "graphic": {
       "type": "feature",
       "icon": "chat",
       "title": "Who + What + How",
       "subtitle": "A role, a task, and a format, in one message."
-     }
+     },
+     "clips": [
+      "g3_1_0.mp4@1",
+      "g3_1_1.mp4@1"
+     ]
     },
     {
      "say": "For example: act as a friendly English teacher. Explain the difference between affect and effect, in three short examples.",
      "footage": [
-      "teacher classroom",
-      "student writing notes"
+      "teacher explaining whiteboard",
+      "girl writing notebook bright"
      ],
      "graphic": {
       "type": "prompt",
       "label": "TRY THIS PROMPT",
       "text": "Act as a friendly English teacher. Explain the difference between affect and effect in 3 short examples."
-     }
+     },
+     "clips": [
+      "g3_2_0.mp4@1",
+      "g3_2_1.mp4@1"
+     ]
     },
     {
      "say": "If the answer isn't right, don't start over. Just reply: make it shorter, or, explain it like I'm ten. ChatGPT remembers everything earlier in the same chat.",
      "footage": [
-      "man smiling phone",
-      "girl studying home",
+      "young man smiling smartphone",
+      "girl studying desk daylight",
       "hand holding smartphone"
+     ],
+     "clips": [
+      "g3_3_0.mp4@1",
+      "g3_3_1.mp4@1",
+      "g3_3_2.mp4@1"
      ]
     },
     {
      "say": "For harder questions, like maths or planning a trip, open the plus menu in the mobile app and choose Think. It takes longer, but it reasons step by step before it answers.",
      "footage": [
-      "math formulas blackboard",
-      "travel map planning",
+      "student solving math notebook",
+      "couple planning trip map",
       "man thinking window"
      ],
      "graphic": {
@@ -182,7 +227,12 @@
       "icon": "spark",
       "title": "Think",
       "subtitle": "Mobile app: + menu → Think, for harder questions."
-     }
+     },
+     "clips": [
+      "g3_4_0.mp4@1",
+      "g3_4_1.mp4@1",
+      "g3_4_2.mp4@1"
+     ]
     }
    ]
   },
@@ -196,40 +246,61 @@
      "footage": [
       "world map globe",
       "laptop screen typing"
+     ],
+     "clips": [
+      "g4_0_0.mp4@1",
+      "g4_0_1.mp4@1"
      ]
     },
     {
      "say": "Ask about today's news, prices, or a shop's opening hours. ChatGPT reads current web pages, and shows you the links it used.",
      "footage": [
-      "newspaper coffee morning",
+      "man reading newspaper",
       "shop open sign",
       "woman shopping phone"
+     ],
+     "clips": [
+      "g4_1_0.mp4@1",
+      "g4_1_1.mp4@1",
+      "g4_1_2.mp4@1"
      ]
     },
     {
      "say": "Try this: find three free online courses to learn Excel, with links.",
      "footage": [
-      "online learning laptop",
-      "spreadsheet computer"
+      "woman online class laptop",
+      "spreadsheet laptop screen"
      ],
      "graphic": {
       "type": "prompt",
       "label": "TRY THIS PROMPT",
       "text": "Find 3 free online courses to learn Excel, with links."
-     }
+     },
+     "clips": [
+      "g4_2_0.mp4@1",
+      "g4_2_1.mp4@1"
+     ]
     },
     {
      "say": "Or plan something real: find a cheap weekend trip from my city, with prices and three places to eat. It's like a search engine that writes the summary for you.",
      "footage": [
-      "train station travel",
+      "train platform people",
       "friends travel city"
+     ],
+     "clips": [
+      "g4_3_0.mp4@1",
+      "g4_3_1.mp4@1"
      ]
     },
     {
      "say": "Then tap a link, and check anything important yourself, because AI can still get facts wrong.",
      "footage": [
       "woman reading laptop",
-      "checklist pen"
+      "checklist notebook pen"
+     ],
+     "clips": [
+      "g4_4_0.mp4@1",
+      "g4_4_1.mp4@1"
      ]
     }
    ]
@@ -250,14 +321,23 @@
       "icon": "spark",
       "title": "Tap +",
       "subtitle": "Add a photo or a file to any message."
-     }
+     },
+     "clips": [
+      "g5_0_0.mp4@1",
+      "g5_0_1.mp4@1"
+     ]
     },
     {
      "say": "Snap a homework question, a menu in another language, or a confusing bill, and ask ChatGPT to explain it in simple words.",
      "footage": [
       "student homework desk",
       "restaurant menu table",
-      "paper bills calculator"
+      "paper invoice desk"
+     ],
+     "clips": [
+      "g5_1_0.mp4@1",
+      "g5_1_1.mp4@1",
+      "g5_1_2.mp4@1"
      ]
     },
     {
@@ -270,13 +350,21 @@
       "type": "prompt",
       "label": "TRY THIS PROMPT",
       "text": "Summarize this PDF in 5 bullet points, then give me 10 quiz questions."
-     }
+     },
+     "clips": [
+      "g5_2_0.mp4@1",
+      "g5_2_1.mp4@1"
+     ]
     },
     {
      "say": "Photos work for screenshots too. Send a screenshot of an error message on your computer, and ask what it means and how to fix it.",
      "footage": [
       "computer screen office",
       "man frustrated laptop"
+     ],
+     "clips": [
+      "g5_3_0.mp4@1",
+      "g5_3_1.mp4@1"
      ]
     },
     {
@@ -289,7 +377,10 @@
       "icon": "lock",
       "title": "Keep it private",
       "subtitle": "No passwords, bank details or ID documents."
-     }
+     },
+     "clips": [
+      "g5_4_0.mp4@1"
+     ]
     }
    ]
   },
@@ -303,19 +394,27 @@
      "footage": [
       "artist drawing tablet",
       "colorful paint"
+     ],
+     "clips": [
+      "g6_0_0.mp4@1",
+      "g6_0_1.mp4@1"
      ]
     },
     {
      "say": "We gave an OpenAI image model this prompt: a colourful poster for a bakery called Sweet Crumbs, with the words Grand Opening Saturday.",
      "footage": [
-      "bakery cupcakes",
+      "cupcakes bakery display",
       "coffee shop counter"
      ],
      "graphic": {
       "type": "prompt",
       "label": "THE PROMPT",
       "text": "A colourful poster for a bakery called Sweet Crumbs, with cupcakes and the words Grand Opening Saturday."
-     }
+     },
+     "clips": [
+      "g6_1_0.mp4@1",
+      "g6_1_1.mp4@1"
+     ]
     },
     {
      "say": "And this is what came back. The words are spelled correctly, something older image AIs often got wrong.",
@@ -324,13 +423,20 @@
        "url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796535778/ai-daily-drop/L002-result.png",
        "q": "AI result: bakery poster"
       }
+     ],
+     "clips": [
+      "g6_2_0.png"
      ]
     },
     {
      "say": "In ChatGPT, describe what you want, then ask for changes in plain words, like: make the background blue.",
      "footage": [
-      "woman laptop smiling",
+      "woman laptop happy home",
       "designer working computer"
+     ],
+     "clips": [
+      "g6_3_0.mp4@1",
+      "g6_3_1.mp4@1"
      ]
     }
    ]
@@ -344,20 +450,28 @@
      "say": "Step six: the limits. Everyday text chat on the free plan is unlimited, with safeguards against abuse.",
      "footage": [
       "man texting phone",
-      "friends chatting phones"
+      "friends phones cafe"
      ],
      "graphic": {
       "type": "feature",
       "icon": "chat",
       "title": "Unlimited text chat",
       "subtitle": "Everyday chats, with abuse safeguards."
-     }
+     },
+     "clips": [
+      "g7_0_0.mp4@1",
+      "g7_0_1.mp4@1"
+     ]
     },
     {
      "say": "But images, file uploads, voice, and data analysis each have their own limit. ChatGPT tells you when you hit one, and shows when it resets.",
      "footage": [
-      "stopwatch timer",
+      "hourglass sand",
       "clock wall"
+     ],
+     "clips": [
+      "g7_1_0.mp4@1",
+      "g7_1_1.mp4@1"
      ]
     },
     {
@@ -365,6 +479,10 @@
      "footage": [
       "notebook new page",
       "hand writing notebook"
+     ],
+     "clips": [
+      "g7_2_0.mp4@1",
+      "g7_2_1.mp4@1"
      ]
     },
     {
@@ -378,7 +496,11 @@
       "icon": "mic",
       "title": "Voice chat",
       "subtitle": "Speak instead of typing, with a separate limit."
-     }
+     },
+     "clips": [
+      "g7_3_0.mp4@1",
+      "g7_3_1.mp4@1"
+     ]
     },
     {
      "say": "Free accounts may also see ads in some countries. And for privacy, open Settings, then Data controls, and turn off: Improve the model for everyone.",
@@ -391,7 +513,11 @@
       "icon": "lock",
       "title": "Privacy tip",
       "subtitle": "Data controls: turn off \"Improve the model for everyone\"."
-     }
+     },
+     "clips": [
+      "g7_4_0.mp4@1",
+      "g7_4_1.mp4@1"
+     ]
     }
    ]
   },
@@ -414,7 +540,10 @@
        "Images from a sentence",
        "Know the free limits"
       ]
-     }
+     },
+     "clips": [
+      "g8_0_0.mp4@1"
+     ]
     }
    ]
   },

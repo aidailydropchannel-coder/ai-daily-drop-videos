@@ -248,3 +248,25 @@
 - Engine: script.json `"accent"` (yellow/coral/lime/orange/cyan; render + thumbnail) with state `accent_rotation`;
   lint warns on a stock-only scene 0; render ends with a frame-0 brightness/detail check (`make_short.py frame0 <id>`).
 - Scheduled tasks checked: nightly Mon-Thu 23:34, Sunday tutorial 10:40 and this analysis are all live (scheduled_tasks.md done).
+
+## 2026-12-06 Sunday long video L002 (first SEARCH TUTORIAL)
+- Topic by one vidIQ keyword call (5 credits, 40 left to 12 Dec): "how to use chatgpt for free" = vol 78 / comp 54, ~167k searches a month,
+  top markets IN 39%, PK 33%, BD 10%. Related with lower competition: "chatgpt free" 97/27 (~2.9M), "how to get chatgpt free" 85/37,
+  "chatgpt free unlimited" 77/26. Avoided the "ChatGPT Plus free" hack keywords (high volume but would need misleading claims).
+- Facts from OpenAI Help "ChatGPT Free Tier FAQ" (unlimited everyday text chats with abuse safeguards; search, uploads, image creation,
+  separate tool limits with reset time shown; "context window full" -> new chat; Think via + menu on mobile; ads in some countries;
+  no GPT creation on personal plans). Model names conflict between sources (GPT-5.6 Luna vs GPT-6 Luna) -> no model name said.
+  chatgpt.com/pricing could not be fetched (client error).
+- One GPT Image 2 result (16:9 bakery poster, text spelled right; 5 units, 36 of 50 left). The shell cannot reach res.cloudinary.com:
+  put generated images in footage as {"url"} and the stock robot downloads them.
+- Engine: render_long.py new graphic `prompt` (chat box that types the prompt, label pill, send button) and script key
+  `"chapter_label": "STEP"` (chapter cards said "STORY n").
+- Independent review: FIX. Applied: (1) thumbnail did not name ChatGPT -> "CHATGPT / FREE PLAN" + giant $0 (A, cyan-led);
+  (2) frame-0 headline clashed with the poster's own lettering -> scene 0 = blurred/darkened poster + short line "ChatGPT is free,
+  and here's exactly how to use it.", sharp poster at ~2 s; (3) chapter cards STORY -> STEP; (4) Think shown as a "+ menu -> Think"
+  flow graphic; (5) OPEN neon sign / teddy-bear shots swapped for phone shots. Not done: UI mock-ups of ChatGPT screens (next tutorial:
+  more flow/prompt graphics per step - searchers want to see what to tap).
+- Stock robot (landscape): cartoons/anime for "teacher explaining whiteboard" (green screen), "online learning laptop", "spreadsheet computer",
+  "couple planning trip map" (sky), "wallet cash hand" (clock); "newspaper coffee morning" = AI cat. Good: "woman laptop smiling",
+  "hourglass sand", "man reading newspaper" (man with phone on train).
+- Render 4:42, -14.2 LUFS, true peak -4.3 dBTP, 89 MB (OK for GitHub). Scheduled Sun 6 Dec 21:00 PKT (Metricool 456109932). Dec posts: 5/20.

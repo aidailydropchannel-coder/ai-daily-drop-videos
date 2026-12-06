@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 6,
+ "next_music_index": 0,
  "videos": [
   {
    "id": "001v2",
@@ -282,8 +282,9 @@
    "metricool_uuid": "-5017300657270471822",
    "cloudinary": "ai-daily-drop/016-gemini-training-off",
    "thumbnail": "ai-daily-drop/016-gemini-training-off-thumb",
-   "status": "rescheduled",
-   "note": "1 Dec post FAILED on YouTube: \"invalid video description\" (> characters). Fixed text, moved to Sat 5 Dec 16:00 via update (same Metricool post)."
+   "status": "published",
+   "note": "1 Dec post FAILED on YouTube: \"invalid video description\" (> characters). Fixed text, moved to Sat 5 Dec 16:00 via update (same Metricool post).",
+   "youtube_id": "CrbZParyqRE"
   },
   {
    "id": "017-gemini-skills",
@@ -347,7 +348,7 @@
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 4
+  "2026-12": 5
  },
  "hook_styles": [
   "shock-claim",
@@ -375,9 +376,29 @@
    "cloudinary": "ai-daily-drop/L001-ai-news-this-week",
    "thumbnail": "ai-daily-drop/L001-ai-news-this-week-thumb",
    "youtube_id": "qb5gotN7gDk"
+  },
+  {
+   "id": "L002-how-to-use-chatgpt-for-free",
+   "episode": 2,
+   "format": "tutorial",
+   "title": "How to Use ChatGPT for Free (2026 Beginner Tutorial)",
+   "topic": "Search tutorial: ChatGPT Free plan step by step (sign up safely, who+what+how prompts, Think, web search, photo/PDF uploads, image creation, free limits, ads, privacy toggle). Facts: OpenAI Help 'ChatGPT Free Tier FAQ' (6 Dec 2026) + AI for Mortals + The AI Career Lab",
+   "keyword": "how to use chatgpt for free (vidIQ: volume 78, competition 54, ~167k searches/month, PK 33%, IN 39%); related 'chatgpt free' 97/27, 'how to get chatgpt free' 85/37",
+   "length_s": 282.6,
+   "voice": "bm_george",
+   "music": "anno-domini-beats-all-for-you",
+   "thumbnail_choice": "A",
+   "ai_image": "ai-daily-drop/L002-result",
+   "slot_pkt": "2026-12-06T21:00",
+   "status": "scheduled",
+   "metricool_post_id": 456109932,
+   "metricool_uuid": "-405611280428219622",
+   "cloudinary": "ai-daily-drop/L002-how-to-use-chatgpt-for-free",
+   "thumbnail": "ai-daily-drop/L002-how-to-use-chatgpt-for-free-thumb",
+   "review": "FIX (applied: cleaner frame 0 + shorter first line, thumbnail names ChatGPT, STEP chapter labels, + menu → Think flow graphic, off shots replaced)"
   }
  ],
- "next_long_number": 2,
+ "next_long_number": 3,
  "series_counters": {
   "Free AI Tool": 1,
   "3 AI Tools You Missed": 1

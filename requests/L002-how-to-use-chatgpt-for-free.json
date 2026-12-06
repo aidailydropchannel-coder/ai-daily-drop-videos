@@ -1,0 +1,333 @@
+{
+ "id": "L002-how-to-use-chatgpt-for-free",
+ "orientation": "landscape",
+ "items": [
+  {
+   "name": "g0_0_0",
+   "url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796535778/ai-daily-drop/L002-result.png",
+   "q": "AI result: bakery poster",
+   "kind": "url"
+  },
+  {
+   "name": "g0_0_1",
+   "q": "woman using smartphone smiling",
+   "kind": "video"
+  },
+  {
+   "name": "g0_0_2",
+   "q": "student laptop library",
+   "kind": "video"
+  },
+  {
+   "name": "g0_1_0",
+   "q": "hands typing laptop",
+   "kind": "video"
+  },
+  {
+   "name": "g0_1_1",
+   "q": "young man phone street",
+   "kind": "video"
+  },
+  {
+   "name": "g2_0_0",
+   "q": "laptop browser desk",
+   "kind": "video"
+  },
+  {
+   "name": "g2_0_1",
+   "q": "smartphone app store",
+   "kind": "video"
+  },
+  {
+   "name": "g2_1_0",
+   "q": "man looking phone confused",
+   "kind": "video"
+  },
+  {
+   "name": "g2_1_1",
+   "q": "finger scrolling smartphone",
+   "kind": "video"
+  },
+  {
+   "name": "g2_2_0",
+   "q": "woman phone cafe",
+   "kind": "video"
+  },
+  {
+   "name": "g2_2_1",
+   "q": "credit card wallet",
+   "kind": "video"
+  },
+  {
+   "name": "g2_3_0",
+   "q": "happy woman laptop home",
+   "kind": "video"
+  },
+  {
+   "name": "g2_4_0",
+   "q": "woman tablet sofa",
+   "kind": "video"
+  },
+  {
+   "name": "g2_4_1",
+   "q": "man laptop kitchen",
+   "kind": "video"
+  },
+  {
+   "name": "g3_0_0",
+   "q": "bored man laptop",
+   "kind": "video"
+  },
+  {
+   "name": "g3_0_1",
+   "q": "typing keyboard closeup",
+   "kind": "video"
+  },
+  {
+   "name": "g3_1_0",
+   "q": "notebook pen writing",
+   "kind": "video"
+  },
+  {
+   "name": "g3_1_1",
+   "q": "woman thinking desk",
+   "kind": "video"
+  },
+  {
+   "name": "g3_2_0",
+   "q": "teacher classroom",
+   "kind": "video"
+  },
+  {
+   "name": "g3_2_1",
+   "q": "student writing notes",
+   "kind": "video"
+  },
+  {
+   "name": "g3_3_0",
+   "q": "man smiling phone",
+   "kind": "video"
+  },
+  {
+   "name": "g3_3_1",
+   "q": "girl studying home",
+   "kind": "video"
+  },
+  {
+   "name": "g3_3_2",
+   "q": "hand holding smartphone",
+   "kind": "video"
+  },
+  {
+   "name": "g3_4_0",
+   "q": "math formulas blackboard",
+   "kind": "video"
+  },
+  {
+   "name": "g3_4_1",
+   "q": "travel map planning",
+   "kind": "video"
+  },
+  {
+   "name": "g3_4_2",
+   "q": "man thinking window",
+   "kind": "video"
+  },
+  {
+   "name": "g4_0_0",
+   "q": "world map globe",
+   "kind": "video"
+  },
+  {
+   "name": "g4_0_1",
+   "q": "laptop screen typing",
+   "kind": "video"
+  },
+  {
+   "name": "g4_1_0",
+   "q": "newspaper coffee morning",
+   "kind": "video"
+  },
+  {
+   "name": "g4_1_1",
+   "q": "shop open sign",
+   "kind": "video"
+  },
+  {
+   "name": "g4_1_2",
+   "q": "woman shopping phone",
+   "kind": "video"
+  },
+  {
+   "name": "g4_2_0",
+   "q": "online learning laptop",
+   "kind": "video"
+  },
+  {
+   "name": "g4_2_1",
+   "q": "spreadsheet computer",
+   "kind": "video"
+  },
+  {
+   "name": "g4_3_0",
+   "q": "train station travel",
+   "kind": "video"
+  },
+  {
+   "name": "g4_3_1",
+   "q": "friends travel city",
+   "kind": "video"
+  },
+  {
+   "name": "g4_4_0",
+   "q": "woman reading laptop",
+   "kind": "video"
+  },
+  {
+   "name": "g4_4_1",
+   "q": "checklist pen",
+   "kind": "video"
+  },
+  {
+   "name": "g5_0_0",
+   "q": "finger touch screen",
+   "kind": "video"
+  },
+  {
+   "name": "g5_0_1",
+   "q": "phone camera photo",
+   "kind": "video"
+  },
+  {
+   "name": "g5_1_0",
+   "q": "student homework desk",
+   "kind": "video"
+  },
+  {
+   "name": "g5_1_1",
+   "q": "restaurant menu table",
+   "kind": "video"
+  },
+  {
+   "name": "g5_1_2",
+   "q": "paper bills calculator",
+   "kind": "video"
+  },
+  {
+   "name": "g5_2_0",
+   "q": "documents office desk",
+   "kind": "video"
+  },
+  {
+   "name": "g5_2_1",
+   "q": "student exam study",
+   "kind": "video"
+  },
+  {
+   "name": "g5_3_0",
+   "q": "computer screen office",
+   "kind": "video"
+  },
+  {
+   "name": "g5_3_1",
+   "q": "man frustrated laptop",
+   "kind": "video"
+  },
+  {
+   "name": "g5_4_0",
+   "q": "padlock security",
+   "kind": "video"
+  },
+  {
+   "name": "g6_0_0",
+   "q": "artist drawing tablet",
+   "kind": "video"
+  },
+  {
+   "name": "g6_0_1",
+   "q": "colorful paint",
+   "kind": "video"
+  },
+  {
+   "name": "g6_1_0",
+   "q": "bakery cupcakes",
+   "kind": "video"
+  },
+  {
+   "name": "g6_1_1",
+   "q": "coffee shop counter",
+   "kind": "video"
+  },
+  {
+   "name": "g6_2_0",
+   "url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796535778/ai-daily-drop/L002-result.png",
+   "q": "AI result: bakery poster",
+   "kind": "url"
+  },
+  {
+   "name": "g6_3_0",
+   "q": "woman laptop smiling",
+   "kind": "video"
+  },
+  {
+   "name": "g6_3_1",
+   "q": "designer working computer",
+   "kind": "video"
+  },
+  {
+   "name": "g7_0_0",
+   "q": "man texting phone",
+   "kind": "video"
+  },
+  {
+   "name": "g7_0_1",
+   "q": "friends chatting phones",
+   "kind": "video"
+  },
+  {
+   "name": "g7_1_0",
+   "q": "stopwatch timer",
+   "kind": "video"
+  },
+  {
+   "name": "g7_1_1",
+   "q": "clock wall",
+   "kind": "video"
+  },
+  {
+   "name": "g7_2_0",
+   "q": "notebook new page",
+   "kind": "video"
+  },
+  {
+   "name": "g7_2_1",
+   "q": "hand writing notebook",
+   "kind": "video"
+  },
+  {
+   "name": "g7_3_0",
+   "q": "woman talking phone",
+   "kind": "video"
+  },
+  {
+   "name": "g7_3_1",
+   "q": "man headphones phone",
+   "kind": "video"
+  },
+  {
+   "name": "g7_4_0",
+   "q": "smartphone settings",
+   "kind": "video"
+  },
+  {
+   "name": "g7_4_1",
+   "q": "woman phone privacy",
+   "kind": "video"
+  },
+  {
+   "name": "g8_0_0",
+   "q": "sunset city timelapse",
+   "kind": "video"
+  }
+ ]
+}

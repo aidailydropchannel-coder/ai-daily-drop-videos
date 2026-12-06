@@ -207,6 +207,40 @@ class Graphic:
         place(c, self.arrow, x + l.width + gap / 2 + 10 * math.sin(t * 5), 430, alpha=pa)
         place(c, r, x + l.width + gap + r.width / 2, 430, alpha=clamp(p2), scale=0.85 + 0.15 * p2)
 
+    # a prompt typing itself into a chat box (tutorials): {"type": "prompt", "label": "TRY THIS", "text": "..."}
+    def prep_prompt(self):
+        self.lab = pill(self.g.get("label", "TRY THIS PROMPT"), F_XBOLD(40), fg=BG, bg=ACC, pad=(30, 14))
+        self.f = F_SEMI(52); self.bw = 1400
+        self.full = wrap(self.g["text"], self.f, self.bw - 160)
+        self.cache = {}
+        self.t_end = min(self.dur * 0.6, max(1.2, len(self.g["text"]) * 0.035))
+
+    def draw_prompt(self, c, t):
+        p = ease_out(prog(t, 0.0, 0.4))
+        n = int(len(self.g["text"]) * clamp((t - 0.3) / self.t_end))
+        lines, left = [], n
+        for l in self.full:
+            if left <= 0: break
+            lines.append(l[:left]); left -= len(l) + 1
+        lh = 70; h = max(200, 90 + lh * len(self.full)); cx, cy = W / 2, 470
+        d = ImageDraw.Draw(c); x0, y0 = cx - self.bw / 2, cy - h / 2 + (1 - p) * 40
+        d.rounded_rectangle((x0, y0, x0 + self.bw, y0 + h), radius=40, fill=(8, 22, 46, int(235 * p)), outline=ACC + (int(200 * p),), width=4)
+        place(c, self.lab, cx, y0 - 10, alpha=p)
+        for i, l in enumerate(lines):
+            key = l
+            if key not in self.cache: self.cache[key] = text_sprite(l, self.f, fill=WHITE)
+            s = self.cache[key]
+            place(c, s, x0 + 70 + s.width / 2, y0 + 70 + i * lh + s.height / 2 - 20, alpha=p)
+        # blinking cursor + send button
+        if lines and (t * 2) % 1 < 0.6 and n < len(self.g["text"]):
+            s = self.cache[lines[-1]]; xx = x0 + 74 + s.width; yy = y0 + 70 + (len(lines) - 1) * lh
+            d.rectangle((xx, yy - 10, xx + 6, yy + 48), fill=ACC_LIGHT + (255,))
+        bx, by = x0 + self.bw - 60, y0 + h - 60
+        done = n >= len(self.g["text"])
+        d.ellipse((bx - 34, by - 34, bx + 34, by + 34), fill=(ACC if done else (60, 80, 110)) + (int(255 * p),))
+        d.polygon([(bx, by - 18), (bx - 15, by + 2), (bx + 15, by + 2)], fill=BG + (int(255 * p),))
+        d.rectangle((bx - 5, by - 2, bx + 5, by + 18), fill=BG + (int(255 * p),))
+
     # recap list: items appear with the matching sentence
     def prep_bullets(self):
         self.head = pill(self.g["title"], F_XBOLD(44), fg=BG, bg=ACC, pad=(34, 16))
@@ -320,7 +354,7 @@ def line_frames(u, n, base, g_plain, g_dim, mark_small, brand, ch_pills, stock, 
     line = u["line"]; clips = line.get("clips") or []
     st = sentence_times(line["say"], u["voice"])
     gfx = Graphic(line["graphic"], u["dur"], st) if line.get("graphic") else None
-    gr = (_heavy_dim() if line["graphic"]["type"] in ("headline", "bullets", "cta") else g_dim) if gfx else g_plain
+    gr = (_heavy_dim() if line["graphic"]["type"] in ("headline", "bullets", "cta", "prompt") else g_dim) if gfx else g_plain
     feeds, cuts = [], []
     if clips:
         seg = u["dur"] / len(clips)

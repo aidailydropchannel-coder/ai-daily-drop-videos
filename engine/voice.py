@@ -26,7 +26,7 @@ _LEX = LEXICONS["us"]
 CUSTOM = {
     "a": "ɐ", "A": "ɐ",
     "AI": "ˈAˈI", "AIs": "ˈAˈIz", "ChatGPT": "ʧˈæt ʤˌiˌpiˈti", "GPT": "ʤˌiˌpiˈti",
-    "OpenAI": "ˈOpᵊn ˌAˈI", "Claude": "klˈɔd", "Anthropic": "ænθɹˈɑpɪk",
+    "Microsoft": "mˈIkɹəsˌɔft", "OpenAI": "ˈOpᵊn ˌAˈI", "Claude": "klˈɔd", "Anthropic": "ænθɹˈɑpɪk",
     "Gemini": "ʤˈɛmᵻnI", "Midjourney": "mˈɪdʤˌɜɹni", "Nvidia": "ɛnvˈɪdiə",
     "NVIDIA": "ɛnvˈɪdiə", "app": "ˈæp", "apps": "ˈæps", "API": "ˌAˌpiˈI",
     "Kimi": "kˈimi", "Qwen": "kwˈɛn", "DeepSeek": "dˈipsik", "Copilot": "kˈOpIlət",

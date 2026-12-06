@@ -1,0 +1,438 @@
+{
+ "id": "L002-how-to-use-chatgpt-for-free",
+ "format": "long",
+ "episode": 2,
+ "voice": "bm_george",
+ "speed": 1.04,
+ "music": "anno-domini-beats-all-for-you",
+ "title": "How to Use ChatGPT for Free (2026 Beginner Tutorial)",
+ "description_intro": "How to use ChatGPT for free in 2026, step by step for beginners: sign up safely (official site or app, no card), write prompts that work (who + what + how), search the web for fresh answers, upload photos and PDFs, create images from one sentence, and the free plan limits nobody explains.\n\nWhich free trick will you try first? Tell us in the comments!\n\nNew AI tutorial every Sunday on our channel, plus new AI Shorts during the week. 🔔 Subscribe to AI Daily Drop.",
+ "sources_text": "Sources:\n- OpenAI Help Center, \"ChatGPT Free Tier FAQ\" (checked Dec 6, 2026): unlimited everyday text chats with abuse safeguards, web search, file and image uploads, image creation, separate tool limits, \"context window full\" tips, ads in some countries\n- AI for Mortals, \"ChatGPT Free Tier: What You Get, Limits and Free Trials\" (Nov 18-21, 2026)\n- The AI Career Lab, \"ChatGPT Pricing and Plans\" (checked Nov 2026)\nThe bakery poster was made with OpenAI's GPT Image 2 model (via Cloudinary) for this video. Stock footage: Pixabay.",
+ "hashtags": "#ChatGPT #ChatGPTFree #AItools #AItutorial #FreeAI",
+ "tags": [
+  "how to use chatgpt for free",
+  "how to use chatgpt",
+  "chatgpt free",
+  "chatgpt tutorial",
+  "chatgpt tutorial for beginners",
+  "how to get chatgpt free",
+  "chatgpt for free",
+  "free chatgpt",
+  "chatgpt free plan limits",
+  "chatgpt prompts for beginners",
+  "chatgpt image generator free",
+  "free ai tools",
+  "chatgpt 2026",
+  "AI tutorial"
+ ],
+ "first_comment": "Quick poll: what do you use ChatGPT for most? 1) Study 2) Work 3) Images 4) Just chatting 👇",
+ "sources": [
+  "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+  "https://www.aiformortals.co/blog/chatgpt-free-tier",
+  "https://theaicareerlab.com/blog/chatgpt-pricing-plans-explained"
+ ],
+ "ai_images": [
+  "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796535778/ai-daily-drop/L002-result.png"
+ ],
+ "segments": [
+  {
+   "kind": "cold_open",
+   "lines": [
+    {
+     "say": "You don't need to pay for ChatGPT. The free plan can chat, search the web, read your photos and files, and even make images, like this poster.",
+     "footage": [
+      {
+       "url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796535778/ai-daily-drop/L002-result.png",
+       "q": "AI result: bakery poster"
+      },
+      "woman using smartphone smiling",
+      "student laptop library"
+     ],
+     "graphic": {
+      "type": "headline",
+      "kicker": "FREE TUTORIAL",
+      "lines": [
+       "CHATGPT",
+       "FOR $0"
+      ],
+      "accent": 1
+     }
+    },
+    {
+     "say": "In the next five minutes, I'll show you how to start safely, the prompts that actually work, and the free limits nobody explains.",
+     "footage": [
+      "hands typing laptop",
+      "young man phone street"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "sting"
+  },
+  {
+   "kind": "chapter",
+   "title": "Sign up the safe way",
+   "short": "STEP 1 · SIGN UP",
+   "lines": [
+    {
+     "say": "Step one. Open ChatGPT dot com in your browser, or install the official ChatGPT app, made by OpenAI.",
+     "footage": [
+      "laptop browser desk",
+      "smartphone app store"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "shield",
+      "title": "Official only",
+      "subtitle": "chatgpt.com, or the app made by OpenAI."
+     }
+    },
+    {
+     "say": "App stores are full of look-alike apps that charge a weekly fee. Before you install, check that the developer name says OpenAI.",
+     "footage": [
+      "man looking phone confused",
+      "finger scrolling smartphone"
+     ]
+    },
+    {
+     "say": "Sign up with your Google, Apple or Microsoft account, or with any email address. You don't need a card for the free plan.",
+     "footage": [
+      "woman phone cafe",
+      "credit card wallet"
+     ]
+    },
+    {
+     "say": "And the free plan is not a trial. It costs zero dollars, and it doesn't run out after a week.",
+     "footage": [
+      "happy woman laptop home"
+     ],
+     "graphic": {
+      "type": "stat",
+      "value": 0,
+      "prefix": "$",
+      "suffix": "",
+      "label": "ChatGPT Free plan",
+      "note": "No card needed · not a trial"
+     }
+    },
+    {
+     "say": "Once you're in, you'll see one message box. Your old chats are saved in the side menu, so you can always come back to them later.",
+     "footage": [
+      "woman tablet sofa",
+      "man laptop kitchen"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "Write prompts that work",
+   "short": "STEP 2 · PROMPTS",
+   "lines": [
+    {
+     "say": "Step two: your first prompt. Most people type three words, and get a boring, generic answer.",
+     "footage": [
+      "bored man laptop",
+      "typing keyboard closeup"
+     ]
+    },
+    {
+     "say": "Use this simple formula instead: who ChatGPT should be, what you want, and how the answer should look.",
+     "footage": [
+      "notebook pen writing",
+      "woman thinking desk"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "chat",
+      "title": "Who + What + How",
+      "subtitle": "A role, a task, and a format, in one message."
+     }
+    },
+    {
+     "say": "For example: act as a friendly English teacher. Explain the difference between affect and effect, in three short examples.",
+     "footage": [
+      "teacher classroom",
+      "student writing notes"
+     ],
+     "graphic": {
+      "type": "prompt",
+      "label": "TRY THIS PROMPT",
+      "text": "Act as a friendly English teacher. Explain the difference between affect and effect in 3 short examples."
+     }
+    },
+    {
+     "say": "If the answer isn't right, don't start over. Just reply: make it shorter, or, explain it like I'm ten. ChatGPT remembers everything earlier in the same chat.",
+     "footage": [
+      "man smiling phone",
+      "girl studying home",
+      "hand holding smartphone"
+     ]
+    },
+    {
+     "say": "For harder questions, like maths or planning a trip, open the plus menu in the mobile app and choose Think. It takes longer, but it reasons step by step before it answers.",
+     "footage": [
+      "math formulas blackboard",
+      "travel map planning",
+      "man thinking window"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "spark",
+      "title": "Think",
+      "subtitle": "Mobile app: + menu → Think, for harder questions."
+     }
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "Search the web for fresh answers",
+   "short": "STEP 3 · SEARCH",
+   "lines": [
+    {
+     "say": "Step three. Free users can search the web, so the answers aren't stuck in the past.",
+     "footage": [
+      "world map globe",
+      "laptop screen typing"
+     ]
+    },
+    {
+     "say": "Ask about today's news, prices, or a shop's opening hours. ChatGPT reads current web pages, and shows you the links it used.",
+     "footage": [
+      "newspaper coffee morning",
+      "shop open sign",
+      "woman shopping phone"
+     ]
+    },
+    {
+     "say": "Try this: find three free online courses to learn Excel, with links.",
+     "footage": [
+      "online learning laptop",
+      "spreadsheet computer"
+     ],
+     "graphic": {
+      "type": "prompt",
+      "label": "TRY THIS PROMPT",
+      "text": "Find 3 free online courses to learn Excel, with links."
+     }
+    },
+    {
+     "say": "Or plan something real: find a cheap weekend trip from my city, with prices and three places to eat. It's like a search engine that writes the summary for you.",
+     "footage": [
+      "train station travel",
+      "friends travel city"
+     ]
+    },
+    {
+     "say": "Then tap a link, and check anything important yourself, because AI can still get facts wrong.",
+     "footage": [
+      "woman reading laptop",
+      "checklist pen"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "Upload photos and files",
+   "short": "STEP 4 · FILES",
+   "lines": [
+    {
+     "say": "Step four. Tap the plus button to add a photo or a file to your message.",
+     "footage": [
+      "finger touch screen",
+      "phone camera photo"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "spark",
+      "title": "Tap +",
+      "subtitle": "Add a photo or a file to any message."
+     }
+    },
+    {
+     "say": "Snap a homework question, a menu in another language, or a confusing bill, and ask ChatGPT to explain it in simple words.",
+     "footage": [
+      "student homework desk",
+      "restaurant menu table",
+      "paper bills calculator"
+     ]
+    },
+    {
+     "say": "You can also upload a PDF, and ask for a summary, the key dates, or ten quiz questions to test yourself.",
+     "footage": [
+      "documents office desk",
+      "student exam study"
+     ],
+     "graphic": {
+      "type": "prompt",
+      "label": "TRY THIS PROMPT",
+      "text": "Summarize this PDF in 5 bullet points, then give me 10 quiz questions."
+     }
+    },
+    {
+     "say": "Photos work for screenshots too. Send a screenshot of an error message on your computer, and ask what it means and how to fix it.",
+     "footage": [
+      "computer screen office",
+      "man frustrated laptop"
+     ]
+    },
+    {
+     "say": "One rule: never upload passwords, bank details, or private documents.",
+     "footage": [
+      "padlock security"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "lock",
+      "title": "Keep it private",
+      "subtitle": "No passwords, bank details or ID documents."
+     }
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "Create images from a sentence",
+   "short": "STEP 5 · IMAGES",
+   "lines": [
+    {
+     "say": "Step five: images. The free plan can create pictures from a sentence, with a usage limit.",
+     "footage": [
+      "artist drawing tablet",
+      "colorful paint"
+     ]
+    },
+    {
+     "say": "We gave an OpenAI image model this prompt: a colourful poster for a bakery called Sweet Crumbs, with the words Grand Opening Saturday.",
+     "footage": [
+      "bakery cupcakes",
+      "coffee shop counter"
+     ],
+     "graphic": {
+      "type": "prompt",
+      "label": "THE PROMPT",
+      "text": "A colourful poster for a bakery called Sweet Crumbs, with cupcakes and the words Grand Opening Saturday."
+     }
+    },
+    {
+     "say": "And this is what came back. The words are spelled correctly, something older image AIs often got wrong.",
+     "footage": [
+      {
+       "url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796535778/ai-daily-drop/L002-result.png",
+       "q": "AI result: bakery poster"
+      }
+     ]
+    },
+    {
+     "say": "In ChatGPT, describe what you want, then ask for changes in plain words, like: make the background blue.",
+     "footage": [
+      "woman laptop smiling",
+      "designer working computer"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "Free limits and smart tricks",
+   "short": "STEP 6 · LIMITS",
+   "lines": [
+    {
+     "say": "Step six: the limits. Everyday text chat on the free plan is unlimited, with safeguards against abuse.",
+     "footage": [
+      "man texting phone",
+      "friends chatting phones"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "chat",
+      "title": "Unlimited text chat",
+      "subtitle": "Everyday chats, with abuse safeguards."
+     }
+    },
+    {
+     "say": "But images, file uploads, voice, and data analysis each have their own limit. ChatGPT tells you when you hit one, and shows when it resets.",
+     "footage": [
+      "stopwatch timer",
+      "clock wall"
+     ]
+    },
+    {
+     "say": "If a long chat says it's full, just start a new chat, and paste only the part you need.",
+     "footage": [
+      "notebook new page",
+      "hand writing notebook"
+     ]
+    },
+    {
+     "say": "Prefer talking? Tap the voice button and just speak. It's great for practising English, but voice has its own limit too.",
+     "footage": [
+      "woman talking phone",
+      "man headphones phone"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "mic",
+      "title": "Voice chat",
+      "subtitle": "Speak instead of typing, with a separate limit."
+     }
+    },
+    {
+     "say": "Free accounts may also see ads in some countries. And for privacy, open Settings, then Data controls, and turn off: Improve the model for everyone.",
+     "footage": [
+      "smartphone settings",
+      "woman phone privacy"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "lock",
+      "title": "Privacy tip",
+      "subtitle": "Data controls: turn off \"Improve the model for everyone\"."
+     }
+    }
+   ]
+  },
+  {
+   "kind": "recap",
+   "lines": [
+    {
+     "say": "Quick recap. Use the official site or app. Write who, what and how. Search for fresh answers. Upload photos and files. Make images. And know your free limits.",
+     "footage": [
+      "sunset city timelapse"
+     ],
+     "graphic": {
+      "type": "bullets",
+      "title": "CHATGPT FOR FREE",
+      "items": [
+       "Official site or app only",
+       "Who + What + How prompts",
+       "Web search with links",
+       "Photos & files explained",
+       "Images from a sentence",
+       "Know the free limits"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "lines": [
+    {
+     "say": "Which free trick will you try first? Tell me in the comments. And subscribe to AI Daily Drop, for a new AI tutorial every Sunday, plus new Shorts during the week.",
+     "footage": [],
+     "graphic": {
+      "type": "cta",
+      "lines": [
+       "Which trick",
+       "will you try?"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

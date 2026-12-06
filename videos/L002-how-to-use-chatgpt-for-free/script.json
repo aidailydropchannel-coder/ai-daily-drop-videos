@@ -39,14 +39,12 @@
    "kind": "cold_open",
    "lines": [
     {
-     "say": "You don't need to pay for ChatGPT. The free plan can chat, search the web, read your photos and files, and even make images, like this poster.",
+     "say": "ChatGPT is free, and here's exactly how to use it.",
      "footage": [
       {
        "url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796535778/ai-daily-drop/L002-result.png",
-       "q": "AI result: bakery poster"
-      },
-      "woman using smartphone smiling",
-      "student laptop library"
+       "q": "AI result: bakery poster (blurred)"
+      }
      ],
      "graphic": {
       "type": "headline",
@@ -58,10 +56,26 @@
       "accent": 1
      },
      "clips": [
+      "g0_0_9.png"
+     ],
+     "clips_locked": true
+    },
+    {
+     "say": "The free plan can chat, search the web, read your photos and files, and even make images, like this poster.",
+     "footage": [
+      {
+       "url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796535778/ai-daily-drop/L002-result.png",
+       "q": "AI result: bakery poster"
+      },
+      "woman using smartphone smiling",
+      "student laptop library"
+     ],
+     "clips": [
       "g0_0_0.png",
       "g0_0_1.mp4@1",
       "g0_0_2.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     },
     {
      "say": "In the next five minutes, I'll show you how to start safely, the prompts that actually work, and the free limits nobody explains.",
@@ -82,7 +96,7 @@
   {
    "kind": "chapter",
    "title": "Sign up the safe way",
-   "short": "STEP 1 · SIGN UP",
+   "short": "SIGN UP",
    "lines": [
     {
      "say": "Step one. Open ChatGPT dot com in your browser, or install the official ChatGPT app, made by OpenAI.",
@@ -119,9 +133,9 @@
       "wallet cash hand"
      ],
      "clips": [
-      "g2_2_0.mp4@1",
-      "g2_2_1.mp4@1"
-     ]
+      "g2_2_0.mp4@1"
+     ],
+     "clips_locked": true
     },
     {
      "say": "And the free plan is not a trial. It costs zero dollars, and it doesn't run out after a week.",
@@ -156,7 +170,7 @@
   {
    "kind": "chapter",
    "title": "Write prompts that work",
-   "short": "STEP 2 · PROMPTS",
+   "short": "PROMPTS",
    "lines": [
     {
      "say": "Step two: your first prompt. Most people type three words, and get a boring, generic answer.",
@@ -198,9 +212,9 @@
       "text": "Act as a friendly English teacher. Explain the difference between affect and effect in 3 short examples."
      },
      "clips": [
-      "g3_2_0.mp4@1",
       "g3_2_1.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     },
     {
      "say": "If the answer isn't right, don't start over. Just reply: make it shorter, or, explain it like I'm ten. ChatGPT remembers everything earlier in the same chat.",
@@ -210,10 +224,10 @@
       "hand holding smartphone"
      ],
      "clips": [
-      "g3_3_0.mp4@1",
-      "g3_3_1.mp4@1",
-      "g3_3_2.mp4@1"
-     ]
+      "g3_3_2.mp4@1",
+      "g3_3_0.mp4@4"
+     ],
+     "clips_locked": true
     },
     {
      "say": "For harder questions, like maths or planning a trip, open the plus menu in the mobile app and choose Think. It takes longer, but it reasons step by step before it answers.",
@@ -223,23 +237,24 @@
       "man thinking window"
      ],
      "graphic": {
-      "type": "feature",
-      "icon": "spark",
-      "title": "Think",
-      "subtitle": "Mobile app: + menu → Think, for harder questions."
+      "type": "flow",
+      "left": "+ menu",
+      "right": "Think",
+      "icon_left": "chat",
+      "icon_right": "spark"
      },
      "clips": [
-      "g3_4_0.mp4@1",
-      "g3_4_1.mp4@1",
+      "g3_4_0.mp4@5",
       "g3_4_2.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     }
    ]
   },
   {
    "kind": "chapter",
    "title": "Search the web for fresh answers",
-   "short": "STEP 3 · SEARCH",
+   "short": "SEARCH",
    "lines": [
     {
      "say": "Step three. Free users can search the web, so the answers aren't stuck in the past.",
@@ -261,9 +276,10 @@
      ],
      "clips": [
       "g4_1_0.mp4@1",
-      "g4_1_1.mp4@1",
-      "g4_1_2.mp4@1"
-     ]
+      "g4_1_2.mp4@1",
+      "g2_1_1.mp4@3"
+     ],
+     "clips_locked": true
     },
     {
      "say": "Try this: find three free online courses to learn Excel, with links.",
@@ -277,9 +293,9 @@
       "text": "Find 3 free online courses to learn Excel, with links."
      },
      "clips": [
-      "g4_2_0.mp4@1",
-      "g4_2_1.mp4@1"
-     ]
+      "g4_2_0.mp4@1"
+     ],
+     "clips_locked": true
     },
     {
      "say": "Or plan something real: find a cheap weekend trip from my city, with prices and three places to eat. It's like a search engine that writes the summary for you.",
@@ -300,15 +316,16 @@
      ],
      "clips": [
       "g4_4_0.mp4@1",
-      "g4_4_1.mp4@1"
-     ]
+      "g0_1_0.mp4@5"
+     ],
+     "clips_locked": true
     }
    ]
   },
   {
    "kind": "chapter",
    "title": "Upload photos and files",
-   "short": "STEP 4 · FILES",
+   "short": "FILES",
    "lines": [
     {
      "say": "Step four. Tap the plus button to add a photo or a file to your message.",
@@ -387,7 +404,7 @@
   {
    "kind": "chapter",
    "title": "Create images from a sentence",
-   "short": "STEP 5 · IMAGES",
+   "short": "IMAGES",
    "lines": [
     {
      "say": "Step five: images. The free plan can create pictures from a sentence, with a usage limit.",
@@ -444,7 +461,7 @@
   {
    "kind": "chapter",
    "title": "Free limits and smart tricks",
-   "short": "STEP 6 · LIMITS",
+   "short": "LIMITS",
    "lines": [
     {
      "say": "Step six: the limits. Everyday text chat on the free plan is unlimited, with safeguards against abuse.",
@@ -459,8 +476,7 @@
       "subtitle": "Everyday chats, with abuse safeguards."
      },
      "clips": [
-      "g7_0_0.mp4@1",
-      "g7_0_1.mp4@1"
+      "g7_0_0.mp4@1"
      ]
     },
     {
@@ -563,5 +579,73 @@
     }
    ]
   }
- ]
+ ],
+ "thumbs": [
+  {
+   "name": "A",
+   "idea": "giant $0 + feature icons; benefit words",
+   "lines": [
+    "CHATGPT",
+    "FREE PLAN"
+   ],
+   "accent": 1,
+   "accent_color": "yellow",
+   "hero": {
+    "type": "number",
+    "text": "$0",
+    "icons": [
+     "chat",
+     "spark",
+     "mic"
+    ],
+    "font": 360,
+    "cx": 975,
+    "cy": 300
+   }
+  },
+  {
+   "name": "B",
+   "idea": "real AI result as hero (shows what free ChatGPT can do)",
+   "lines": [
+    "6 FREE",
+    "TRICKS"
+   ],
+   "accent": 0,
+   "accent_color": "yellow",
+   "badge": "2026",
+   "hero": {
+    "type": "image",
+    "src": "g0_0_0.png"
+   }
+  },
+  {
+   "name": "C",
+   "idea": "phone in hand + the limits curiosity",
+   "lines": [
+    "FREE PLAN",
+    "LIMITS",
+    "EXPLAINED"
+   ],
+   "accent": 1,
+   "accent_color": "yellow",
+   "badge": "NEW",
+   "hero": {
+    "type": "image",
+    "src": "g0_0_1.mp4@2"
+   }
+  }
+ ],
+ "thumb_choice": "A",
+ "chapters": [
+  "00:00 Intro",
+  "00:22 Sign up the safe way",
+  "01:03 Write prompts that work",
+  "01:48 Search the web for fresh answers",
+  "02:27 Upload photos and files",
+  "03:04 Create images from a sentence",
+  "03:36 Free limits and smart tricks",
+  "04:20 Recap"
+ ],
+ "description": "How to use ChatGPT for free in 2026, step by step for beginners: sign up safely (official site or app, no card), write prompts that work (who + what + how), search the web for fresh answers, upload photos and PDFs, create images from one sentence, and the free plan limits nobody explains.\n\nWhich free trick will you try first? Tell us in the comments!\n\nNew AI tutorial every Sunday on our channel, plus new AI Shorts during the week. 🔔 Subscribe to AI Daily Drop.\n\nChapters:\n00:00 Intro\n00:22 Sign up the safe way\n01:03 Write prompts that work\n01:48 Search the web for fresh answers\n02:27 Upload photos and files\n03:04 Create images from a sentence\n03:36 Free limits and smart tricks\n04:20 Recap\n\nSources:\n- OpenAI Help Center, \"ChatGPT Free Tier FAQ\" (checked Dec 6, 2026): unlimited everyday text chats with abuse safeguards, web search, file and image uploads, image creation, separate tool limits, \"context window full\" tips, ads in some countries\n- AI for Mortals, \"ChatGPT Free Tier: What You Get, Limits and Free Trials\" (Nov 18-21, 2026)\n- The AI Career Lab, \"ChatGPT Pricing and Plans\" (checked Nov 2026)\nThe bakery poster was made with OpenAI's GPT Image 2 model (via Cloudinary) for this video. Stock footage: Pixabay.\n\n#ChatGPT #ChatGPTFree #AItools #AItutorial #FreeAI",
+ "chapter_label": "STEP"
 }

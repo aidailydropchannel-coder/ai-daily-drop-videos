@@ -294,7 +294,7 @@ def build_timeline(spec, build):
             units.append({"kind": "sting", "start": t, "dur": STING_DUR}); t += STING_DUR; continue
         if kind == "chapter":
             ch_no += 1; chapters.append((t, seg["title"]))
-            units.append({"kind": "card", "start": t, "dur": CARD_DUR, "no": ch_no, "title": seg["title"]}); t += CARD_DUR
+            units.append({"kind": "card", "start": t, "dur": CARD_DUR, "no": ch_no, "title": seg["title"], "label": spec.get("chapter_label", "STORY")}); t += CARD_DUR
         if kind == "recap": chapters.append((t, "Recap"))
         for li, line in enumerate(seg["lines"]):
             wav = build / "vo" / f"{si}_{li}.wav"; vd = wav_dur(wav)
@@ -396,7 +396,7 @@ def line_frames(u, n, base, g_plain, g_dim, mark_small, brand, ch_pills, stock, 
 def card_frames(u, n, base, g_plain, g_dim, mark_small, brand, ch_pills, stock, enc, frame_no, total):
     """Chapter title card: big outlined number + title, wipe in, slight push."""
     num = glow(text_sprite(f"{u['no']:02d}", F_BLACK(300), fill=(0, 0, 0, 0), stroke=6, stroke_fill=ACC), radius=24, strength=1.0)
-    kick = text_sprite(f"STORY {u['no']}" if u["title"] != "Quick hits" else "QUICK HITS", F_XBOLD(40), fill=ACC)
+    kick = text_sprite(f"{u.get('label', 'STORY')} {u['no']}" if u["title"] != "Quick hits" else "QUICK HITS", F_XBOLD(40), fill=ACC)
     title = glow(text_sprite(u["title"], F_BLACK(104)), color=(0, 0, 0), radius=16, strength=1.2)
     if title.width > W - 160: title = title.resize((W - 160, int(title.height * (W - 160) / title.width)), Image.LANCZOS)
     for f in range(n):

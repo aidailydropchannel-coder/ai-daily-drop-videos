@@ -608,6 +608,9 @@ def render(script_path, build, music_dir, out, preview_frames=None, stock_dir=No
         ImageDraw.Draw(c).rounded_rectangle((60, 66, 60 + (W - 120) * tg / total, 74), radius=4, fill=ACC + (255,))
         # Scene 0: headline/kicker fully on screen from the very first frame (swipe decision happens in ~0.5 s)
         sc.draw(c, t_local + (3.0 if i == 0 else 0.0))
+        if sc.s.get("type") == "cta":  # 020 review: the "FOLLOW AI DAILY DROP" pill already shows these words
+            k = next((j for j, ch in enumerate(chunks) if ch[0][0].lower().startswith("follow")), len(chunks))
+            chunks = chunks[:k] or chunks
         draw_caption(c, chunks, max(t_local, chunks[0][0][1] + 0.2) if i == 0 and t_local < 0.3 else t_local)
         img = c.convert("RGB")
         if sc.feeds:

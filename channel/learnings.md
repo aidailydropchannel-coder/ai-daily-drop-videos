@@ -270,3 +270,19 @@
   "couple planning trip map" (sky), "wallet cash hand" (clock); "newspaper coffee morning" = AI cat. Good: "woman laptop smiling",
   "hourglass sand", "man reading newspaper" (man with phone on train).
 - Render 4:42, -14.2 LUFS, true peak -4.3 dBTP, 89 MB (OK for GitHub). Scheduled Sun 6 Dec 21:00 PKT (Metricool 456109932). Dec posts: 5/20.
+
+## 2026-12-07 nightly run (Short 020, Tue 8 Dec 16:00 PKT)
+- Metricool: 4 subscribers (YTEV01, unchanged since 1 Dec); views 5 / 4 / 20 / 40 on 1-4 Dec (newer days not in yet). 016, 019 and L002 all PUBLISHED (no ERROR).
+- DEMO 020 = first before -> after: a sharp 4K Pixabay frame (German shepherd, snowy garden) cropped 9:16, committed as videos/<id>/before.jpg,
+  and its raw.githubusercontent URL used as the reference for Cloudinary generate-image-from-images (nano-banana-2-edit). Face kept very well.
+  **Cost warning: nano-banana-2-edit at 2K = 14 image units** (18's text image was ~4-5). 22 of 50 left this month: next DEMO use 1K
+  (or text-to-image), and switch to NEWS when under 8.
+- Free claim checked on Gemini Apps Help: "Image generation with Nano Banana 2" is ticked for "Without a Google AI plan" (standard limits,
+  no number given); "Editing images isn't available to users under 18". Said on screen: "Free plan, daily limits, 18+".
+- Frame 0 = AI result, detail 5.1 but brightness 79 even after +25% on the scene-0 image (warm indoor Christmas photo + headline scrim):
+  accepted; for next DEMO ask the image model for a bright daylight/white scene.
+- Independent review: FIX. Applied: (1) blurry woman-chest clip under the prompt -> finger typing on phone; (2) random woman at pillar in CTA
+  -> Santa-hat gift clip only; (3) "DROP" caption under the follow pill -> engine: cta scenes no longer caption the "Follow ..." words;
+  (4) isAiGeneratedContent true (realistic AI image); (5) line 1 shortened to "Gemini turned one dog photo into this." (21.7 s total).
+- Stock robot: "golden retriever sitting grass" = wheat field; "dog looking at camera" = wolf; "puppy sitting looking camera" = dark doberman;
+  "hands typing laptop daylight" = ai-generated hologram. Good: "beagle dog portrait" (German shepherd in snow, 4K), "typing on phone close up".

@@ -1,0 +1,25 @@
+{
+ "id": "020-gemini-pet-christmas-b",
+ "items": [
+  {
+   "name": "s1_0",
+   "q": "puppy sitting looking camera",
+   "kind": "video"
+  },
+  {
+   "name": "s1_1",
+   "q": "beagle dog portrait",
+   "kind": "video"
+  },
+  {
+   "name": "s1_2",
+   "q": "happy dog park sunny",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "typing on phone close up",
+   "kind": "video"
+  }
+ ]
+}

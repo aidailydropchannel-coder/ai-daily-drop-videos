@@ -34,9 +34,14 @@
    "note": "A normal phone photo",
    "say": "Here's the photo I gave it. Just a normal dog.",
    "footage": [
-    "golden retriever sitting grass",
-    "cute dog face close up",
-    "dog looking at camera"
+    "puppy sitting looking camera",
+    "beagle dog portrait",
+    "happy dog park sunny"
+   ],
+   "clips": [
+    "s1_0.mp4@1",
+    "s1_1.mp4@1",
+    "s1_2.mp4@1"
    ]
   },
   {
@@ -46,8 +51,12 @@
    "prompt": "Turn this dog into a cozy Christmas portrait: red knitted sweater, tree lights, keep his face the same.",
    "say": "Then one sentence. A Christmas portrait, red sweater, tree lights, same face.",
    "footage": [
-    "hands typing laptop daylight",
+    "typing on phone close up",
     "woman typing smartphone smiling"
+   ],
+   "clips": [
+    "s2_0.mp4@1",
+    "s2_1.mp4@1"
    ]
   },
   {
@@ -67,6 +76,10 @@
    "footage": [
     "woman holding phone smiling",
     "dog owner phone photo"
+   ],
+   "clips": [
+    "s4_0.mp4@1",
+    "s4_1.mp4@1"
    ]
   },
   {
@@ -80,6 +93,10 @@
    "footage": [
     "family christmas tree living room",
     "friends laughing looking phone"
+   ],
+   "clips": [
+    "s5_0.mp4@1",
+    "s5_1.mp4@1"
    ]
   }
  ],

@@ -24,19 +24,25 @@
    ],
    "accent_line": 0,
    "say": "Gemini's image AI turned one dog photo into this.",
-   "footage": [],
+   "footage": [
+    {
+     "url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796668826/ai-daily-drop/020-gemini-pet-christmas-result.png",
+     "q": "AI result"
+    }
+   ],
    "headline_y": 340,
    "kicker_y": 260
   },
   {
    "type": "result",
    "label": "BEFORE",
-   "note": "A normal phone photo",
+   "note": "Free stock photo",
    "say": "Here's the photo I gave it. Just a normal dog.",
    "footage": [
-    "puppy sitting looking camera",
-    "beagle dog portrait",
-    "happy dog park sunny"
+    {
+     "url": "https://raw.githubusercontent.com/aidailydropchannel-coder/ai-daily-drop-videos/main/videos/020-gemini-pet-christmas/before.jpg",
+     "q": "before photo (Pixabay)"
+    }
    ],
    "clips": [
     "s1_0.mp4@1",
@@ -64,7 +70,12 @@
    "label": "AFTER",
    "note": "Made with Nano Banana 2",
    "say": "Same dog, now ready for the family card.",
-   "footage": []
+   "footage": [
+    {
+     "url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796668826/ai-daily-drop/020-gemini-pet-christmas-result.png",
+     "q": "AI result"
+    }
+   ]
   },
   {
    "type": "feature",

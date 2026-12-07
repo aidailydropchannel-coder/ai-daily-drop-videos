@@ -1,0 +1,23 @@
+{
+ "id": "020-gemini-pet-christmas-c",
+ "items": [
+  {
+   "name": "s0_0",
+   "url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796668826/ai-daily-drop/020-gemini-pet-christmas-result.png",
+   "q": "AI result",
+   "kind": "url"
+  },
+  {
+   "name": "s1_0",
+   "url": "https://raw.githubusercontent.com/aidailydropchannel-coder/ai-daily-drop-videos/main/videos/020-gemini-pet-christmas/before.jpg",
+   "q": "before photo (Pixabay)",
+   "kind": "url"
+  },
+  {
+   "name": "s3_0",
+   "url": "https://res.cloudinary.com/yzkb4wbw/image/upload/v1796668826/ai-daily-drop/020-gemini-pet-christmas-result.png",
+   "q": "AI result",
+   "kind": "url"
+  }
+ ]
+}

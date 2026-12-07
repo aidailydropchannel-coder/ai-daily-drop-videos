@@ -1,0 +1,96 @@
+{
+ "id": "020-gemini-pet-christmas",
+ "format": "demo",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "music": "pulsar-the-grey-room-density-time",
+ "accent": "yellow",
+ "series": "Free AI Tool #2",
+ "title": "Gemini Turns Your Pet Photo Into a Christmas Portrait 🎄",
+ "description": "",
+ "tags": [],
+ "sources": [
+  "https://support.google.com/gemini/answer/14286560",
+  "https://support.google.com/gemini/answer/16275805"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "GEMINI · TRY FREE",
+   "headline": [
+    "1 DOG PHOTO",
+    "BECAME",
+    "THIS"
+   ],
+   "accent_line": 0,
+   "say": "Gemini's image AI turned one dog photo into this.",
+   "footage": [],
+   "headline_y": 340,
+   "kicker_y": 260
+  },
+  {
+   "type": "result",
+   "label": "BEFORE",
+   "note": "A normal phone photo",
+   "say": "Here's the photo I gave it. Just a normal dog.",
+   "footage": [
+    "golden retriever sitting grass",
+    "cute dog face close up",
+    "dog looking at camera"
+   ]
+  },
+  {
+   "type": "prompt",
+   "kicker": "ONE SENTENCE",
+   "label": "MY PROMPT",
+   "prompt": "Turn this dog into a cozy Christmas portrait: red knitted sweater, tree lights, keep his face the same.",
+   "say": "Then one sentence. A Christmas portrait, red sweater, tree lights, same face.",
+   "footage": [
+    "hands typing laptop daylight",
+    "woman typing smartphone smiling"
+   ]
+  },
+  {
+   "type": "result",
+   "label": "AFTER",
+   "note": "Made with Nano Banana 2",
+   "say": "Same dog, now ready for the family card.",
+   "footage": []
+  },
+  {
+   "type": "feature",
+   "kicker": "TRY IT FREE",
+   "icon": "spark",
+   "title": "Gemini app",
+   "subtitle": "Free plan, daily limits, 18+",
+   "say": "Try it free in the Gemini app. Upload a photo, type one sentence.",
+   "footage": [
+    "woman holding phone smiling",
+    "dog owner phone photo"
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR TURN",
+   "headline": [
+    "Whose photo",
+    "next?"
+   ],
+   "say": "Whose photo should Gemini turn into Christmas next? Follow AI Daily Drop.",
+   "footage": [
+    "family christmas tree living room",
+    "friends laughing looking phone"
+   ]
+  }
+ ],
+ "first_comment": "Cat people or dog people? Pick one 👇",
+ "thumb": {
+  "lines": [
+   "MY DOG",
+   "BECAME A",
+   "XMAS CARD"
+  ],
+  "accent": 0,
+  "badge": "FREE"
+ }
+}

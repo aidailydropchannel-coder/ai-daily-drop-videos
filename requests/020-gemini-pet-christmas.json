@@ -1,0 +1,50 @@
+{
+ "id": "020-gemini-pet-christmas",
+ "items": [
+  {
+   "name": "s1_0",
+   "q": "golden retriever sitting grass",
+   "kind": "video"
+  },
+  {
+   "name": "s1_1",
+   "q": "cute dog face close up",
+   "kind": "video"
+  },
+  {
+   "name": "s1_2",
+   "q": "dog looking at camera",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "hands typing laptop daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s2_1",
+   "q": "woman typing smartphone smiling",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "woman holding phone smiling",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "dog owner phone photo",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "family christmas tree living room",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "friends laughing looking phone",
+   "kind": "video"
+  }
+ ]
+}

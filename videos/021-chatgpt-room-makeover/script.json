@@ -26,12 +26,11 @@
    "type": "hook",
    "kicker": "CHATGPT · FREE",
    "headline": [
-    "RUIN TO",
-    "COZY",
-    "ROOM"
+    "THIS WAS",
+    "A RUIN"
    ],
    "accent_line": 0,
-   "say": "Can ChatGPT's image AI fix a ruined room? It made this.",
+   "say": "ChatGPT's image AI fixed this ruined room.",
    "footage": [
     {
      "url": "https://res.cloudinary.com/dvnpfpvn/image/upload/v1796841512/ai-daily-drop/021-chatgpt-room-makeover-result.png",
@@ -40,9 +39,7 @@
    ],
    "headline_y": 560,
    "clips": [
-    "s0_0.mp4@1",
-    "s0_1.mp4@1",
-    "s0_2.mp4@1"
+    "s0_bright.png"
    ],
    "kicker_y": 480
   },
@@ -58,24 +55,21 @@
     }
    ],
    "clips": [
-    "s1_0.mp4@1",
-    "s1_1.mp4@1",
-    "s1_2.mp4@1"
+    "s1_0.jpg"
    ]
   },
   {
    "type": "prompt",
    "kicker": "ONE SENTENCE",
-   "label": "MY PROMPT",
-   "prompt": "Turn this ruined room into a bright, cozy modern living room in daylight: keep the same window and doorway in the same place, add a sofa, plants and warm lights.",
+   "label": "MY PROMPT (SHORT)",
+   "prompt": "Turn this ruined room into a cozy living room. Keep the same window and door.",
    "say": "I asked for one thing. A cozy living room, same window, same door.",
    "footage": [
     "woman typing phone sofa",
     "hands typing smartphone daylight"
    ],
    "clips": [
-    "s2_0.mp4@1",
-    "s2_1.mp4@1"
+    "s1_0.jpg"
    ]
   },
   {
@@ -90,8 +84,7 @@
     }
    ],
    "clips": [
-    "s3_0.mp4@1",
-    "s3_1.mp4@1"
+    "s3_0.png"
    ]
   },
   {
@@ -101,14 +94,14 @@
    "right": "New design",
    "icon_left": "chat",
    "icon_right": "spark",
-   "say": "Try it free in ChatGPT. Upload a photo and describe your dream room.",
+   "say": "Try it free in ChatGPT. Upload a photo of any room and describe your dream look.",
    "footage": [
     "woman taking photo with smartphone",
     "young woman phone home"
    ],
    "clips": [
-    "s4_0.mp4@1",
-    "s4_1.mp4@1"
+    "s2_0.mp4@1",
+    "s3_1.mp4@2"
    ]
   },
   {
@@ -124,8 +117,7 @@
     "woman relaxing sofa daylight"
    ],
    "clips": [
-    "s5_0.mp4@1",
-    "s5_1.mp4@1"
+    "s3_0.png"
    ]
   }
  ],

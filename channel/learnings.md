@@ -286,3 +286,19 @@
   (4) isAiGeneratedContent true (realistic AI image); (5) line 1 shortened to "Gemini turned one dog photo into this." (21.7 s total).
 - Stock robot: "golden retriever sitting grass" = wheat field; "dog looking at camera" = wolf; "puppy sitting looking camera" = dark doberman;
   "hands typing laptop daylight" = ai-generated hologram. Good: "beagle dog portrait" (German shepherd in snow, 4K), "typing on phone close up".
+
+## 2026-12-09 nightly run (Short 021, Thu 10 Dec 16:00 PKT)
+- **No Short was made for Wed 9 Dec**: the Tue 8 Dec nightly run left no commit (it did not run or failed before the stock step). 021 is the next number.
+- Metricool: 4 subscribers (YTEV01, unchanged); views 40 / 31 on 5-6 Dec (later days not in yet). 016, L002 and 020 all PUBLISHED (no ERROR).
+- DEMO 021 = before -> after again, non-Google (rule 7): a ruined, overgrown room (Pixabay "empty living room apartment" = abandoned building, frame at 7 s,
+  9:16 crop x=860) -> cozy living room with gpt-image-2.6-flare-edit at 1K 9:16 (4 units, output only 608x1088 but looks fine on a phone).
+  Window + doorway kept in place: a strong, easy-to-read contrast. Room makeovers = evergreen search topic ("AI interior design").
+- **Cloudinary image quota is now 0 of 50** (it was 4 before this image, not the 22 noted on 7 Dec - more was used somewhere in between).
+  Until it resets: NEWS format on DEMO days too, or a before -> after using only free in-app screenshots/official images. Never buy credits.
+- Frame 0 brightness 81 -> 96 with +35% brightness/sharpen on the scene-0 copy (warm golden light); detail 5.6.
+- Independent review: FIX. Applied: (1) hook cut to one sentence + headline "THIS WAS / A RUIN" (first cut ~3.5 s, was 4.1 s; still not 2 s -
+  next time hook sentence max ~6 words); (2) on-screen prompt shortened ("MY PROMPT (SHORT)") with the before photo behind it, full prompt in the
+  description; (3) try-it scene uses indoor sofa/laptop footage; (4) CTA ends on the bright AFTER image (loops to frame 0); (5) isAiGeneratedContent true.
+  Not done: the flow graphic's placeholder tiles (engine design) - a flow variant with real images would help DEMOs.
+- Stock robot: "empty living room apartment" = abandoned ruin (good for before), "empty room white walls" = Mother's Day heart render,
+  "couple relaxing sofa living room" and "happy couple sofa bright living room" both = the same dark rainy room, "woman relaxing sofa daylight" = good bright window shot.

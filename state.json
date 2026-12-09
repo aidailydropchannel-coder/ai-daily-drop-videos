@@ -3,7 +3,7 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 1,
+ "next_voice_index": 0,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 1,
+ "next_music_index": 2,
  "videos": [
   {
    "id": "001v2",
@@ -366,11 +366,32 @@
    "status": "scheduled",
    "title": "Gemini Turns Your Pet Photo Into a Christmas Portrait 🎄",
    "review": "FIX (applied: off-topic prompt + CTA clips replaced, no word captions under follow pill, shorter line 1, isAiGeneratedContent true)"
+  },
+  {
+   "id": "021-chatgpt-room-makeover",
+   "story": "DEMO: photo of a ruined, overgrown room (Pixabay stock video frame) -> bright cozy living room with the same window and doorway, made with OpenAI GPT Image 2.6 edit (gpt-image-2.6-flare-edit, 1K) via Cloudinary; viewers can try it in ChatGPT: Free plan includes image creation + uploads with usage limits (OpenAI Help 'ChatGPT Free Tier FAQ' checked 9 Dec 2026; OpenAI 'The new ChatGPT Images is here': edits to uploaded images, all users)",
+   "format": "demo",
+   "pillar": "ai-trick",
+   "hook_style": "shock-claim",
+   "voice": "bf_emma",
+   "music": "laniakea-the-grey-room-density-time",
+   "accent": "coral",
+   "length_s": 23.9,
+   "slot_pkt": "2026-12-10T16:00",
+   "slot": "A",
+   "metricool_post_id": 461317126,
+   "metricool_uuid": "-5042195616304116816",
+   "cloudinary": "ai-daily-drop/021-chatgpt-room-makeover",
+   "thumbnail": "ai-daily-drop/021-chatgpt-room-makeover-thumb",
+   "ai_image": "ai-daily-drop/021-chatgpt-room-makeover-result",
+   "status": "scheduled",
+   "title": "ChatGPT Room Makeover: Ruined Room to Cozy Home 🛋️",
+   "review": "FIX (applied: one-sentence hook 'THIS WAS A RUIN' so the cut comes sooner, short on-screen prompt over the before photo, indoor footage in the try-it scene, CTA on the bright AFTER image, isAiGeneratedContent true)"
   }
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 6
+  "2026-12": 7
  },
  "hook_styles": [
   "shock-claim",
@@ -380,7 +401,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 21,
+ "next_video_number": 22,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",
@@ -434,6 +455,7 @@
   "orange",
   "cyan"
  ],
- "next_accent_index": 1,
- "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake."
+ "next_accent_index": 2,
+ "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake.",
+ "image_quota_note": "Cloudinary image generation: 0 of 50 left after 021 (9 Dec 2026). Make NEWS videos (no generated image) until the monthly quota resets."
 }

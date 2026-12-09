@@ -1,0 +1,75 @@
+{
+ "id": "021-chatgpt-room-makeover",
+ "items": [
+  {
+   "name": "s0_0",
+   "q": "empty living room apartment",
+   "kind": "video"
+  },
+  {
+   "name": "s0_1",
+   "q": "bright empty room window",
+   "kind": "video"
+  },
+  {
+   "name": "s0_2",
+   "q": "living room interior daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "q": "empty apartment room",
+   "kind": "video"
+  },
+  {
+   "name": "s1_1",
+   "q": "plain bedroom interior",
+   "kind": "video"
+  },
+  {
+   "name": "s1_2",
+   "q": "empty room white walls",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "woman typing phone sofa",
+   "kind": "video"
+  },
+  {
+   "name": "s2_1",
+   "q": "hands typing smartphone daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "q": "modern living room interior",
+   "kind": "video"
+  },
+  {
+   "name": "s3_1",
+   "q": "cozy living room plants",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "man taking photo of room phone",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "young woman phone home",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "couple relaxing sofa living room",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "friends laughing home phone",
+   "kind": "video"
+  }
+ ]
+}

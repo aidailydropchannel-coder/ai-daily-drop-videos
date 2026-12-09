@@ -1,0 +1,27 @@
+{
+ "id": "021-chatgpt-room-makeover",
+ "format": "demo",
+ "voice": "bf_emma",
+ "speed": 1.15,
+ "music": "laniakea-the-grey-room-density-time",
+ "accent": "coral",
+ "title": "ChatGPT Redesigned This Room From 1 Photo (Free) 🛋️",
+ "description": "TBD",
+ "tags": [],
+ "scenes": [
+  {"type": "hook", "kicker": "CHATGPT · FREE", "headline": ["NEW ROOM", "FROM 1", "PHOTO"], "accent_line": 0,
+   "say": "Can ChatGPT redesign a whole room from one photo?",
+   "footage": ["empty living room apartment", "bright empty room window", "living room interior daylight"], "headline_y": 560},
+  {"type": "result", "label": "BEFORE", "note": "Free stock photo", "say": "This was the real room.",
+   "footage": ["empty apartment room", "plain bedroom interior", "empty room white walls"]},
+  {"type": "prompt", "kicker": "ONE SENTENCE", "label": "MY PROMPT", "prompt": "TBD",
+   "say": "TBD", "footage": ["woman typing phone sofa", "hands typing smartphone daylight"]},
+  {"type": "result", "label": "AFTER", "note": "Made with OpenAI image AI", "say": "TBD",
+   "footage": ["modern living room interior", "cozy living room plants"]},
+  {"type": "flow", "kicker": "TRY IT FREE", "left": "Your room photo", "right": "New design", "icon_left": "chat", "icon_right": "spark",
+   "say": "TBD", "footage": ["man taking photo of room phone", "young woman phone home"]},
+  {"type": "cta", "kicker": "YOUR TURN", "headline": ["Your room", "next?"],
+   "say": "Would you let ChatGPT redesign your room? Follow AI Daily Drop.",
+   "footage": ["couple relaxing sofa living room", "friends laughing home phone"]}
+ ]
+}

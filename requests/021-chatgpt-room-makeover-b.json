@@ -1,0 +1,38 @@
+{
+ "id": "021-chatgpt-room-makeover-b",
+ "items": [
+  {
+   "name": "s0_0",
+   "url": "https://res.cloudinary.com/dvnpfpvn/image/upload/v1796841512/ai-daily-drop/021-chatgpt-room-makeover-result.png",
+   "q": "AI result",
+   "kind": "url"
+  },
+  {
+   "name": "s1_0",
+   "url": "https://raw.githubusercontent.com/aidailydropchannel-coder/ai-daily-drop-videos/main/videos/021-chatgpt-room-makeover/before.jpg",
+   "q": "before photo (Pixabay)",
+   "kind": "url"
+  },
+  {
+   "name": "s3_0",
+   "url": "https://res.cloudinary.com/dvnpfpvn/image/upload/v1796841512/ai-daily-drop/021-chatgpt-room-makeover-result.png",
+   "q": "AI result",
+   "kind": "url"
+  },
+  {
+   "name": "s4_0",
+   "q": "woman taking photo with smartphone",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "happy couple sofa bright living room",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "woman relaxing sofa daylight",
+   "kind": "video"
+  }
+ ]
+}

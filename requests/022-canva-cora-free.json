@@ -1,0 +1,78 @@
+{
+ "id": "022-canva-cora-free",
+ "items": [
+  {
+   "name": "s0_0",
+   "url": "https://content-management-files.canva.com/a060c0cd-84c2-4e71-9e51-0ec084603262/Cora_LP_USP_01_4x3_V01.mp4",
+   "q": "Canva Cora official product video 1",
+   "kind": "url"
+  },
+  {
+   "name": "s0_1",
+   "q": "woman designer laptop bright office",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "url": "https://content-management-files.canva.com/53a92a4e-cf0a-4d2d-a780-8514977a4040/Cora_LP_USP_02_4x3_V01.mp4",
+   "q": "Canva Cora official product video 2",
+   "kind": "url"
+  },
+  {
+   "name": "s1_1",
+   "q": "birthday party invitation card",
+   "kind": "video"
+  },
+  {
+   "name": "s1_2",
+   "q": "presentation slides laptop screen",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "url": "https://content-management-files.canva.com/965e0ccc-f0b7-4e7c-9b20-2dfafb8730fb/16_9USP-Editanythinganytime.png",
+   "q": "Canva Cora edit screenshot",
+   "kind": "url"
+  },
+  {
+   "name": "s2_1",
+   "q": "graphic designer computer screen",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "q": "closing laptop lid",
+   "kind": "video"
+  },
+  {
+   "name": "s3_1",
+   "q": "woman leaving desk office",
+   "kind": "video"
+  },
+  {
+   "name": "s3_2",
+   "q": "man closes laptop smiling",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "student using laptop library",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "young man laptop home daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "friends laughing looking laptop",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "young woman smiling laptop cafe",
+   "kind": "video"
+  }
+ ]
+}

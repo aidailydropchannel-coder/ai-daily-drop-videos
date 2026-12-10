@@ -1,0 +1,110 @@
+{
+ "id": "022-canva-cora-free",
+ "format": "news",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "music": "singularity-the-grey-room-density-time",
+ "accent": "lime",
+ "series": "",
+ "title": "Canva Cora: Free AI That Designs Slides and Posts 🎨",
+ "description": "Canva Cora is Canva's new AI design agent: describe what you need in one chat and it builds presentations, social posts, invites, websites and more, as designs you can still edit piece by piece. It can keep working on a task after you close your laptop, and it replaces the old Canva AI. Canva says Cora is available on free and paid plans (the top \"Ultra\" level is paid only) and is rolling out globally in stages over the coming weeks; if you don't see it yet, you can join the waitlist in Canva.\nNew AI tutorial every Sunday on our channel.\n\nWhat would you make with Cora first? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for the AI news you can actually use.\n\nSource: Canva, \"Canva unveils Cora, a breakthrough in creative AI\" (press release, December 8-9, 2026) + Canva, \"Your creative AI assistant in Canva\" (canva.com/canva-cora, checked December 10, 2026); 9to5Mac, \"Canva introduces Cora, its next-generation AI design agent\" (December 8, 2026). Product video and screenshot: Canva.\n\n#AItools #AInews #Shorts #Canva #CanvaAI",
+ "tags": [
+  "Canva Cora",
+  "Canva",
+  "Canva AI",
+  "Cora AI",
+  "Canva AI agent",
+  "Canva free",
+  "AI design tool",
+  "free AI tools",
+  "AI presentation maker",
+  "Canva new feature",
+  "AI news"
+ ],
+ "sources": [
+  "https://www.canva.com/canva-cora/",
+  "https://newshub.medianet.com.au/2026/12/canva-unveils-cora-a-breakthrough-in-creative-ai/185959/",
+  "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+  "https://siliconangle.com/2026/12/08/canva-unveils-cora-rebuilding-its-agentic-ai-platform-from-the-ground-up/"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "CANVA · FREE PLAN",
+   "headline": ["CANVA'S AI", "NOW DESIGNS", "FOR YOU"],
+   "accent_line": 1,
+   "headline_y": 340,
+   "kicker_y": 260,
+   "say": "Canva's new AI, Cora, designs for you.",
+   "footage": [
+    {"url": "https://content-management-files.canva.com/a060c0cd-84c2-4e71-9e51-0ec084603262/Cora_LP_USP_01_4x3_V01.mp4", "q": "Canva Cora official product video 1"},
+    "woman designer laptop bright office"
+   ]
+  },
+  {
+   "type": "result",
+   "label": "THIS IS CORA",
+   "note": "Canva's own demo",
+   "say": "Describe it in one chat, and it builds slides, social posts, even a party invite.",
+   "footage": [
+    {"url": "https://content-management-files.canva.com/53a92a4e-cf0a-4d2d-a780-8514977a4040/Cora_LP_USP_02_4x3_V01.mp4", "q": "Canva Cora official product video 2"},
+    "birthday party invitation card",
+    "presentation slides laptop screen"
+   ]
+  },
+  {
+   "type": "feature",
+   "kicker": "NOT A FLAT PICTURE",
+   "icon": "pen",
+   "title": "Edit any part",
+   "subtitle": "one word, not the whole design",
+   "say": "Every part stays editable, so you change one word, not everything.",
+   "footage": [
+    {"url": "https://content-management-files.canva.com/965e0ccc-f0b7-4e7c-9b20-2dfafb8730fb/16_9USP-Editanythinganytime.png", "q": "Canva Cora edit screenshot"},
+    "graphic designer computer screen"
+   ]
+  },
+  {
+   "type": "feature",
+   "kicker": "LAPTOP CLOSED?",
+   "icon": "spark",
+   "title": "Still working",
+   "subtitle": "Cora finishes the task",
+   "say": "Close your laptop, and Cora keeps working.",
+   "footage": [
+    "closing laptop lid",
+    "woman leaving desk office",
+    "man closes laptop smiling"
+   ]
+  },
+  {
+   "type": "flow",
+   "kicker": "ROLLING OUT NOW",
+   "left": "Open Canva",
+   "right": "Ask Cora",
+   "icon_left": "pin",
+   "icon_right": "chat",
+   "say": "It's on the free plan, with limits, rolling out now. Open Canva and look for Cora.",
+   "footage": [
+    "student using laptop library",
+    "young man laptop home daylight"
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR TURN",
+   "headline": ["What would", "you make?"],
+   "say": "What would you make with Cora? Follow AI Daily Drop.",
+   "footage": [
+    "friends laughing looking laptop",
+    "young woman smiling laptop cafe"
+   ]
+  }
+ ],
+ "first_comment": "Canva or ChatGPT for designs: which do you use more? 👇",
+ "thumb": {
+  "lines": ["CANVA AI", "NOW DESIGNS", "FOR YOU"],
+  "accent": 1,
+  "badge": "NEW"
+ }
+}

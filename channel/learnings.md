@@ -302,3 +302,29 @@
   Not done: the flow graphic's placeholder tiles (engine design) - a flow variant with real images would help DEMOs.
 - Stock robot: "empty living room apartment" = abandoned ruin (good for before), "empty room white walls" = Mother's Day heart render,
   "couple relaxing sofa living room" and "happy couple sofa bright living room" both = the same dark rainy room, "woman relaxing sofa daylight" = good bright window shot.
+
+## 2026-12-10 nightly run (Short 022, Fri 11 Dec 16:00 PKT) + weekly report
+- Metricool: **5 subscribers** on 9 Dec (YTEV01, was 4). Views (YTEV02) week 1-7 Dec = 156 vs 351 for 24-30 Nov (-56%); later days not in yet.
+  020 (Tue) and 021 (Thu) both PUBLISHED, no ERROR. No Short on Wed 9 Dec (missed run, see 9 Dec). Dec posts: 8/20.
+- NEWS 022 = Canva Cora (Canva's new AI agent, free plan + paid, rolling out from 8 Dec). Non-Google, non-OpenAI brand (rule 7), huge student audience.
+  Official media: canva.com/canva-cora page has 2 product mp4s (654x492, 4:3) and 16:9 PNG screenshots on content-management-files.canva.com.
+  The sandbox cannot download them (proxy 403) but the stock robot can (put them in footage as {"url": ...}).
+- 4:3 product videos: a plain centre crop to 9:16 is soft and loses the UI. Better: pre-make a 1080x1920 version (video at full width over a
+  lightly blurred copy, boxblur 6 - boxblur 30 made frame-0 detail fail at 1.8) and use it as the clip; a 16:9 screenshot can be cut into two
+  9:16 crops (left = Cora chat, right = edit panel) for two different scenes. A stock clip played in reverse turned "opening laptop" into "closing laptop".
+- **Engine gotcha: `stock --retry` resets the `clips` list of EVERY scene to defaults** (scene 0 lost its custom clip -> frame-0 detail 0.8).
+  After a retry, re-check/re-set clips in script.json before rendering.
+- Kokoro read "Canva" letter by letter -> added Canva / Canva's to CUSTOM in voice.py.
+- Headline line "NOW DESIGNS" (11 chars, very wide letters) overflowed the frame at hook size; keep wide-letter lines <= 9 chars.
+- Independent review: FIX. Applied: (1) payoff scene 3-5 s was the near-empty white Canva UI -> start later + Cora chat screenshot "building slides";
+  (2) scene 1 reused the hook clip -> replaced; (3) soft laptop shot -> sharp reversed lid-closing clip; (4) blurry back-of-head -> sharp daylight shots;
+  (5) "Canva's own demo" note over the prompt box removed.
+- Stock robot: "birthday party invitation card" = fireworks HAPPY BIRTHDAY graphic, "wedding invitation cards table" = pink hearts, "presentation slides
+  on laptop" = whiteboard-animation drawing, "woman leaving desk office" = library office (sharp, good), "closing laptop lid" = cup + closed MacBook (good, 36 s).
+
+### Weekly report (week of 7-11 Dec)
+- Shorts this week: 020 Gemini pet Christmas portrait (DEMO, Tue), 021 ChatGPT room makeover (DEMO, Thu), 022 Canva Cora (NEWS, Fri); Wed missed.
+  Long video: L002 "How to use ChatGPT for free" (Sun 6 Dec). Per-video numbers for this week are not in Metricool yet (analysis task owns vidIQ).
+- Channel: 156 views 1-7 Dec vs 351 the week before; subscribers 4 -> 5.
+- Plan next week: Tue Free AI Tool #3, Wed trick, Thu 3 AI Tools You Missed #2, Fri news; Cloudinary image quota is 0 until it resets, so DEMO days
+  use official product videos/screenshots (like 022) or a NEWS story with a visible result. Sunday tutorial as usual.

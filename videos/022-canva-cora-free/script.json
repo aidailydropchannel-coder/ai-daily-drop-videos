@@ -54,7 +54,6 @@
   {
    "type": "result",
    "label": "THIS IS CORA",
-   "note": "Canva's own demo",
    "say": "Describe it in one chat, and it builds slides, social posts, even a party invite.",
    "footage": [
     {
@@ -65,8 +64,8 @@
     "presentation slides on laptop"
    ],
    "clips": [
-    "s1_0v.mp4@1.5",
-    "s0_0v.mp4@4.5"
+    "s1_0v.mp4@2.6",
+    "s2_0a.png"
    ]
   },
   {
@@ -84,7 +83,7 @@
     "graphic designer computer screen"
    ],
    "clips": [
-    "s2_0.png",
+    "s2_0b.png",
     "s2_1.mp4@1"
    ]
   },
@@ -101,8 +100,7 @@
     "man closes laptop smiling"
    ],
    "clips": [
-    "s3_0.mp4@1",
-    "s1_2.mp4@1"
+    "s3_0r.mp4@0"
    ]
   },
   {
@@ -118,7 +116,7 @@
     "young man laptop home daylight"
    ],
    "clips": [
-    "s4_1.mp4@1",
+    "s4_0.mp4@3",
     "s3_1.mp4@2"
    ]
   },

@@ -31,14 +31,24 @@
   {
    "type": "hook",
    "kicker": "CANVA · FREE PLAN",
-   "headline": ["CANVA'S AI", "NOW DESIGNS", "FOR YOU"],
+   "headline": [
+    "CANVA'S AI",
+    "DESIGNS",
+    "FOR YOU"
+   ],
    "accent_line": 1,
    "headline_y": 340,
    "kicker_y": 260,
    "say": "Canva's new AI, Cora, designs for you.",
    "footage": [
-    {"url": "https://content-management-files.canva.com/a060c0cd-84c2-4e71-9e51-0ec084603262/Cora_LP_USP_01_4x3_V01.mp4", "q": "Canva Cora official product video 1"},
+    {
+     "url": "https://content-management-files.canva.com/a060c0cd-84c2-4e71-9e51-0ec084603262/Cora_LP_USP_01_4x3_V01.mp4",
+     "q": "Canva Cora official product video 1"
+    },
     "woman designer laptop bright office"
+   ],
+   "clips": [
+    "s0_0v.mp4@3"
    ]
   },
   {
@@ -47,9 +57,16 @@
    "note": "Canva's own demo",
    "say": "Describe it in one chat, and it builds slides, social posts, even a party invite.",
    "footage": [
-    {"url": "https://content-management-files.canva.com/53a92a4e-cf0a-4d2d-a780-8514977a4040/Cora_LP_USP_02_4x3_V01.mp4", "q": "Canva Cora official product video 2"},
-    "birthday party invitation card",
-    "presentation slides laptop screen"
+    {
+     "url": "https://content-management-files.canva.com/53a92a4e-cf0a-4d2d-a780-8514977a4040/Cora_LP_USP_02_4x3_V01.mp4",
+     "q": "Canva Cora official product video 2"
+    },
+    "wedding invitation cards table",
+    "presentation slides on laptop"
+   ],
+   "clips": [
+    "s1_0v.mp4@1.5",
+    "s0_0v.mp4@4.5"
    ]
   },
   {
@@ -60,8 +77,15 @@
    "subtitle": "one word, not the whole design",
    "say": "Every part stays editable, so you change one word, not everything.",
    "footage": [
-    {"url": "https://content-management-files.canva.com/965e0ccc-f0b7-4e7c-9b20-2dfafb8730fb/16_9USP-Editanythinganytime.png", "q": "Canva Cora edit screenshot"},
+    {
+     "url": "https://content-management-files.canva.com/965e0ccc-f0b7-4e7c-9b20-2dfafb8730fb/16_9USP-Editanythinganytime.png",
+     "q": "Canva Cora edit screenshot"
+    },
     "graphic designer computer screen"
+   ],
+   "clips": [
+    "s2_0.png",
+    "s2_1.mp4@1"
    ]
   },
   {
@@ -72,9 +96,13 @@
    "subtitle": "Cora finishes the task",
    "say": "Close your laptop, and Cora keeps working.",
    "footage": [
-    "closing laptop lid",
+    "hand closing laptop",
     "woman leaving desk office",
     "man closes laptop smiling"
+   ],
+   "clips": [
+    "s3_0.mp4@1",
+    "s1_2.mp4@1"
    ]
   },
   {
@@ -86,24 +114,39 @@
    "icon_right": "chat",
    "say": "It's on the free plan, with limits, rolling out now. Open Canva and look for Cora.",
    "footage": [
-    "student using laptop library",
+    "woman laptop sofa daylight",
     "young man laptop home daylight"
+   ],
+   "clips": [
+    "s4_1.mp4@1",
+    "s3_1.mp4@2"
    ]
   },
   {
    "type": "cta",
    "kicker": "YOUR TURN",
-   "headline": ["What would", "you make?"],
+   "headline": [
+    "What would",
+    "you make?"
+   ],
    "say": "What would you make with Cora? Follow AI Daily Drop.",
    "footage": [
     "friends laughing looking laptop",
     "young woman smiling laptop cafe"
+   ],
+   "clips": [
+    "s5_0.mp4@1",
+    "s5_1.mp4@1"
    ]
   }
  ],
  "first_comment": "Canva or ChatGPT for designs: which do you use more? 👇",
  "thumb": {
-  "lines": ["CANVA AI", "NOW DESIGNS", "FOR YOU"],
+  "lines": [
+   "CANVA AI",
+   "NOW DESIGNS",
+   "FOR YOU"
+  ],
   "accent": 1,
   "badge": "NEW"
  }

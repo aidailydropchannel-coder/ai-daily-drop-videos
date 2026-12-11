@@ -328,3 +328,12 @@
 - Channel: 156 views 1-7 Dec vs 351 the week before; subscribers 4 -> 5.
 - Plan next week: Tue Free AI Tool #3, Wed trick, Thu 3 AI Tools You Missed #2, Fri news; Cloudinary image quota is 0 until it resets, so DEMO days
   use official product videos/screenshots (like 022) or a NEWS story with a visible result. Sunday tutorial as usual.
+
+## 2026-12-12 growth analysis (Sat)
+- 2,909 views lifetime (to 9 Dec), 5 subscribers. 90% of views from search; Shorts feed 9 views in 1-9 Dec (0 engaged).
+- Pattern: frames at 0 s and 1 s identical in 7/7 Shorts (016-022) -> engine: scene 0 with 2 clips cuts at `hook_cut` 1.0 s;
+  make_short lint + frame-0 check now warn (change metric on a 27x48 blurred frame: static 4-10, real cut 23-43, aim 20+).
+- Pattern: Gemini/Google Shorts are weakest (016 12, 017 14, 020 10 views) -> max 1 a week.
+- Signal: 019 Instagram AI label = 97.4% average viewed from search; 018 ChatGPT card still growing (68).
+- Signal: long tutorial L002 = 22 views, avg 26 s (9.5%): slow promise intro + sting + stock, no ChatGPT screen. New long intro rules in CLAUDE.md.
+- Ops: the Tue 8 Dec nightly run left no commit (no Short on Wed 9 Dec). vidIQ: 40 credits left before this run, 25 after.

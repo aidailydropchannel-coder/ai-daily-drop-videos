@@ -108,3 +108,12 @@ compliance audit is approved (unaudited API uploads are locked to private, so it
 - YouTube's inauthentic-content policy (template-looking, interchangeable videos are not monetizable) is now a design
   constraint: every video needs a visible point of view (a real result we made, a real test, a clear verdict).
 - Measure with engaged views, viewed-vs-swiped (Studio) and new subs (YTEV05 / vidIQ), never YTEV01 sums.
+
+## Update 2026-12-12 (growth analysis: 2,909 views, 5 subscribers)
+- We are a search channel for now: 90% of views from YouTube search, Shorts feed ~1 view a day. Titles = the exact words people type;
+  evergreen "do X with <app> free" results beat one-day news. NEWS only for big consumer apps.
+- First second: frames at 0 s and 1 s were identical in 7 of 7 recent Shorts. The engine now cuts scene 0 to a 2nd clip at 1.0 s
+  (`hook_cut`); every Short must use it.
+- Brand mix: max 1 Google/Gemini Short a week (Gemini Shorts: 10-14 views; ChatGPT/Instagram: 44-777).
+- Long tutorials: intro <= 10 s, no sting/promise before step 1, show the real app screen from the first seconds (L002 lost the
+  average viewer at 26 s of 283 s = 9.5%, vs 36.6% for L001).

@@ -363,9 +363,10 @@
    "cloudinary": "ai-daily-drop/020-gemini-pet-christmas",
    "thumbnail": "ai-daily-drop/020-gemini-pet-christmas-thumb",
    "ai_image": "ai-daily-drop/020-gemini-pet-christmas-result",
-   "status": "scheduled",
+   "status": "published",
    "title": "Gemini Turns Your Pet Photo Into a Christmas Portrait 🎄",
-   "review": "FIX (applied: off-topic prompt + CTA clips replaced, no word captions under follow pill, shorter line 1, isAiGeneratedContent true)"
+   "review": "FIX (applied: off-topic prompt + CTA clips replaced, no word captions under follow pill, shorter line 1, isAiGeneratedContent true)",
+   "youtube_id": "hPXHIwJEFcE"
   },
   {
    "id": "021-chatgpt-room-makeover",
@@ -384,9 +385,10 @@
    "cloudinary": "ai-daily-drop/021-chatgpt-room-makeover",
    "thumbnail": "ai-daily-drop/021-chatgpt-room-makeover-thumb",
    "ai_image": "ai-daily-drop/021-chatgpt-room-makeover-result",
-   "status": "scheduled",
+   "status": "published",
    "title": "ChatGPT Room Makeover: Ruined Room to Cozy Home 🛋️",
-   "review": "FIX (applied: one-sentence hook 'THIS WAS A RUIN' so the cut comes sooner, short on-screen prompt over the before photo, indoor footage in the try-it scene, CTA on the bright AFTER image, isAiGeneratedContent true)"
+   "review": "FIX (applied: one-sentence hook 'THIS WAS A RUIN' so the cut comes sooner, short on-screen prompt over the before photo, indoor footage in the try-it scene, CTA on the bright AFTER image, isAiGeneratedContent true)",
+   "youtube_id": "JgrWACHpXgs"
   },
   {
    "id": "022-canva-cora-free",
@@ -404,9 +406,10 @@
    "metricool_uuid": "-5110150592471808089",
    "cloudinary": "ai-daily-drop/022-canva-cora-free",
    "thumbnail": "ai-daily-drop/022-canva-cora-free-thumb",
-   "status": "scheduled",
+   "status": "published",
    "title": "Canva Cora: Free AI That Designs Slides and Posts 🎨",
-   "review": "FIX (applied: payoff scene uses Cora chat screenshot instead of the empty white UI, no reused hook clip, reversed sharp laptop-closing shot, sharper daylight shots in scene 4, note over prompt box removed)"
+   "review": "FIX (applied: payoff scene uses Cora chat screenshot instead of the empty white UI, no reused hook clip, reversed sharp laptop-closing shot, sharper daylight shots in scene 4, note over prompt box removed)",
+   "youtube_id": "rlusaTNmncQ"
   }
  ],
  "posts_this_month": {
@@ -453,12 +456,13 @@
    "thumbnail_choice": "A",
    "ai_image": "ai-daily-drop/L002-result",
    "slot_pkt": "2026-12-06T21:00",
-   "status": "scheduled",
+   "status": "published",
    "metricool_post_id": 456109932,
    "metricool_uuid": "-405611280428219622",
    "cloudinary": "ai-daily-drop/L002-how-to-use-chatgpt-for-free",
    "thumbnail": "ai-daily-drop/L002-how-to-use-chatgpt-for-free-thumb",
-   "review": "FIX (applied: cleaner frame 0 + shorter first line, thumbnail names ChatGPT, STEP chapter labels, + menu → Think flow graphic, off shots replaced)"
+   "review": "FIX (applied: cleaner frame 0 + shorter first line, thumbnail names ChatGPT, STEP chapter labels, + menu → Think flow graphic, off shots replaced)",
+   "youtube_id": "4-vuVH7DfJM"
   }
  ],
  "next_long_number": 3,

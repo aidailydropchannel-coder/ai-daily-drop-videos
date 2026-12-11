@@ -121,6 +121,9 @@ def lint(spec):
     # blurred-stock openers 3-7x. Scene 0 must show the product/result itself.
     if scenes and not any(isinstance(f, dict) and f.get("url") for f in scenes[0].get("footage", [])):
         warns.append("scene 0 has no real image (official product image or AI result as {\"url\": ...}) - stock-only opener")
+    # 2026-12-12: frame 0 and frame 1 s were identical in 016-022; scene 0 needs a 2nd clip (cut at hook_cut, 1.0 s)
+    if scenes and len(scenes[0].get("clips") or scenes[0].get("footage") or []) < 2:
+        warns.append("scene 0 has only 1 clip - add a 2nd (the payoff / product in action) so the picture changes at 1 s")
     if spec.get("accent", "cyan") not in ACCENT_NAMES: warns.append(f"accent '{spec.get('accent')}' unknown (use {ACCENT_NAMES})")
     for w in warns: print("RULE WARNING:", w)
     return warns
@@ -141,6 +144,13 @@ def frame0_check(path):
     print(f"frame 0: brightness {mean:.0f} (aim 100+), background detail {detail:.1f} (aim 2+)")
     if mean < 85: print("RULE WARNING: frame 0 is dark - use a brighter scene-0 image/clip")
     if detail < 2: print("RULE WARNING: frame 0 background is soft/blurry - show a sharp product/result image")
+    # 2026-12-12: does the picture change inside the first second? (mean abs difference, frame 0.1 s vs 1.3 s)
+    sh("ffmpeg", "-loglevel", "error", "-y", "-ss", "1.3", "-i", str(path), "-frames:v", "1", "/tmp/_f1.png")
+    def small(f): return np.asarray(Image.open(f).convert("L").resize((27, 48), Image.BOX).filter(ImageFilter.GaussianBlur(1)), np.float32)
+    change = float(np.abs(small("/tmp/_f0.png") - small("/tmp/_f1.png")).mean())
+    # calibrated on 016-022: a real cut = 23-43, push-in/caption only = 4-10, moving product video = 18-22
+    print(f"frame 0 -> 1.3 s change: {change:.1f} (aim 20+)")
+    if change < 20: print("RULE WARNING: nothing changes in the first second - give scene 0 a 2nd clip (cut at hook_cut 1.0 s)")
 
 
 def render(vid):

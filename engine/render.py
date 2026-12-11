@@ -388,12 +388,19 @@ class Scene:
         self.feeds, self.cuts = [], []
         clips = spec.get("clips") or []
         if clips and stock_dir:
-            seg = dur / len(clips); t0 = 0.0
+            # 2026-12-12 growth analysis: frames at 0 s and 1 s were identical in 7 of 7 Shorts (016-022) and the
+            # Shorts feed gave 9 views in 11 days. Scene 0 with 2+ clips now cuts to its 2nd clip at `hook_cut`
+            # seconds (default 1.0) so something visibly changes inside the first second; the rest share the time.
+            segs = [dur / len(clips)] * len(clips)
+            if idx == 0 and len(clips) >= 2:
+                hc = min(float(spec.get("hook_cut", 1.0)), dur * 0.5)
+                segs = [hc] + [(dur - hc) / (len(clips) - 1)] * (len(clips) - 1)
+            t0 = 0.0
             for k, c in enumerate(clips):
                 drift = ((-1) ** (idx + k) * 40, (-1) ** k * 30)
                 name, _, st = c.partition("@")
-                self.feeds.append(Footage(Path(stock_dir) / name, seg + 0.05, start=float(st or 1.0), drift=drift))
-                self.cuts.append(t0); t0 += seg
+                self.feeds.append(Footage(Path(stock_dir) / name, segs[k] + 0.05, start=float(st or 1.0), drift=drift))
+                self.cuts.append(t0); t0 += segs[k]
         # Scene 0 kicker is the brand/"NOW FREE" label: bigger, solid accent pill so it reads at feed size.
         if spec.get("kicker") and idx == 0:
             self.kicker = pill(spec["kicker"], F_XBOLD(54), fg=BG, bg=ACC, pad=(40, 18))

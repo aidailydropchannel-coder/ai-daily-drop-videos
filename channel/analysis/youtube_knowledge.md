@@ -70,3 +70,15 @@ https://outlierkit.com/resources/youtube-shorts-algorithm/ ;
 https://techcrunch.com/2023/08/25/youtube-demystifies-the-shorts-algorithm-views-and-answers-other-creator-questions/
 Next topics to rotate: titles/thumbnails CTR (long video); long-video watch time; series/playlists; what monetised
 faceless channels did; Shorts in YouTube search.
+
+## 2026-12-12 - Long-video intros / first 30 seconds (evidence: official definition + weak advice)
+- YouTube Help, "Measure key moments for audience retention": the Intro metric is the % of viewers still watching after the first
+  30 s; a high intro % "may mean" the video matched its title and thumbnail. YouTube's advice: change the thumbnail/title to better
+  reflect the content and "modify the first 30 seconds of your video and experiment with different styles". Gradual decline later is normal.
+- vidIQ blog (opinion, no study): keep the intro to ~10 s or less, "show the payoff visually in the first few seconds", one clear promise,
+  no long greetings, slow montages or early like/subscribe asks.
+- Our own data: L002 (tutorial, 15 s promise intro + 3 s sting + stock, no product screen) average 26 s = 9.5%; L001 (news, 3 hooks
+  up front) 36.6%. Takeaway: in a search tutorial, show the app and start step 1 within ~10-12 s.
+Sources: https://support.google.com/youtube/answer/9314415?hl=en ; https://vidiq.com/blog/post/youtube-video-intros/
+Next topics to rotate: titles/thumbnails CTR (long video); series/playlists; Shorts in YouTube search; what monetised faceless channels did;
+posting cadence.

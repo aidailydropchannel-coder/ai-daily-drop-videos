@@ -56,6 +56,8 @@ Copy the format of `videos/001v2/script.json`. Rules that make people stay:
 - One idea per scene, plain words, short sentences. Include 1-2 concrete numbers when the source has them.
 - End with a question to drive comments + "Follow AI Daily Drop" in <= 12 words, echoing the hook word (loop);
   "next episode" details go in the description, not the voice.
+- Scene 0 needs 2 clips: the engine cuts to clip 2 at `hook_cut` (default 1.0 s) so the picture changes inside the first second
+  (frames 0 s and 1 s were identical in 016-022). The render prints "frame 0 -> 1.3 s change": fix it if under 20.
 - Scene types: hook, flow, feature, stat, cta, prompt, result (see engine/render.py). Set `"accent"` from state.json
   accent_rotation (advance next_accent_index) and vary the scene order and headline_y so no two Shorts look alike. Use 2-3 `footage` search phrases per scene
   (concrete, visual, 2-4 words: "hand scrolling smartphone", "woman laptop office", "city traffic night").
@@ -151,6 +153,9 @@ Weekly news got 64 views; tutorials are searched for months. Pick the topic with
 "best free AI tools for students/<job>", "<tool> tutorial for beginners". Prefer high volume + low competition and a
 title that matches the search words exactly. Same engine and steps below; the chapters are the tutorial steps; show
 real results (max 2 generated images, quota permitting). Ignore the "AI News This Week" wording below for topic and title.
+Tutorial intro (2026-12-12, L002 kept only 9.5%): frame 0 = the finished result; intro <= 10 s; NO "in the next N minutes" line and
+NO sting or chapter card before step 1 (start step 1 by ~12 s); show the real app screen (official help-centre/newsroom screenshots,
+the `prompt` graphic, our own result) in the first 5 s and in every chapter - stock only as short cutaways. See channel/analysis/latest.md.
 
 ## Weekly long video ("AI News This Week", every Sunday)
 Made by the Sunday 10:40 PKT task, scheduled for the same Sunday 21:00 PKT (if under 1 hour away: Monday 16:00 PKT).

@@ -57,7 +57,10 @@
        "STUDY TOOLS"
       ],
       "accent": 1
-     }
+     },
+     "clips": [
+      "g0_0_0.mp4@1"
+     ]
     },
     {
      "say": "ChatGPT study mode, Gemini Notebook, Canva Cora, and Grammarly. Let's start.",
@@ -74,6 +77,11 @@
        "url": "https://content-management-files.canva.com/53a92a4e-cf0a-4d2d-a780-8514977a4040/Cora_LP_USP_02_4x3_V01.mp4",
        "q": "Canva Cora official product video 2"
       }
+     ],
+     "clips": [
+      "g0_1_0.png",
+      "g0_1_1.png",
+      "g0_1_2.mp4@1"
      ]
     }
    ]
@@ -98,12 +106,16 @@
       "icon": "chat",
       "title": "Study mode",
       "subtitle": "Free in ChatGPT. It teaches instead of just answering."
-     }
+     },
+     "clips": [
+      "g1_0_0.png",
+      "g1_0_1.mp4@1"
+     ]
     },
     {
      "say": "On the website, click the plus button, type study, and choose Study. In the phone app, tap plus, then Study.",
      "footage": [
-      "hand tapping smartphone screen",
+      "woman using phone smiling daylight",
       "laptop browser desk"
      ],
      "graphic": {
@@ -112,7 +124,11 @@
       "right": "Study",
       "icon_left": "chat",
       "icon_right": "spark"
-     }
+     },
+     "clips": [
+      "g1_1_0.mp4@1",
+      "g1_1_1.mp4@1"
+     ]
     },
     {
      "say": "Now ask about something you're stuck on. For example: help me understand photosynthesis, I have a test on Friday.",
@@ -124,38 +140,57 @@
       "type": "prompt",
       "label": "TRY THIS PROMPT",
       "text": "Help me understand photosynthesis. I have a test on Friday."
-     }
+     },
+     "clips": [
+      "g1_2_0.mp4@1",
+      "g1_2_1.mp4@1"
+     ]
     },
     {
      "say": "It asks you questions, explains in small steps, and checks that you really understood before it moves on.",
      "footage": [
-      "teacher explaining student",
-      "student thinking desk"
+      "teacher helping student desk",
+      "student raising hand classroom"
+     ],
+     "clips": [
+      "g1_3_0.mp4@1",
+      "g1_3_1.mp4@1"
      ]
     },
     {
      "say": "Want it quicker? Just say: give me a short summary first, then quiz me with three questions.",
      "footage": [
       "student coffee laptop morning"
+     ],
+     "clips": [
+      "g1_4_0.mp4@1"
      ]
     },
     {
      "say": "You can also upload a photo of your notes, or a PDF, and ask it to quiz you on them.",
      "footage": [
-      "phone photo notebook",
+      "taking photo of book smartphone",
       "student exam study"
      ],
      "graphic": {
       "type": "prompt",
       "label": "TRY THIS PROMPT",
       "text": "Quiz me on these notes. One question at a time."
-     }
+     },
+     "clips": [
+      "g1_5_0.mp4@1",
+      "g1_5_1.mp4@1"
+     ]
     },
     {
      "say": "Study mode works on every plan, including Free, with the normal free limits. And like any AI, it can make mistakes, so check the important facts.",
      "footage": [
-      "young man smiling smartphone",
+      "student smiling phone",
       "checklist notebook pen"
+     ],
+     "clips": [
+      "g1_6_0.mp4@1",
+      "g1_6_1.mp4@1"
      ]
     }
    ]
@@ -179,13 +214,21 @@
       "icon": "bookmark",
       "title": "Gemini Notebook",
       "subtitle": "The new name of NotebookLM. Free from Google."
-     }
+     },
+     "clips": [
+      "g2_0_0.png",
+      "g2_0_1.mp4@1"
+     ]
     },
     {
      "say": "Create a notebook, and add your sources: class notes, PDFs, Google Docs, or web links.",
      "footage": [
       "documents office desk",
       "student laptop library"
+     ],
+     "clips": [
+      "g2_1_0.mp4@1",
+      "g2_1_1.mp4@1"
      ]
     },
     {
@@ -193,19 +236,27 @@
      "footage": [
       "books stack library",
       "woman reading laptop"
+     ],
+     "clips": [
+      "g2_2_0.mp4@1",
+      "g2_2_1.mp4@1"
      ]
     },
     {
      "say": "Tap a numbered citation in any answer, and it shows you exactly where that came from in your notes.",
      "footage": [
-      "finger touch screen tablet",
+      "reading tablet hands",
       "highlighter textbook"
+     ],
+     "clips": [
+      "g2_3_0.mp4@1",
+      "g2_3_1.mp4@1"
      ]
     },
     {
      "say": "Choose flashcards or a quiz, and it turns your notes into practice questions. You can pick how many, and how hard.",
      "footage": [
-      "flash cards studying",
+      "student revising notes",
       "student solving math notebook"
      ],
      "graphic": {
@@ -214,13 +265,20 @@
       "right": "Quiz",
       "icon_left": "bookmark",
       "icon_right": "spark"
-     }
+     },
+     "clips": [
+      "g2_4_1.mp4@1"
+     ]
     },
     {
      "say": "Or make an Audio Overview. Two AI voices talk through your notes like a podcast, so you can revise on the bus.",
      "footage": [
-      "student headphones bus",
-      "young woman headphones walking"
+      "woman listening headphones train",
+      "man headphones walking street"
+     ],
+     "clips": [
+      "g2_5_0.mp4@1",
+      "g2_5_1.mp4@1"
      ]
     },
     {
@@ -228,6 +286,10 @@
      "footage": [
       "mind map whiteboard",
       "sticky notes wall"
+     ],
+     "clips": [
+      "g2_6_0.mp4@1",
+      "g2_6_1.mp4@1"
      ]
     },
     {
@@ -242,7 +304,10 @@
       "suffix": "",
       "label": "free questions a day",
       "note": "100 notebooks · 50 sources each · 3 audio overviews a day"
-     }
+     },
+     "clips": [
+      "g2_7_0.mp4@1"
+     ]
     }
    ]
   },
@@ -265,7 +330,11 @@
       "icon": "spark",
       "title": "Canva Cora",
       "subtitle": "Canva's new AI design agent, on free and paid plans."
-     }
+     },
+     "clips": [
+      "g3_0_0.mp4@1",
+      "g3_0_1.mp4@1"
+     ]
     },
     {
      "say": "Describe your presentation in one chat. For example: ten slides on the water cycle, for class seven, simple and colourful.",
@@ -280,7 +349,11 @@
       "type": "prompt",
       "label": "TRY THIS PROMPT",
       "text": "10 slides on the water cycle for class 7. Simple and colourful."
-     }
+     },
+     "clips": [
+      "g3_1_0.mp4@1",
+      "g3_1_1.mp4@1"
+     ]
     },
     {
      "say": "Cora builds the design, and every part stays editable, so you can change one word or one picture without starting again.",
@@ -290,6 +363,10 @@
        "q": "Canva Cora edit screenshot"
       },
       "graphic designer computer screen"
+     ],
+     "clips": [
+      "g3_2_0.png",
+      "g3_2_1.mp4@1"
      ]
     },
     {
@@ -297,6 +374,10 @@
      "footage": [
       "classroom projector presentation",
       "student presenting class"
+     ],
+     "clips": [
+      "g3_3_0.mp4@1",
+      "g3_3_1.mp4@1"
      ]
     },
     {
@@ -304,13 +385,21 @@
      "footage": [
       "young man laptop home daylight",
       "woman laptop sofa daylight"
+     ],
+     "clips": [
+      "g3_4_0.mp4@1",
+      "g3_4_1.mp4@1"
      ]
     },
     {
      "say": "One tip: add your own facts and sources to the slides. Your teacher wants your thinking, not just a pretty design.",
      "footage": [
       "students group project table",
-      "classroom presentation students"
+      "students discussing classroom"
+     ],
+     "clips": [
+      "g3_5_0.mp4@1",
+      "g3_5_1.mp4@1"
      ]
     }
    ]
@@ -331,13 +420,21 @@
       "icon": "chat",
       "title": "Grammarly Free",
       "subtitle": "Spelling and grammar fixes as you type."
-     }
+     },
+     "clips": [
+      "g4_0_0.mp4@1",
+      "g4_0_1.mp4@1"
+     ]
     },
     {
      "say": "Add the free browser extension or app, and it underlines spelling and grammar mistakes as you type, in places like Google Docs and Gmail.",
      "footage": [
       "hands typing keyboard closeup",
       "laptop screen typing"
+     ],
+     "clips": [
+      "g4_1_0.mp4@1",
+      "g4_1_1.mp4@1"
      ]
     },
     {
@@ -345,13 +442,21 @@
      "footage": [
       "man reading laptop focused",
       "woman thinking laptop"
+     ],
+     "clips": [
+      "g4_2_0.mp4@1",
+      "g4_2_1.mp4@1"
      ]
     },
     {
      "say": "Before you submit, paste your essay into Grammarly, and go through every underline, one by one.",
      "footage": [
-      "printing paper office",
-      "student handing paper"
+      "printer printing paper",
+      "student reading paper desk"
+     ],
+     "clips": [
+      "g4_3_0.mp4@1",
+      "g4_3_1.mp4@1"
      ]
     },
     {
@@ -366,12 +471,18 @@
       "suffix": "",
       "label": "AI prompts a month",
       "note": "Grammarly Free plan"
-     }
+     },
+     "clips": [
+      "g4_4_0.mp4@1"
+     ]
     },
     {
      "say": "Full-sentence rewrites and tone changes are paid, so use the free plan as your spelling and grammar checker.",
      "footage": [
-      "girl studying desk daylight"
+      "young woman studying desk"
+     ],
+     "clips": [
+      "g4_5_0.mp4@1"
      ]
     }
    ]
@@ -384,7 +495,10 @@
     {
      "say": "Last step: use these tools the smart way.",
      "footage": [
-      "sunrise city skyline"
+      "students walking campus sunny"
+     ],
+     "clips": [
+      "g5_0_0.mp4@1"
      ]
     },
     {
@@ -398,13 +512,21 @@
       "icon": "shield",
       "title": "Check the rules",
       "subtitle": "Every school has its own AI policy."
-     }
+     },
+     "clips": [
+      "g5_1_0.mp4@1",
+      "g5_1_1.mp4@1"
+     ]
     },
     {
      "say": "Use AI to learn, to quiz yourself, and to fix mistakes. Then write the final answer in your own words.",
      "footage": [
       "student writing notebook",
-      "boy studying home"
+      "teenager homework desk"
+     ],
+     "clips": [
+      "g5_2_0.mp4@1",
+      "g5_2_1.mp4@1"
      ]
     },
     {
@@ -417,13 +539,20 @@
       "icon": "lock",
       "title": "Stay safe",
       "subtitle": "No passwords or private documents."
-     }
+     },
+     "clips": [
+      "g5_3_0.mp4@1"
+     ]
     },
     {
      "say": "And combine them: notes into Gemini Notebook, hard questions to ChatGPT study mode, slides in Canva, and a final check with Grammarly.",
      "footage": [
-      "friends studying together",
+      "students studying group library",
       "happy student laptop"
+     ],
+     "clips": [
+      "g5_4_0.mp4@1",
+      "g5_4_1.mp4@1"
      ]
     }
    ]
@@ -446,7 +575,10 @@
        "Grammarly: writing",
        "Check your school's rules"
       ]
-     }
+     },
+     "clips": [
+      "g6_0_0.mp4@1"
+     ]
     }
    ]
   },

@@ -294,7 +294,8 @@ def build_timeline(spec, build):
             units.append({"kind": "sting", "start": t, "dur": STING_DUR}); t += STING_DUR; continue
         if kind == "chapter":
             ch_no += 1; chapters.append((t, seg["title"]))
-            units.append({"kind": "card", "start": t, "dur": CARD_DUR, "no": ch_no, "title": seg["title"], "label": spec.get("chapter_label", "STORY")}); t += CARD_DUR
+            if seg.get("card", True):   # "card": false = no title card (tutorial step 1 must start by ~12 s)
+                units.append({"kind": "card", "start": t, "dur": CARD_DUR, "no": ch_no, "title": seg["title"], "label": spec.get("chapter_label", "STORY")}); t += CARD_DUR
         if kind == "recap": chapters.append((t, "Recap"))
         for li, line in enumerate(seg["lines"]):
             wav = build / "vo" / f"{si}_{li}.wav"; vd = wav_dur(wav)

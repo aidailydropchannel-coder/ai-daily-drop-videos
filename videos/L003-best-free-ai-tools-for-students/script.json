@@ -1,0 +1,526 @@
+{
+ "id": "L003-best-free-ai-tools-for-students",
+ "format": "long",
+ "episode": 3,
+ "voice": "bm_george",
+ "speed": 1.04,
+ "music": "fascination-gregory-allison",
+ "title": "Best Free AI Tools for Students 2026 (4 That Actually Help)",
+ "description_intro": "The best free AI tools for students in 2026, with step-by-step how-tos: ChatGPT study mode (learn step by step), Gemini Notebook, formerly NotebookLM (flashcards, quizzes and audio overviews from your own notes), Canva Cora (slides from one chat), and Grammarly's free plan (spelling and grammar). Plus the free limits and how to use AI without breaking your school's rules.\n\nWhich tool will you try first? Tell us in the comments!\n\nNew AI tutorial every Sunday on our channel, plus new AI Shorts during the week. 🔔 Subscribe to AI Daily Drop.",
+ "sources_text": "Sources:\n- OpenAI, \"Introducing study mode\" (July 29, 2025): Free, Plus, Pro and Team; OpenAI Help Center, \"Using study mode in ChatGPT\" (checked Dec 13, 2026): + → Study on web, iOS and Android\n- Google, \"NotebookLM is now Gemini Notebook\" (July 16, 2026); Google for Education, Gemini Notebook page (checked Dec 13, 2026): free, up to 100 notebooks, 50 sources each, 50 chat queries a day, 3 Audio Overviews a day, quizzes and flashcards\n- CNET, \"NotebookLM can now make flashcards and quizzes\" (Sept 8, 2025)\n- Canva, \"Canva unveils Cora\" (Dec 8, 2026) + canva.com/canva-cora; 9to5Mac (Dec 8, 2026)\n- Grammarly, Plans page (checked Dec 13, 2026): Free = spelling and grammar, 100 AI prompts a month; eesel AI, \"Grammarly AI pricing\" (2026)\nProduct images and videos: OpenAI, Google, Canva. Stock footage: Pixabay.",
+ "hashtags": "#AItools #AIforStudents #StudyTips #ChatGPT #FreeAI",
+ "tags": [
+  "best free ai tools for students",
+  "free ai tools for students",
+  "ai tools for students",
+  "best ai tools for students",
+  "student ai tools",
+  "free ai tools",
+  "chatgpt study mode",
+  "gemini notebook",
+  "notebooklm",
+  "canva cora",
+  "grammarly free",
+  "ai for studying",
+  "ai study tools 2026",
+  "AI tutorial"
+ ],
+ "first_comment": "Quick poll: what do you need AI help with most? 1) Exams 2) Essays 3) Presentations 4) Understanding lessons 👇",
+ "sources": [
+  "https://openai.com/index/chatgpt-study-mode/",
+  "https://help.openai.com/en/articles/11780217",
+  "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/",
+  "https://edu.google.com/ai-notebooklm/",
+  "https://tech.yahoo.com/ai/articles/notebooklm-now-flashcards-quizzes-help-231352341.html",
+  "https://www.canva.com/canva-cora/",
+  "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+  "https://grammarly.com/plans",
+  "https://www.eesel.ai/blog/grammarly-ai-pricing"
+ ],
+ "segments": [
+  {
+   "kind": "cold_open",
+   "lines": [
+    {
+     "say": "Four free AI tools that make studying faster, and exactly how to use each one.",
+     "footage": [
+      {
+       "url": "https://content-management-files.canva.com/a060c0cd-84c2-4e71-9e51-0ec084603262/Cora_LP_USP_01_4x3_V01.mp4",
+       "q": "Canva Cora official product video 1"
+      }
+     ],
+     "graphic": {
+      "type": "headline",
+      "kicker": "FREE · 2026",
+      "lines": [
+       "4 FREE AI",
+       "STUDY TOOLS"
+      ],
+      "accent": 1
+     }
+    },
+    {
+     "say": "ChatGPT study mode, Gemini Notebook, Canva Cora, and Grammarly. Let's start.",
+     "footage": [
+      {
+       "url": "https://images.ctfassets.net/kftzwdyauwt9/7MX2mPI1TJGJqIdwZpRcnY/c54d6250b7ef8cccf09724330fb3d200/Blog_StudyMode_OpenGraph.png?w=1600&h=900&fit=fill",
+       "q": "OpenAI study mode official image"
+      },
+      {
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-notebook__cover.width-1300.png",
+       "q": "Google Gemini Notebook official image"
+      },
+      {
+       "url": "https://content-management-files.canva.com/53a92a4e-cf0a-4d2d-a780-8514977a4040/Cora_LP_USP_02_4x3_V01.mp4",
+       "q": "Canva Cora official product video 2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "ChatGPT study mode",
+   "short": "CHATGPT",
+   "card": false,
+   "lines": [
+    {
+     "say": "Tool one: ChatGPT's study mode. Instead of just giving you the answer, it teaches you, step by step.",
+     "footage": [
+      {
+       "url": "https://images.ctfassets.net/kftzwdyauwt9/7MX2mPI1TJGJqIdwZpRcnY/c54d6250b7ef8cccf09724330fb3d200/Blog_StudyMode_OpenGraph.png?w=1600&h=900&fit=fill",
+       "q": "OpenAI study mode official image"
+      },
+      "student studying laptop daylight"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "chat",
+      "title": "Study mode",
+      "subtitle": "Free in ChatGPT. It teaches instead of just answering."
+     }
+    },
+    {
+     "say": "On the website, click the plus button, type study, and choose Study. In the phone app, tap plus, then Study.",
+     "footage": [
+      "hand tapping smartphone screen",
+      "laptop browser desk"
+     ],
+     "graphic": {
+      "type": "flow",
+      "left": "+ menu",
+      "right": "Study",
+      "icon_left": "chat",
+      "icon_right": "spark"
+     }
+    },
+    {
+     "say": "Now ask about something you're stuck on. For example: help me understand photosynthesis, I have a test on Friday.",
+     "footage": [
+      "girl writing notebook bright",
+      "green leaves sunlight"
+     ],
+     "graphic": {
+      "type": "prompt",
+      "label": "TRY THIS PROMPT",
+      "text": "Help me understand photosynthesis. I have a test on Friday."
+     }
+    },
+    {
+     "say": "It asks you questions, explains in small steps, and checks that you really understood before it moves on.",
+     "footage": [
+      "teacher explaining student",
+      "student thinking desk"
+     ]
+    },
+    {
+     "say": "Want it quicker? Just say: give me a short summary first, then quiz me with three questions.",
+     "footage": [
+      "student coffee laptop morning"
+     ]
+    },
+    {
+     "say": "You can also upload a photo of your notes, or a PDF, and ask it to quiz you on them.",
+     "footage": [
+      "phone photo notebook",
+      "student exam study"
+     ],
+     "graphic": {
+      "type": "prompt",
+      "label": "TRY THIS PROMPT",
+      "text": "Quiz me on these notes. One question at a time."
+     }
+    },
+    {
+     "say": "Study mode works on every plan, including Free, with the normal free limits. And like any AI, it can make mistakes, so check the important facts.",
+     "footage": [
+      "young man smiling smartphone",
+      "checklist notebook pen"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "Gemini Notebook (NotebookLM)",
+   "short": "NOTEBOOK",
+   "lines": [
+    {
+     "say": "Tool two: Gemini Notebook. Until July, this was called NotebookLM, and you'll still find it at notebook L M dot google.",
+     "footage": [
+      {
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-notebook__cover.width-1300.png",
+       "q": "Google Gemini Notebook official image"
+      },
+      "woman laptop cafe daylight"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "bookmark",
+      "title": "Gemini Notebook",
+      "subtitle": "The new name of NotebookLM. Free from Google."
+     }
+    },
+    {
+     "say": "Create a notebook, and add your sources: class notes, PDFs, Google Docs, or web links.",
+     "footage": [
+      "documents office desk",
+      "student laptop library"
+     ]
+    },
+    {
+     "say": "Its answers are grounded in the sources you add, so you study your own course, not random internet pages.",
+     "footage": [
+      "books stack library",
+      "woman reading laptop"
+     ]
+    },
+    {
+     "say": "Tap a numbered citation in any answer, and it shows you exactly where that came from in your notes.",
+     "footage": [
+      "finger touch screen tablet",
+      "highlighter textbook"
+     ]
+    },
+    {
+     "say": "Choose flashcards or a quiz, and it turns your notes into practice questions. You can pick how many, and how hard.",
+     "footage": [
+      "flash cards studying",
+      "student solving math notebook"
+     ],
+     "graphic": {
+      "type": "flow",
+      "left": "Notes",
+      "right": "Quiz",
+      "icon_left": "bookmark",
+      "icon_right": "spark"
+     }
+    },
+    {
+     "say": "Or make an Audio Overview. Two AI voices talk through your notes like a podcast, so you can revise on the bus.",
+     "footage": [
+      "student headphones bus",
+      "young woman headphones walking"
+     ]
+    },
+    {
+     "say": "There's also a Mind Map button, which draws your topic as a map of connected ideas.",
+     "footage": [
+      "mind map whiteboard",
+      "sticky notes wall"
+     ]
+    },
+    {
+     "say": "The free version gives you up to a hundred notebooks, fifty sources in each, fifty questions a day, and three audio overviews a day.",
+     "footage": [
+      "calendar desk planner"
+     ],
+     "graphic": {
+      "type": "stat",
+      "value": 50,
+      "prefix": "",
+      "suffix": "",
+      "label": "free questions a day",
+      "note": "100 notebooks · 50 sources each · 3 audio overviews a day"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "Canva Cora for slides",
+   "short": "CANVA",
+   "lines": [
+    {
+     "say": "Tool three: Canva Cora, the new AI agent inside Canva, launched on December the eighth.",
+     "footage": [
+      {
+       "url": "https://content-management-files.canva.com/a060c0cd-84c2-4e71-9e51-0ec084603262/Cora_LP_USP_01_4x3_V01.mp4",
+       "q": "Canva Cora official product video 1"
+      },
+      "woman designer laptop bright office"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "spark",
+      "title": "Canva Cora",
+      "subtitle": "Canva's new AI design agent, on free and paid plans."
+     }
+    },
+    {
+     "say": "Describe your presentation in one chat. For example: ten slides on the water cycle, for class seven, simple and colourful.",
+     "footage": [
+      {
+       "url": "https://content-management-files.canva.com/53a92a4e-cf0a-4d2d-a780-8514977a4040/Cora_LP_USP_02_4x3_V01.mp4",
+       "q": "Canva Cora official product video 2"
+      },
+      "waterfall river nature"
+     ],
+     "graphic": {
+      "type": "prompt",
+      "label": "TRY THIS PROMPT",
+      "text": "10 slides on the water cycle for class 7. Simple and colourful."
+     }
+    },
+    {
+     "say": "Cora builds the design, and every part stays editable, so you can change one word or one picture without starting again.",
+     "footage": [
+      {
+       "url": "https://content-management-files.canva.com/965e0ccc-f0b7-4e7c-9b20-2dfafb8730fb/16_9USP-Editanythinganytime.png",
+       "q": "Canva Cora edit screenshot"
+      },
+      "graphic designer computer screen"
+     ]
+    },
+    {
+     "say": "When it's ready, open the design, then present it straight from Canva, or download it for class.",
+     "footage": [
+      "classroom projector presentation",
+      "student presenting class"
+     ]
+    },
+    {
+     "say": "It's on the free plan too, with limits. It's rolling out in stages, so if you don't see it yet, you can join the waitlist inside Canva.",
+     "footage": [
+      "young man laptop home daylight",
+      "woman laptop sofa daylight"
+     ]
+    },
+    {
+     "say": "One tip: add your own facts and sources to the slides. Your teacher wants your thinking, not just a pretty design.",
+     "footage": [
+      "students group project table",
+      "classroom presentation students"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "Grammarly free for writing",
+   "short": "GRAMMARLY",
+   "lines": [
+    {
+     "say": "Tool four: Grammarly's free plan, for essays, emails and assignments.",
+     "footage": [
+      "typing essay laptop",
+      "student writing essay"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "chat",
+      "title": "Grammarly Free",
+      "subtitle": "Spelling and grammar fixes as you type."
+     }
+    },
+    {
+     "say": "Add the free browser extension or app, and it underlines spelling and grammar mistakes as you type, in places like Google Docs and Gmail.",
+     "footage": [
+      "hands typing keyboard closeup",
+      "laptop screen typing"
+     ]
+    },
+    {
+     "say": "Click an underline to see the suggested fix. Read why it changed, and you'll make that mistake less often.",
+     "footage": [
+      "man reading laptop focused",
+      "woman thinking laptop"
+     ]
+    },
+    {
+     "say": "Before you submit, paste your essay into Grammarly, and go through every underline, one by one.",
+     "footage": [
+      "printing paper office",
+      "student handing paper"
+     ]
+    },
+    {
+     "say": "The free plan also includes a hundred AI prompts a month, to help you outline or brainstorm.",
+     "footage": [
+      "notebook pen writing"
+     ],
+     "graphic": {
+      "type": "stat",
+      "value": 100,
+      "prefix": "",
+      "suffix": "",
+      "label": "AI prompts a month",
+      "note": "Grammarly Free plan"
+     }
+    },
+    {
+     "say": "Full-sentence rewrites and tone changes are paid, so use the free plan as your spelling and grammar checker.",
+     "footage": [
+      "girl studying desk daylight"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "Use AI the smart way",
+   "short": "SMART USE",
+   "lines": [
+    {
+     "say": "Last step: use these tools the smart way.",
+     "footage": [
+      "sunrise city skyline"
+     ]
+    },
+    {
+     "say": "Every school has its own rules on AI, so check yours before you use it for homework.",
+     "footage": [
+      "school building students",
+      "teacher classroom"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "shield",
+      "title": "Check the rules",
+      "subtitle": "Every school has its own AI policy."
+     }
+    },
+    {
+     "say": "Use AI to learn, to quiz yourself, and to fix mistakes. Then write the final answer in your own words.",
+     "footage": [
+      "student writing notebook",
+      "boy studying home"
+     ]
+    },
+    {
+     "say": "Never paste passwords or private documents, and double-check facts, because all of these tools can still be wrong.",
+     "footage": [
+      "padlock security"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "lock",
+      "title": "Stay safe",
+      "subtitle": "No passwords or private documents."
+     }
+    },
+    {
+     "say": "And combine them: notes into Gemini Notebook, hard questions to ChatGPT study mode, slides in Canva, and a final check with Grammarly.",
+     "footage": [
+      "friends studying together",
+      "happy student laptop"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "recap",
+   "lines": [
+    {
+     "say": "Quick recap. Study mode to learn. Gemini Notebook for flashcards and quizzes. Canva Cora for slides. Grammarly to fix your writing.",
+     "footage": [
+      "sunset city timelapse"
+     ],
+     "graphic": {
+      "type": "bullets",
+      "title": "FREE AI FOR STUDENTS",
+      "items": [
+       "ChatGPT study mode: learn",
+       "Gemini Notebook: quizzes",
+       "Canva Cora: slides",
+       "Grammarly: writing",
+       "Check your school's rules"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "lines": [
+    {
+     "say": "Which tool will you try first? Tell me in the comments. And subscribe to AI Daily Drop, for a new AI tutorial every Sunday.",
+     "footage": [],
+     "graphic": {
+      "type": "cta",
+      "lines": [
+       "Which tool",
+       "first?"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "chapter_label": "TOOL",
+ "thumbs": [
+  {
+   "name": "A",
+   "idea": "benefit words + real Canva Cora result as hero",
+   "lines": [
+    "STUDY",
+    "SMARTER"
+   ],
+   "accent": 1,
+   "accent_color": "yellow",
+   "badge": "FREE",
+   "hero": {
+    "type": "image",
+    "src": "g0_0_0.mp4@3"
+   }
+  },
+  {
+   "name": "B",
+   "idea": "giant $0 + icons (L002 winner style)",
+   "lines": [
+    "4 AI TOOLS",
+    "FOR $0"
+   ],
+   "accent": 1,
+   "accent_color": "yellow",
+   "hero": {
+    "type": "number",
+    "text": "$0",
+    "icons": [
+     "chat",
+     "spark",
+     "bookmark"
+    ],
+    "font": 360,
+    "cx": 975,
+    "cy": 300
+   }
+  },
+  {
+   "name": "C",
+   "idea": "notes to quiz curiosity, Gemini Notebook hero",
+   "lines": [
+    "NOTES",
+    "INTO QUIZZES"
+   ],
+   "accent": 1,
+   "accent_color": "yellow",
+   "badge": "NEW",
+   "hero": {
+    "type": "image",
+    "src": "g0_1_1.png"
+   }
+  }
+ ],
+ "thumb_choice": "A"
+}

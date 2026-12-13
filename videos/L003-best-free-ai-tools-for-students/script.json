@@ -7,7 +7,7 @@
  "music": "fascination-gregory-allison",
  "title": "Best Free AI Tools for Students 2026 (4 That Actually Help)",
  "description_intro": "The best free AI tools for students in 2026, with step-by-step how-tos: ChatGPT study mode (learn step by step), Gemini Notebook, formerly NotebookLM (flashcards, quizzes and audio overviews from your own notes), Canva Cora (slides from one chat), and Grammarly's free plan (spelling and grammar). Plus the free limits and how to use AI without breaking your school's rules.\n\nWhich tool will you try first? Tell us in the comments!\n\nNew AI tutorial every Sunday on our channel, plus new AI Shorts during the week. 🔔 Subscribe to AI Daily Drop.",
- "sources_text": "Sources:\n- OpenAI, \"Introducing study mode\" (July 29, 2025): Free, Plus, Pro and Team; OpenAI Help Center, \"Using study mode in ChatGPT\" (checked Dec 13, 2026): + → Study on web, iOS and Android\n- Google, \"NotebookLM is now Gemini Notebook\" (July 16, 2026); Google for Education, Gemini Notebook page (checked Dec 13, 2026): free, up to 100 notebooks, 50 sources each, 50 chat queries a day, 3 Audio Overviews a day, quizzes and flashcards\n- CNET, \"NotebookLM can now make flashcards and quizzes\" (Sept 8, 2025)\n- Canva, \"Canva unveils Cora\" (Dec 8, 2026) + canva.com/canva-cora; 9to5Mac (Dec 8, 2026)\n- Grammarly, Plans page (checked Dec 13, 2026): Free = spelling and grammar, 100 AI prompts a month; eesel AI, \"Grammarly AI pricing\" (2026)\nProduct images and videos: OpenAI, Google, Canva. Stock footage: Pixabay.",
+ "sources_text": "Sources:\n- OpenAI, \"Introducing study mode\" (July 29, 2025): Free, Plus, Pro and Team; OpenAI Help Center, \"Using study mode in ChatGPT\" (checked Dec 13, 2026): + → Study on web, iOS and Android\n- Google, \"NotebookLM is now Gemini Notebook\" (July 16, 2026); Google for Education, Gemini Notebook page (checked Dec 13, 2026): free, up to 100 notebooks, 50 sources each, 50 chat queries a day, 3 Audio Overviews a day, quizzes and flashcards\n- Google Help, \"Use chat in Gemini Notebook\" (citations: select one to see the quote in context; checked Dec 13, 2026)\n- CNET, \"NotebookLM can now make flashcards and quizzes\" (Sept 8, 2025)\n- Canva, \"Canva unveils Cora\" (Dec 8, 2026) + canva.com/canva-cora; 9to5Mac (Dec 8, 2026)\n- Grammarly, Plans page (checked Dec 13, 2026): Free = spelling and grammar, 100 AI prompts a month; eesel AI, \"Grammarly AI pricing\" (2026)\nProduct images and videos: OpenAI, Google, Canva, Grammarly (press kit). Stock footage: Pixabay.",
  "hashtags": "#AItools #AIforStudents #StudyTips #ChatGPT #FreeAI",
  "tags": [
   "best free ai tools for students",
@@ -35,7 +35,8 @@
   "https://www.canva.com/canva-cora/",
   "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
   "https://grammarly.com/plans",
-  "https://www.eesel.ai/blog/grammarly-ai-pricing"
+  "https://www.eesel.ai/blog/grammarly-ai-pricing",
+  "https://support.google.com/notebooklm/answer/16179559"
  ],
  "segments": [
   {
@@ -59,7 +60,7 @@
       "accent": 1
      },
      "clips": [
-      "g0_0_0.mp4@3"
+      "g0_0_0s.mp4@3"
      ],
      "clips_locked": true
     },
@@ -194,8 +195,7 @@
       "checklist notebook pen"
      ],
      "clips": [
-      "g1_6_1.mp4@1",
-      "g1_1_0.mp4@6"
+      "g1_6_1.mp4@1"
      ],
      "clips_locked": true
     }
@@ -238,6 +238,7 @@
       }
      ],
      "clips": [
+      "g2_1_2.png",
       "g2_1_1.mp4@1"
      ],
      "clips_locked": true
@@ -302,7 +303,6 @@
       "sticky notes wall"
      ],
      "clips": [
-      "g2_6_0.mp4@1",
       "g2_6_1.mp4@1"
      ],
      "clips_locked": true
@@ -459,8 +459,8 @@
       "laptop screen typing"
      ],
      "clips": [
-      "g4_1_0.mp4@1",
-      "g4_1_1.mp4@1"
+      "g4_0_2.png",
+      "g4_1_0.mp4@1"
      ],
      "clips_locked": true
     },
@@ -610,7 +610,7 @@
       ]
      },
      "clips": [
-      "g6_0_0.mp4@1"
+      "g3_4_1.mp4@4"
      ],
      "clips_locked": true
     }
@@ -654,8 +654,8 @@
    "name": "B",
    "idea": "giant $0 + icons (L002 winner style)",
    "lines": [
-    "4 STUDY TOOLS",
-    "FOR $0"
+    "4 AI TOOLS",
+    "FOR STUDY"
    ],
    "accent": 1,
    "accent_color": "yellow",
@@ -664,14 +664,15 @@
     "text": "$0",
     "icons": [
      "chat",
+     "bookmark",
      "spark",
-     "bookmark"
+     "shield"
     ],
     "font": 360,
     "cx": 975,
     "cy": 300
    },
-   "badge": "2026"
+   "badge": "FREE"
   },
   {
    "name": "C",
@@ -699,5 +700,5 @@
   "03:32 Use AI the smart way",
   "04:08 Recap"
  ],
- "description": "The best free AI tools for students in 2026, with step-by-step how-tos: ChatGPT study mode (learn step by step), Gemini Notebook, formerly NotebookLM (flashcards, quizzes and audio overviews from your own notes), Canva Cora (slides from one chat), and Grammarly's free plan (spelling and grammar). Plus the free limits and how to use AI without breaking your school's rules.\n\nWhich tool will you try first? Tell us in the comments!\n\nNew AI tutorial every Sunday on our channel, plus new AI Shorts during the week. 🔔 Subscribe to AI Daily Drop.\n\nChapters:\n00:00 Intro\n00:11 ChatGPT study mode\n01:02 Gemini Notebook (NotebookLM)\n02:01 Canva Cora for slides\n02:49 Grammarly free for writing\n03:32 Use AI the smart way\n04:08 Recap\n\nSources:\n- OpenAI, \"Introducing study mode\" (July 29, 2025): Free, Plus, Pro and Team; OpenAI Help Center, \"Using study mode in ChatGPT\" (checked Dec 13, 2026): + → Study on web, iOS and Android\n- Google, \"NotebookLM is now Gemini Notebook\" (July 16, 2026); Google for Education, Gemini Notebook page (checked Dec 13, 2026): free, up to 100 notebooks, 50 sources each, 50 chat queries a day, 3 Audio Overviews a day, quizzes and flashcards\n- CNET, \"NotebookLM can now make flashcards and quizzes\" (Sept 8, 2025)\n- Canva, \"Canva unveils Cora\" (Dec 8, 2026) + canva.com/canva-cora; 9to5Mac (Dec 8, 2026)\n- Grammarly, Plans page (checked Dec 13, 2026): Free = spelling and grammar, 100 AI prompts a month; eesel AI, \"Grammarly AI pricing\" (2026)\nProduct images and videos: OpenAI, Google, Canva. Stock footage: Pixabay.\n\n#AItools #AIforStudents #StudyTips #ChatGPT #FreeAI"
+ "description": "The best free AI tools for students in 2026, with step-by-step how-tos: ChatGPT study mode (learn step by step), Gemini Notebook, formerly NotebookLM (flashcards, quizzes and audio overviews from your own notes), Canva Cora (slides from one chat), and Grammarly's free plan (spelling and grammar). Plus the free limits and how to use AI without breaking your school's rules.\n\nWhich tool will you try first? Tell us in the comments!\n\nNew AI tutorial every Sunday on our channel, plus new AI Shorts during the week. 🔔 Subscribe to AI Daily Drop.\n\nChapters:\n00:00 Intro\n00:11 ChatGPT study mode\n01:02 Gemini Notebook (NotebookLM)\n02:01 Canva Cora for slides\n02:49 Grammarly free for writing\n03:32 Use AI the smart way\n04:08 Recap\n\nSources:\n- OpenAI, \"Introducing study mode\" (July 29, 2025): Free, Plus, Pro and Team; OpenAI Help Center, \"Using study mode in ChatGPT\" (checked Dec 13, 2026): + → Study on web, iOS and Android\n- Google, \"NotebookLM is now Gemini Notebook\" (July 16, 2026); Google for Education, Gemini Notebook page (checked Dec 13, 2026): free, up to 100 notebooks, 50 sources each, 50 chat queries a day, 3 Audio Overviews a day, quizzes and flashcards\n- Google Help, \"Use chat in Gemini Notebook\" (citations: select one to see the quote in context; checked Dec 13, 2026)\n- CNET, \"NotebookLM can now make flashcards and quizzes\" (Sept 8, 2025)\n- Canva, \"Canva unveils Cora\" (Dec 8, 2026) + canva.com/canva-cora; 9to5Mac (Dec 8, 2026)\n- Grammarly, Plans page (checked Dec 13, 2026): Free = spelling and grammar, 100 AI prompts a month; eesel AI, \"Grammarly AI pricing\" (2026)\nProduct images and videos: OpenAI, Google, Canva, Grammarly (press kit). Stock footage: Pixabay.\n\n#AItools #AIforStudents #StudyTips #ChatGPT #FreeAI"
 }

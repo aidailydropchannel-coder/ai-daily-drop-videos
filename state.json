@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 3,
+ "next_music_index": 4,
  "videos": [
   {
    "id": "001v2",
@@ -414,7 +414,7 @@
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 8
+  "2026-12": 9
  },
  "hook_styles": [
   "shock-claim",
@@ -463,9 +463,29 @@
    "thumbnail": "ai-daily-drop/L002-how-to-use-chatgpt-for-free-thumb",
    "review": "FIX (applied: cleaner frame 0 + shorter first line, thumbnail names ChatGPT, STEP chapter labels, + menu → Think flow graphic, off shots replaced)",
    "youtube_id": "4-vuVH7DfJM"
+  },
+  {
+   "id": "L003-best-free-ai-tools-for-students",
+   "episode": 3,
+   "format": "tutorial",
+   "title": "Best Free AI Tools for Students 2026 (4 That Actually Help)",
+   "topic": "Search tutorial: ChatGPT study mode, Gemini Notebook (ex-NotebookLM), Canva Cora, Grammarly Free + smart/honest use. Facts: OpenAI study mode post + Help; Google rename post + Google for Education limits + Help citations; Canva Cora press release; Grammarly plans",
+   "keyword": "best free ai tools for students (vidIQ 13 Dec: volume 67, competition 48, ~32k/month); related 'free ai tools for students' 71/46 ~54k (IN 53%, PK 20%), 'ai tools for students' 79/53 ~195k, 'student ai tools' 70/17 ~47k (PK 33%)",
+   "length_s": 267.3,
+   "voice": "bm_george",
+   "music": "fascination-gregory-allison",
+   "thumbnail_choice": "B",
+   "ai_image": null,
+   "slot_pkt": "2026-12-13T21:00",
+   "status": "scheduled",
+   "metricool_post_id": 465929587,
+   "metricool_uuid": "-1303825758830507544",
+   "cloudinary": "ai-daily-drop/L003-best-free-ai-tools-for-students",
+   "thumbnail": "ai-daily-drop/L003-best-free-ai-tools-for-students-thumb",
+   "review": "FIX (applied: frame-0 Canva clip shifted so the prompt bar no longer hits the headline; official Gemini Notebook quiz image + Grammarly press-kit logo added; 'marketing' whiteboard + repeated shot removed; bright recap shot; thumbnail '4 AI TOOLS FOR STUDY' with 4 icons; citation claim rewritten to Google Help wording + source)"
   }
  ],
- "next_long_number": 3,
+ "next_long_number": 4,
  "series_counters": {
   "Free AI Tool": 2,
   "3 AI Tools You Missed": 1
@@ -481,5 +501,5 @@
  ],
  "next_accent_index": 3,
  "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake.",
- "image_quota_note": "Cloudinary image generation: 0 of 50 left after 021 (9 Dec 2026). Make NEWS videos (no generated image) until the monthly quota resets."
+ "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 13 Dec 2026, get-usage-details). Still 0 left: NEWS / official-media videos until it resets."
 }

@@ -337,3 +337,24 @@
 - Signal: 019 Instagram AI label = 97.4% average viewed from search; 018 ChatGPT card still growing (68).
 - Signal: long tutorial L002 = 22 views, avg 26 s (9.5%): slow promise intro + sting + stock, no ChatGPT screen. New long intro rules in CLAUDE.md.
 - Ops: the Tue 8 Dec nightly run left no commit (no Short on Wed 9 Dec). vidIQ: 40 credits left before this run, 25 after.
+
+## 2026-12-13 Sunday long tutorial (L003, Sun 13 Dec 21:00 PKT, Metricool 465929587)
+- Topic by ONE vidIQ keyword check (5 credits; 150 -> 145, plan renewed 12 Jan): "best free ai tools for students" 67/48 (~32k/month);
+  related "free ai tools for students" 71/46 (~54k, IN 53% PK 20%), "ai tools for students" 79/53 (~195k), "student ai tools" 70/17 (~47k, PK 33%).
+  Other strong rows for later Sundays: "free ai tools" 93/50 (~1.6M), "new free ai tools" 73/57 (+61% growth), "free chatgpt alternative" 63/27.
+- Title "Best Free AI Tools for Students 2026 (4 That Actually Help)": ChatGPT study mode, Gemini Notebook, Canva Cora, Grammarly Free + smart-use chapter.
+- **NotebookLM was renamed Gemini Notebook on 16 Jul 2026** (blog.google); free limits on edu.google.com/ai-notebooklm: 100 notebooks, 50 sources,
+  50 chats/day, 3 Audio + 3 Video Overviews/day, 10 quizzes/flashcards/day. Grammarly is now under Superhuman (grammarly.com/press -> superhuman.com).
+  Official images that work through the stock robot: OpenAI study-mode OG png (ctfassets), Google blog cover pngs on storage.googleapis.com
+  (gemini-notebook__cover, Gemini_Notebook_BTS shows a real quiz screen), Grammarly logos at superhuman.com/media-assets (no UI screenshots there).
+- Rules A-D applied: no sting, chapter 1 has no title card (engine: segment `"card": false`), step 1 at 0:11, frame 0 = Canva Cora results + headline.
+  Cloudinary image quota still 50/50 used, so no AI result image.
+- Frame 0: Canva's 4:3 reel centred its prompt bar right under the headline; fix = pre-cropped copy (scale 2160 wide, crop top 1080) so the bar
+  sits lower. Keep checking frame 0 for UI text colliding with the headline.
+- Render took only ~9 min for 4:27 (was 25-35). Loudness -14.2 LUFS, peak -4.2 dBTP; 84 MB.
+- Independent review: FIX. Applied once: frame-0 collision, real product screens in Notebook + Grammarly chapters, "MARKETING STRATEGY" whiteboard
+  shot removed, repeated earphones girl removed, bright recap shot, thumbnail now says "AI" with 4 icons, citation line reworded to Google Help.
+  Not done: a student-made result at frame 0 (no image quota) - when quota resets, make a real result (e.g. slides or quiz) for frame 0.
+- Stock robot: "flash cards studying" = no result; "teacher helping student desk" = empty blackboard; "student smiling phone" = couple on beach;
+  "mind map whiteboard" = marketing-strategy animation; anime results for "student thinking desk"/"student headphones bus". Good: "students group
+  project table", "woman laptop sofa daylight", "student raising hand classroom", "students walking campus sunny" (Edinburgh, bright).

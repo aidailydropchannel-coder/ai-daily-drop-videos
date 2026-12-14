@@ -1,0 +1,76 @@
+{
+ "id": "023-gemini-nano-banana-3",
+ "items": [
+  {
+   "name": "s0_0",
+   "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana-visual-quality-03-wm.height-605.format-webp.webp",
+   "q": "Google Nano Banana 3 visual quality",
+   "kind": "url"
+  },
+  {
+   "name": "s0_1",
+   "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+   "q": "Google Nano Banana 3 header",
+   "kind": "url"
+  },
+  {
+   "name": "s0_2",
+   "q": "woman editing photo smartphone",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
+   "q": "Google consistency glasses",
+   "kind": "url"
+  },
+  {
+   "name": "s1_1",
+   "q": "finger tapping phone screen",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana-text-rendering-09-wm.height-605.format-webp.webp",
+   "q": "Google original text",
+   "kind": "url"
+  },
+  {
+   "name": "s2_1",
+   "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Translation.height-605.format-webp.webp",
+   "q": "Google translated text",
+   "kind": "url"
+  },
+  {
+   "name": "s3_0",
+   "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+   "q": "Google transparent stickers",
+   "kind": "url"
+  },
+  {
+   "name": "s3_1",
+   "q": "girl decorating laptop stickers",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "young woman smartphone park daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "man smiling phone sunny street",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "friends taking selfie sunny",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "woman laughing phone cafe",
+   "kind": "video"
+  }
+ ]
+}

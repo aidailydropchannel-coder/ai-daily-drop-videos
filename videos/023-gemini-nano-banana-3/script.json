@@ -1,0 +1,49 @@
+{
+ "id": "023-gemini-nano-banana-3",
+ "format": "demo",
+ "voice": "bf_emma",
+ "speed": 1.15,
+ "music": "snowfall-asher-fulero",
+ "accent": "orange",
+ "series": "Free AI Tool #3",
+ "title": "Gemini Nano Banana 3: Edit Just ONE Thing in a Photo ✨",
+ "description": "",
+ "tags": [],
+ "sources": [
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+  "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+  "https://securityonline.info/google-nano-banana-3-ai-image-model/"
+ ],
+ "scenes": [
+  {"type": "hook", "kicker": "GEMINI · FREE", "headline": ["EDIT JUST", "ONE THING"], "accent_line": 1, "headline_y": 340, "kicker_y": 260,
+   "say": "Gemini's free image AI now edits just one thing.",
+   "footage": [
+    {"url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana-visual-quality-03-wm.height-605.format-webp.webp", "q": "Google Nano Banana 3 visual quality"},
+    {"url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png", "q": "Google Nano Banana 3 header"},
+    "woman editing photo smartphone"]},
+  {"type": "result", "label": "NANO BANANA 3", "note": "Image: Google",
+   "say": "It's called Nano Banana 3. Tap an object, and only that part changes.",
+   "footage": [
+    {"url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp", "q": "Google consistency glasses"},
+    "finger tapping phone screen"]},
+  {"type": "result", "label": "TEXT, TRANSLATED", "note": "Image: Google",
+   "say": "It can even translate the words inside a picture.",
+   "footage": [
+    {"url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana-text-rendering-09-wm.height-605.format-webp.webp", "q": "Google original text"},
+    {"url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Translation.height-605.format-webp.webp", "q": "Google translated text"}]},
+  {"type": "feature", "kicker": "NO BACKGROUND", "icon": "spark", "title": "Make stickers", "subtitle": "transparent cut-outs",
+   "say": "Or remove the background and make your own stickers.",
+   "footage": [
+    {"url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp", "q": "Google transparent stickers"},
+    "girl decorating laptop stickers"]},
+  {"type": "flow", "kicker": "TRY IT FREE", "left": "Open Gemini", "right": "Tap to edit", "icon_left": "chat", "icon_right": "spark",
+   "say": "It's in the free Gemini app for anyone eighteen plus, with limits.",
+   "footage": ["young woman smartphone park daylight", "man smiling phone sunny street"]},
+  {"type": "cta", "kicker": "YOUR TURN", "headline": ["Which ONE", "thing?"],
+   "say": "Which one thing would you change? Follow AI Daily Drop.",
+   "footage": ["friends taking selfie sunny", "woman laughing phone cafe"]}
+ ],
+ "first_comment": "Stickers or translations: which would you use more? 👇",
+ "thumb": {"lines": ["TAP IT.", "ONLY THAT", "CHANGES"], "accent": 1, "badge": "FREE"}
+}

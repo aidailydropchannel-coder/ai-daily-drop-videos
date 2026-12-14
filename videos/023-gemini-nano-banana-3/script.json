@@ -6,9 +6,22 @@
  "music": "snowfall-asher-fulero",
  "accent": "orange",
  "series": "Free AI Tool #3",
- "title": "Gemini Nano Banana 3: Edit Just ONE Thing in a Photo ✨",
- "description": "",
- "tags": [],
+ "title": "Nano Banana 3 Translates Text Inside Images (Free) 🍌",
+ "description": "Nano Banana 3, Google's new image AI in the free Gemini app, can translate the text inside a picture while keeping the same design. In Google's own example, a set of English design cards comes back in Korean with the same layout and colors. It can also keep a product looking the same across new shots, and make stickers with transparent backgrounds. Google says all Gemini users 18 and older can use it, with limits that depend on your plan.\nFree AI Tool #3. New AI tutorial every Sunday on our channel.\n\nWhat would you translate first? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for a new free AI tool every week.\n\nSource: Google, \"Nano Banana 3 brings precise creative control to your images\" and \"Introducing Nano Banana 3 and a fresh new image experience in Gemini\" (blog.google, December 8, 2026); 9to5Google, Nano Banana 3 launch (December 8, 2026). Example images: Google. Stock footage: Pixabay.\n\n#AItools #AInews #Shorts #NanoBanana3 #Gemini",
+ "tags": [
+  "Nano Banana 3",
+  "Gemini",
+  "Google Gemini",
+  "Nano Banana",
+  "Gemini image editing",
+  "translate text in image",
+  "AI image translation",
+  "Gemini free",
+  "AI sticker maker",
+  "free AI tools",
+  "Google AI",
+  "AI tools"
+ ],
  "sources": [
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
   "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
@@ -20,8 +33,8 @@
    "type": "hook",
    "kicker": "GEMINI · FREE",
    "headline": [
-    "TEXT",
-    "TRANSLATED"
+    "NOW IN",
+    "KOREAN"
    ],
    "accent_line": 1,
    "headline_y": 300,
@@ -37,6 +50,10 @@
      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Translation.height-605.format-webp.webp",
      "q": "Google translation before/after"
     }
+   ],
+   "clips": [
+    "c_after0.png",
+    "c_stack1.png"
    ]
   },
   {
@@ -48,6 +65,10 @@
      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Translation.height-605.format-webp.webp",
      "q": "Google translation before/after"
     }
+   ],
+   "clips": [
+    "c_before.png",
+    "c_after.png"
    ]
   },
   {
@@ -59,18 +80,23 @@
      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Consistency.height-605.format-webp.webp",
      "q": "Google consistency glasses"
     }
+   ],
+   "clips": [
+    "c_glasses.png"
    ]
   },
   {
    "type": "result",
    "label": "STICKERS",
-   "note": "Transparent background",
    "say": "It cuts out backgrounds for stickers too.",
    "footage": [
     {
      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
      "q": "Google transparent stickers"
     }
+   ],
+   "clips": [
+    "c_stickers2.png"
    ]
   },
   {
@@ -84,6 +110,9 @@
    "footage": [
     "hand tapping phone screen daylight",
     "young woman smartphone park daylight"
+   ],
+   "clips": [
+    "s0_2.mp4@1"
    ]
   },
   {
@@ -100,17 +129,22 @@
      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Translation.height-605.format-webp.webp",
      "q": "Google translated text example"
     }
+   ],
+   "clips": [
+    "s4_1.mp4@1",
+    "c_after.png"
    ]
   }
  ],
  "first_comment": "Stickers or translations: which would you use more? 👇",
  "thumb": {
   "lines": [
-   "TAP IT.",
-   "ONLY THAT",
-   "CHANGES"
+   "ENGLISH",
+   "TO KOREAN",
+   "IN GEMINI"
   ],
   "accent": 1,
   "badge": "FREE"
- }
+ },
+ "hook_style": "shock-claim"
 }

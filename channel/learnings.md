@@ -358,3 +358,18 @@
 - Stock robot: "flash cards studying" = no result; "teacher helping student desk" = empty blackboard; "student smiling phone" = couple on beach;
   "mind map whiteboard" = marketing-strategy animation; anime results for "student thinking desk"/"student headphones bus". Good: "students group
   project table", "woman laptop sofa daylight", "student raising hand classroom", "students walking campus sunny" (Edinburgh, bright).
+
+## 2026-12-14 nightly (Mon) - 023 Nano Banana 3 (Free AI Tool #3, Tue 15 Dec 16:00 PKT, Metricool 468260268)
+- Research: hot this week = Nano Banana 3 (8 Dec, Gemini app, all users 18+), GPT-6.3 Astra (paid only), WhatsApp closing to outside AI
+  assistants from 14 Dec (Business API; possible Wed/Fri NEWS), ChatGPT Images gift shop (US only), Claude Duet GA (paid).
+- DEMO without generation quota (still 50/50): built before/after from Google's official blog example images (Translation =
+  English cards -> Korean, Consistency glasses, transparent stickers). The shell cannot reach storage.googleapis.com, but the stock
+  robot downloads them fine; composited 9:16 stills locally (blurred fill + rounded card + our own ORIGINAL/GEMINI EDIT labels).
+- Frame-0 detail check reads rows 1450-1850: a landscape image on a blurred fill scores 0.6. Fix: paste a sharp close-up crop of the
+  result in the bottom third (detail 2.5). 1 s change: a stack on the same blurred fill = 9-14; on a solid navy card = 51-57.
+- Headline "TRANSLATED" (10 chars) overflowed the frame width: wide letters count, keep hook lines to ~8 wide characters.
+- Review FIX: applied bigger stickers, flow clip not crossing the card, captions clear of images. Not applied: English original at
+  frame 0 (conflicts with latest.md rule 2 "frame 0 = the result", and failed the 1 s change check).
+- Stock robot: "hand tapping phone screen daylight" = bright white-studio hand+phone (good but crosses the flow card);
+  "finger tapping phone screen" = dark; "girl decorating laptop stickers" = grandmother baking; "friends taking selfie sunny" = beach far shot.
+- Metricool: yesterday's scheduled posts OK (021, 022, L003 all PUBLISHED). Subscribers 5 (YTEV01); views 107 on 11 Dec, 21 on 10 Dec.

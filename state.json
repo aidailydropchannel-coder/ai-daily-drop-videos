@@ -3,7 +3,7 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 1,
+ "next_voice_index": 0,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 4,
+ "next_music_index": 5,
  "videos": [
   {
    "id": "001v2",
@@ -410,11 +410,32 @@
    "title": "Canva Cora: Free AI That Designs Slides and Posts 🎨",
    "review": "FIX (applied: payoff scene uses Cora chat screenshot instead of the empty white UI, no reused hook clip, reversed sharp laptop-closing shot, sharper daylight shots in scene 4, note over prompt box removed)",
    "youtube_id": "rlusaTNmncQ"
+  },
+  {
+   "id": "023-gemini-nano-banana-3",
+   "story": "Google Nano Banana 3 (8 Dec 2026) in the free Gemini app: translates text inside images keeping the design (Google example: English cards -> Korean), consistent product across new shots, transparent-background stickers; all Gemini users 18+, limits vary by plan (blog.google 'Nano Banana 3 brings precise creative control' + 'Introducing Nano Banana 3 ... in Gemini' 8 Dec 2026; 9to5Google 8 Dec; SecurityOnline)",
+   "format": "demo (official Google example images, no generation: Cloudinary quota 50/50)",
+   "pillar": "free-ai-tool",
+   "series": "Free AI Tool #3",
+   "hook_style": "shock-claim",
+   "voice": "bf_emma",
+   "music": "snowfall-asher-fulero",
+   "accent": "orange",
+   "length_s": 22.0,
+   "slot_pkt": "2026-12-15T16:00",
+   "slot": "A",
+   "metricool_post_id": 468260268,
+   "metricool_uuid": "3316795269774134797",
+   "cloudinary": "ai-daily-drop/023-gemini-nano-banana-3",
+   "thumbnail": "ai-daily-drop/023-gemini-nano-banana-3-thumb",
+   "status": "scheduled",
+   "title": "Nano Banana 3 Translates Text Inside Images (Free) 🍌",
+   "review": "FIX (applied: bigger stickers, flow clip no longer crosses the card, captions clear of the stack; kept frame 0 = Korean result per latest.md rule 2 because English-first frame 0 failed the 1 s change check, 9-14)"
   }
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 9
+  "2026-12": 10
  },
  "hook_styles": [
   "shock-claim",
@@ -424,7 +445,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 23,
+ "next_video_number": 24,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",
@@ -487,7 +508,7 @@
  ],
  "next_long_number": 4,
  "series_counters": {
-  "Free AI Tool": 2,
+  "Free AI Tool": 3,
   "3 AI Tools You Missed": 1
  },
  "long_voice": "bm_george",
@@ -499,7 +520,7 @@
   "orange",
   "cyan"
  ],
- "next_accent_index": 3,
+ "next_accent_index": 4,
  "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake.",
- "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 13 Dec 2026, get-usage-details). Still 0 left: NEWS / official-media videos until it resets."
+ "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 14 Dec 2026, get-usage-details). Still 0 left: use official product example images (023) or NEWS until it resets."
 }

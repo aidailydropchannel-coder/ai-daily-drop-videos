@@ -373,3 +373,21 @@
 - Stock robot: "hand tapping phone screen daylight" = bright white-studio hand+phone (good but crosses the flow card);
   "finger tapping phone screen" = dark; "girl decorating laptop stickers" = grandmother baking; "friends taking selfie sunny" = beach far shot.
 - Metricool: yesterday's scheduled posts OK (021, 022, L003 all PUBLISHED). Subscribers 5 (YTEV01); views 107 on 11 Dec, 21 on 10 Dec.
+
+## 2026-12-15 nightly (Tue) - 024 ChatGPT voice / GPT-Live (NEWS, Wed 16 Dec 16:00 PKT, Metricool 469978091)
+- Research: hot = ChatGPT retired Advanced + Standard Voice on 11 Dec (GPT-Live only, backlash on Reddit/X), OpenAI Skydive (Mac computer
+  control, Pro only - skip), WhatsApp blocking more outside AI assistants from 14 Dec (Instinct; ChatGPT already off since 15 Jan exc. EEA).
+  WhatsApp "holiday update" search results are the Dec 2025 post - check dates.
+- Facts: openai.com "Introducing GPT-Live" (8 Jul 2026: full-duplex, visual cards, free = GPT-Live-1 mini, 150M weekly voice/dictation users)
+  + Notebookcheck / Gizbot / Neowin for the 11 Dec retirement. Outlets disagree on the free model name (1 mini vs 1.1 Quip): said only
+  "a lighter version". help.openai.com cannot be fetched (client_error); openai.com pages can.
+- Official images that work via the stock robot: images.ctfassets.net GPT-Live visual-answer pngs (weather/sports, 1600x900, phone UI in
+  the centre). Engine zooms 16:9 stills to fill 9:16 and darkens the bottom: build 1080x1920 composites instead (navy gradient + rounded crops).
+- Frame-0 caption (y~1300) collided with card text: split the card into two pieces with a plain gap at the caption row. Detail 2.0,
+  1 s change 42 with a person-on-phone stock clip as clip 2 (hook_cut 0.8).
+- thumbnail.py uses scene-0 clip 1 as background: for a clean cover, point clip 1 at a thumb-only image, run thumbnail.make, restore.
+- Review FIX (5): all applied once (caption gap, cut at 0.8 s, orb shot after stock + tight crop, shorter stat line, thumbnail).
+- Metricool: 023 PUBLISHED (YT mgKG4olT4eE) with thumbnail accepted. Subscribers 5; views 8 (9 Dec), 21 (10 Dec), 107 (11 Dec).
+- Stock robot: "woman talking to smartphone daylight" = woman driving car; "people using phones train" = dark masked woman;
+  "football stadium crowd day" = aerial city. Good: "young man speaking phone street sunny" (woman, bright room), "woman thinking
+  smartphone window" (woman + man office, bright), "girl laughing phone call" (expressive woman, headwrap).

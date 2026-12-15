@@ -3,7 +3,7 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 0,
+ "next_voice_index": 1,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 5,
+ "next_music_index": 6,
  "videos": [
   {
    "id": "001v2",
@@ -428,14 +428,36 @@
    "metricool_uuid": "3316795269774134797",
    "cloudinary": "ai-daily-drop/023-gemini-nano-banana-3",
    "thumbnail": "ai-daily-drop/023-gemini-nano-banana-3-thumb",
-   "status": "scheduled",
+   "status": "published",
    "title": "Nano Banana 3 Translates Text Inside Images (Free) 🍌",
-   "review": "FIX (applied: bigger stickers, flow clip no longer crosses the card, captions clear of the stack; kept frame 0 = Korean result per latest.md rule 2 because English-first frame 0 failed the 1 s change check, 9-14)"
+   "review": "FIX (applied: bigger stickers, flow clip no longer crosses the card, captions clear of the stack; kept frame 0 = Korean result per latest.md rule 2 because English-first frame 0 failed the 1 s change check, 9-14)",
+   "youtube_id": "mgKG4olT4eE"
+  },
+  {
+   "id": "024-chatgpt-voice-gpt-live",
+   "title": "ChatGPT Advanced Voice Is Gone: Meet GPT-Live 🎙️",
+   "format": "news",
+   "pillar": "ai-trick",
+   "topic": "ChatGPT retired Advanced + Standard Voice on 11 Dec 2026; all voice chats on GPT-Live (free = lighter mini version); listens while talking; visual cards; 150M weekly voice/dictation users (OpenAI, July)",
+   "hook_style": "warning",
+   "voice": "am_michael",
+   "music": "resolution-or-reflection-the-grey-room-clark-sims",
+   "accent": "cyan",
+   "headline_y": 300,
+   "length_s": 22.9,
+   "slot": "A",
+   "slot_pkt": "2026-12-16T16:00",
+   "status": "scheduled",
+   "metricool_post_id": 469978091,
+   "metricool_uuid": "7821155004060026918",
+   "cloudinary": "ai-daily-drop/024-chatgpt-voice-gpt-live",
+   "thumbnail": "ai-daily-drop/024-chatgpt-voice-gpt-live-thumb",
+   "review": "FIX (applied: caption no longer over the weather card (split card, plain gap), hook_cut 0.8 s to a person on a phone, blank orb shot moved after a stock clip and cropped tight, stat line shortened, thumbnail card moved clear of text and logo)"
   }
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 10
+  "2026-12": 11
  },
  "hook_styles": [
   "shock-claim",
@@ -445,7 +467,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 24,
+ "next_video_number": 25,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",
@@ -520,7 +542,7 @@
   "orange",
   "cyan"
  ],
- "next_accent_index": 4,
+ "next_accent_index": 0,
  "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake.",
  "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 14 Dec 2026, get-usage-details). Still 0 left: use official product example images (023) or NEWS until it resets."
 }

@@ -110,7 +110,8 @@ for fine control (`file.mp4@start_seconds`).
 
 ### 5. Render and check
 `python3 engine/make_short.py render <id>` -> videos/<id>/final.mp4 + check frames in build/<id>/.
-It ends with a frame-0 check (brightness 100+, background detail 2+): fix any RULE WARNING it prints.
+It ends with a frame-0 check (brightness 100+, background detail 2+) and a dark-run check for 1.5-8 s (no dark shot of
+2.5 s+, added 2026-12-16 after 021): fix any RULE WARNING it prints.
 The render also writes videos/<id>/thumb.jpg. Look at the check frames AND the thumbnail: text readable, nothing overlapping, footage fits the words. Fix and re-render if not.
 Fix any word printed in "spelled-out words" warning.
 

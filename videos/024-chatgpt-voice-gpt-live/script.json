@@ -31,16 +31,26 @@
   {
    "type": "hook",
    "kicker": "CHATGPT · VOICE",
-   "headline": ["OLD VOICE", "IS GONE"],
+   "headline": [
+    "OLD VOICE",
+    "IS GONE"
+   ],
    "accent_line": 1,
-   "headline_y": 560,
-   "kicker_y": 480,
-   "hook_cut": 1.0,
+   "headline_y": 300,
+   "kicker_y": 220,
+   "hook_cut": 0.8,
    "say": "ChatGPT's old voice mode is gone, for everyone.",
    "footage": [
-    {"url": "https://images.ctfassets.net/kftzwdyauwt9/38TRAE6B8AS3hNkoQuKSOl/729b7c415ed4c1b62027449799cead86/gpt-live-visual-answer-weather.png?w=1600&q=90", "q": "OpenAI GPT-Live weather card"},
+    {
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/38TRAE6B8AS3hNkoQuKSOl/729b7c415ed4c1b62027449799cead86/gpt-live-visual-answer-weather.png?w=1600&q=90",
+     "q": "OpenAI GPT-Live weather card"
+    },
     "woman talking to smartphone daylight",
     "young man speaking phone street sunny"
+   ],
+   "clips": [
+    "c_weather.png",
+    "s0_2.mp4@1"
    ]
   },
   {
@@ -48,8 +58,15 @@
    "label": "THIS IS GPT-LIVE",
    "say": "Every voice chat now runs on GPT-Live. Free users get a lighter version.",
    "footage": [
-    {"url": "https://images.ctfassets.net/kftzwdyauwt9/54glGpDpS58mKdx6Y3GobW/6ea5121851a36b8cf0505a96be2de994/bidi-art-card_16_9__1_.png?w=1600&h=900&fit=fill", "q": "OpenAI GPT-Live art card"},
+    {
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/54glGpDpS58mKdx6Y3GobW/6ea5121851a36b8cf0505a96be2de994/bidi-art-card_16_9__1_.png?w=1600&h=900&fit=fill",
+     "q": "OpenAI GPT-Live art card"
+    },
     "man holding smartphone talking"
+   ],
+   "clips": [
+    "s2_0.mp4@0",
+    "c_orb.png"
    ]
   },
   {
@@ -63,6 +80,10 @@
     "woman thinking smartphone window",
     "man voice message phone outdoor",
     "girl laughing phone call"
+   ],
+   "clips": [
+    "s2_1.mp4@1",
+    "s2_2.mp4@2"
    ]
   },
   {
@@ -70,8 +91,14 @@
    "label": "LIVE CARDS",
    "say": "Ask about sports or weather, and a card pops up on screen.",
    "footage": [
-    {"url": "https://images.ctfassets.net/kftzwdyauwt9/7IWfPZwH8SaJVikq4PScQP/f327d0d73d35b3989b8d504d5e9fa782/gpt-live-visual-answer-sports.png?w=1600&q=90", "q": "OpenAI GPT-Live sports card"},
+    {
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/7IWfPZwH8SaJVikq4PScQP/f327d0d73d35b3989b8d504d5e9fa782/gpt-live-visual-answer-sports.png?w=1600&q=90",
+     "q": "OpenAI GPT-Live sports card"
+    },
     "football stadium crowd day"
+   ],
+   "clips": [
+    "c_sports.png"
    ]
   },
   {
@@ -81,23 +108,40 @@
    "suffix": "M",
    "label": "people a week",
    "note": "use ChatGPT voice or dictation",
-   "say": "OpenAI says over a hundred and fifty million people use voice or dictation weekly.",
+   "say": "OpenAI says one hundred fifty million people use voice weekly.",
    "footage": [
     "crowd people walking city day",
     "people using phones train"
+   ],
+   "clips": [
+    "s4_0.mp4@1"
    ]
   },
   {
    "type": "cta",
    "kicker": "YOUR TURN",
-   "headline": ["Better or", "worse?"],
+   "headline": [
+    "Better or",
+    "worse?"
+   ],
    "say": "Better or worse than the old voice? Follow AI Daily Drop.",
    "footage": [
     "friends laughing looking phone",
     "young woman smiling phone park"
+   ],
+   "clips": [
+    "s5_1.mp4@1"
    ]
   }
  ],
  "first_comment": "Do you talk to ChatGPT or type to it more? 👇",
- "thumb": {"lines": ["CHATGPT", "VOICE", "CHANGED"], "accent": 2, "badge": "NEW"}
+ "thumb": {
+  "lines": [
+   "CHATGPT",
+   "VOICE",
+   "CHANGED"
+  ],
+  "accent": 2,
+  "badge": "NEW"
+ }
 }

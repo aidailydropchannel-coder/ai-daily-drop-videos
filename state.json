@@ -520,12 +520,13 @@
    "thumbnail_choice": "B",
    "ai_image": null,
    "slot_pkt": "2026-12-13T21:00",
-   "status": "scheduled",
+   "status": "published",
    "metricool_post_id": 465929587,
    "metricool_uuid": "-1303825758830507544",
    "cloudinary": "ai-daily-drop/L003-best-free-ai-tools-for-students",
    "thumbnail": "ai-daily-drop/L003-best-free-ai-tools-for-students-thumb",
-   "review": "FIX (applied: frame-0 Canva clip shifted so the prompt bar no longer hits the headline; official Gemini Notebook quiz image + Grammarly press-kit logo added; 'marketing' whiteboard + repeated shot removed; bright recap shot; thumbnail '4 AI TOOLS FOR STUDY' with 4 icons; citation claim rewritten to Google Help wording + source)"
+   "review": "FIX (applied: frame-0 Canva clip shifted so the prompt bar no longer hits the headline; official Gemini Notebook quiz image + Grammarly press-kit logo added; 'marketing' whiteboard + repeated shot removed; bright recap shot; thumbnail '4 AI TOOLS FOR STUDY' with 4 icons; citation claim rewritten to Google Help wording + source)",
+   "youtube_id": "AwaSuESVpvk"
   }
  ],
  "next_long_number": 4,

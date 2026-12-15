@@ -391,3 +391,13 @@
 - Stock robot: "woman talking to smartphone daylight" = woman driving car; "people using phones train" = dark masked woman;
   "football stadium crowd day" = aerial city. Good: "young man speaking phone street sunny" (woman, bright room), "woman thinking
   smartphone window" (woman + man office, bright), "girl laughing phone call" (expressive woman, headwrap).
+
+## 2026-12-16 growth analysis (Wed) - see channel/analysis/2026-12-16.md
+- Views 3,115 lifetime (+206 since 12 Dec, ~41/day vs 22/day); subscribers 5 (no new since 8 Dec).
+- **Shorts feed back: 92 views 6-15 Dec at 95% viewed** (9 in 1-9 Dec), right after 022 Canva Cora (153 views, 84.5% viewed):
+  official moving Canva reel at frame 0, change inside 1 s, "CANVA · FREE PLAN". Signal -> near-pattern with 018/019 (real thing first).
+- Signal: 021 room makeover = worst (28 views, 6 s avg, 27%): bright result at frame 0, then a dark grim "before" stock photo from
+  3 s to 8 s. Engine: make_short.py `early_dark_check` warns on a dark run (brightness < 60) of 2.5 s+ in 1.5-8 s
+  (calibrated on 018-024: only 021 trips it).
+- L003 published 13 Dec as YT AwaSuESVpvk (state updated); analytics not in yet. L002 now 34 views, 8.2% viewed.
+- vidIQ: 15 credits this run (145 -> 130). Outliers: free + concrete task + no-catch titles break out (signal).

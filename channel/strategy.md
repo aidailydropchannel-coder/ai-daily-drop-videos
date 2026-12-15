@@ -117,3 +117,11 @@ compliance audit is approved (unaudited API uploads are locked to private, so it
 - Brand mix: max 1 Google/Gemini Short a week (Gemini Shorts: 10-14 views; ChatGPT/Instagram: 44-777).
 - Long tutorials: intro <= 10 s, no sting/promise before step 1, show the real app screen from the first seconds (L002 lost the
   average viewer at 26 s of 283 s = 9.5%, vs 36.6% for L001).
+
+## Update 2026-12-16 (growth analysis: 3,115 views, 5 subscribers)
+- The Shorts feed started testing us again (92 feed views in 6-15 Dec, 95% viewed) after 022 Canva Cora: official moving product
+  video at frame 0 + a change inside 1 s + a broad brand + "free". That is now the model Short.
+- The 2-8 s stretch matters as much as frame 0: 021 lost viewers at 6 s after cutting to a dark grim "before" shot. Keep the first
+  8 s bright and pleasant; the render warns on a dark run.
+- Subscribers stuck at 5: every end line gives a reason to follow ("a free AI tool every week").
+- Title style from outliers (signal): concrete task + Free + an honest no-catch note ("No Watermark", "On Your Phone").

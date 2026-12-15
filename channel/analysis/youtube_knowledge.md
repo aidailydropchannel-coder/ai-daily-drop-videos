@@ -82,3 +82,13 @@ faceless channels did; Shorts in YouTube search.
 Sources: https://support.google.com/youtube/answer/9314415?hl=en ; https://vidiq.com/blog/post/youtube-video-intros/
 Next topics to rotate: titles/thumbnails CTR (long video); series/playlists; Shorts in YouTube search; what monetised faceless channels did;
 posting cadence.
+
+## 2026-12-16 - How Shorts rank in YouTube search (evidence: official definition; third-party advice weak)
+- YouTube Help "How YouTube search works": three elements - **relevance** (how well title, tags, description and video content match
+  the query), **engagement** (incl. watch time for that specific query), **quality** (expertise, authoritativeness, trust on the topic).
+  Weights vary by search type; results can be personalised. Nothing Shorts-specific; no freshness rule stated.
+- Third-party "Shorts SEO 2026" guides (revid.ai and similar) recommend keyword-first titles, saying/showing the keyword early, captions,
+  few hashtags - but give no YouTube search data (their numbers are TikTok or channel-level correlations). Treat as opinion.
+- For us: search is ~60-90% of views, so the title must contain the exact query words, and watch time **for that query** decides
+  ranking - deliver what the title promises in the first seconds (022, 019).
+- Sources: https://support.google.com/youtube/answer/16090438 ; https://www.revid.ai/blog/youtube-shorts-seo

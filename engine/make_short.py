@@ -151,6 +151,30 @@ def frame0_check(path):
     # calibrated on 016-022: a real cut = 23-43, push-in/caption only = 4-10, moving product video = 18-22
     print(f"frame 0 -> 1.3 s change: {change:.1f} (aim 20+)")
     if change < 20: print("RULE WARNING: nothing changes in the first second - give scene 0 a 2nd clip (cut at hook_cut 1.0 s)")
+    early_dark_check(path)
+
+
+def early_dark_check(path, until=8.0, step=0.5, limit=60):
+    """2026-12-16: 021 (room makeover) cut at ~3 s from a bright result to a dark, grim 'before' photo and the average
+    viewer left at 6 s (27% viewed) - the worst Short of the week. Warn on any dark frame in the first 8 s."""
+    import numpy as np
+    from PIL import Image
+    # Calibrated on 018-024: whole-frame brightness is 62-160 for good shots (navy cards ~62, single dips are cuts);
+    # 021's grim 'before' photo stayed at 49-58 from 3.0 s to 8 s. Warn only on a dark RUN of 2.5 s or more.
+    dark, run, longest = [], 0.0, 0.0
+    t = 1.5
+    while t <= until + 1e-6:
+        sh("ffmpeg", "-loglevel", "error", "-y", "-ss", f"{t:.1f}", "-i", str(path), "-frames:v", "1",
+           "-vf", "scale=108:192", "/tmp/_fd.png")
+        m = float(np.asarray(Image.open("/tmp/_fd.png").convert("L"), np.float32).mean())
+        if m < limit:
+            dark.append(f"{t:.1f}s={m:.0f}"); run += step; longest = max(longest, run)
+        else:
+            run = 0.0
+        t += step
+    print("first 8 s dark frames (brightness < %d):" % limit, ", ".join(dark) or "none")
+    if longest >= 2.5:
+        print(f"RULE WARNING: a dark shot lasts {longest:.1f} s in the first 8 s - viewers leave there (021); swap for a bright clip")
 
 
 def render(vid):

@@ -1,0 +1,103 @@
+{
+ "id": "024-chatgpt-voice-gpt-live",
+ "format": "news",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "music": "resolution-or-reflection-the-grey-room-clark-sims",
+ "accent": "cyan",
+ "series": "",
+ "title": "ChatGPT Advanced Voice Is Gone: Meet GPT-Live 🎙️",
+ "description": "ChatGPT Advanced Voice is gone: on December 11, 2026 OpenAI retired Advanced and Standard Voice, and every ChatGPT voice chat now runs on GPT-Live. GPT-Live listens and talks at the same time, waits when you pause, and can show visual cards for things like weather and sports. Free users get a lighter mini version; paid plans get the full model. Video and screen sharing still use the old voice for now.\nNew AI tutorial every Sunday on our channel.\n\nIs the new voice better or worse than the old one? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for the AI news you can actually use.\n\nSource: OpenAI, \"Introducing GPT-Live\" (July 8, 2026) + OpenAI Help, \"Retiring Advanced and Standard Voice in ChatGPT\" (December 2026); Notebookcheck, \"ChatGPT voice now runs only on GPT-Live\" (December 11, 2026). Product images: OpenAI.\n\n#AItools #AInews #Shorts #ChatGPT #ChatGPTVoice",
+ "tags": [
+  "ChatGPT voice",
+  "ChatGPT Advanced Voice",
+  "GPT-Live",
+  "ChatGPT voice mode",
+  "ChatGPT advanced voice removed",
+  "ChatGPT new voice",
+  "ChatGPT update",
+  "OpenAI",
+  "ChatGPT free",
+  "AI news"
+ ],
+ "sources": [
+  "https://openai.com/index/introducing-gpt-live",
+  "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt",
+  "https://www.notebookcheck.net/ChatGPT-voice-now-runs-only-on-GPT-Live-What-changes-for-you.1474929.0.html",
+  "https://www.gizbot.com/artificial-intelligence/chatgpt-advanced-standard-voice-retired-gpt-live-default-130287.html",
+  "https://www.neowin.net/news/openai-is-retiring-chatgpts-advanced-and-standard-voice-modes-sparking-user-backlash/"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "CHATGPT · VOICE",
+   "headline": ["OLD VOICE", "IS GONE"],
+   "accent_line": 1,
+   "headline_y": 560,
+   "kicker_y": 480,
+   "hook_cut": 1.0,
+   "say": "ChatGPT's old voice mode is gone, for everyone.",
+   "footage": [
+    {"url": "https://images.ctfassets.net/kftzwdyauwt9/38TRAE6B8AS3hNkoQuKSOl/729b7c415ed4c1b62027449799cead86/gpt-live-visual-answer-weather.png?w=1600&q=90", "q": "OpenAI GPT-Live weather card"},
+    "woman talking to smartphone daylight",
+    "young man speaking phone street sunny"
+   ]
+  },
+  {
+   "type": "result",
+   "label": "THIS IS GPT-LIVE",
+   "say": "Every voice chat now runs on GPT-Live. Free users get a lighter version.",
+   "footage": [
+    {"url": "https://images.ctfassets.net/kftzwdyauwt9/54glGpDpS58mKdx6Y3GobW/6ea5121851a36b8cf0505a96be2de994/bidi-art-card_16_9__1_.png?w=1600&h=900&fit=fill", "q": "OpenAI GPT-Live art card"},
+    "man holding smartphone talking"
+   ]
+  },
+  {
+   "type": "feature",
+   "kicker": "NEW TRICK",
+   "icon": "chat",
+   "title": "Talks + listens",
+   "subtitle": "at the same time",
+   "say": "It listens while it talks, and waits when you pause to think.",
+   "footage": [
+    "woman thinking smartphone window",
+    "man voice message phone outdoor",
+    "girl laughing phone call"
+   ]
+  },
+  {
+   "type": "result",
+   "label": "LIVE CARDS",
+   "say": "Ask about sports or weather, and a card pops up on screen.",
+   "footage": [
+    {"url": "https://images.ctfassets.net/kftzwdyauwt9/7IWfPZwH8SaJVikq4PScQP/f327d0d73d35b3989b8d504d5e9fa782/gpt-live-visual-answer-sports.png?w=1600&q=90", "q": "OpenAI GPT-Live sports card"},
+    "football stadium crowd day"
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "OPENAI SAYS",
+   "value": 150,
+   "suffix": "M",
+   "label": "people a week",
+   "note": "use ChatGPT voice or dictation",
+   "say": "OpenAI says over a hundred and fifty million people use voice or dictation weekly.",
+   "footage": [
+    "crowd people walking city day",
+    "people using phones train"
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR TURN",
+   "headline": ["Better or", "worse?"],
+   "say": "Better or worse than the old voice? Follow AI Daily Drop.",
+   "footage": [
+    "friends laughing looking phone",
+    "young woman smiling phone park"
+   ]
+  }
+ ],
+ "first_comment": "Do you talk to ChatGPT or type to it more? 👇",
+ "thumb": {"lines": ["CHATGPT", "VOICE", "CHANGED"], "accent": 2, "badge": "NEW"}
+}

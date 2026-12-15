@@ -1,0 +1,78 @@
+{
+ "id": "024-chatgpt-voice-gpt-live",
+ "items": [
+  {
+   "name": "s0_0",
+   "url": "https://images.ctfassets.net/kftzwdyauwt9/38TRAE6B8AS3hNkoQuKSOl/729b7c415ed4c1b62027449799cead86/gpt-live-visual-answer-weather.png?w=1600&q=90",
+   "q": "OpenAI GPT-Live weather card",
+   "kind": "url"
+  },
+  {
+   "name": "s0_1",
+   "q": "woman talking to smartphone daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s0_2",
+   "q": "young man speaking phone street sunny",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "url": "https://images.ctfassets.net/kftzwdyauwt9/54glGpDpS58mKdx6Y3GobW/6ea5121851a36b8cf0505a96be2de994/bidi-art-card_16_9__1_.png?w=1600&h=900&fit=fill",
+   "q": "OpenAI GPT-Live art card",
+   "kind": "url"
+  },
+  {
+   "name": "s1_1",
+   "q": "man holding smartphone talking",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "woman thinking smartphone window",
+   "kind": "video"
+  },
+  {
+   "name": "s2_1",
+   "q": "man voice message phone outdoor",
+   "kind": "video"
+  },
+  {
+   "name": "s2_2",
+   "q": "girl laughing phone call",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "url": "https://images.ctfassets.net/kftzwdyauwt9/7IWfPZwH8SaJVikq4PScQP/f327d0d73d35b3989b8d504d5e9fa782/gpt-live-visual-answer-sports.png?w=1600&q=90",
+   "q": "OpenAI GPT-Live sports card",
+   "kind": "url"
+  },
+  {
+   "name": "s3_1",
+   "q": "football stadium crowd day",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "crowd people walking city day",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "people using phones train",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "friends laughing looking phone",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "young woman smiling phone park",
+   "kind": "video"
+  }
+ ]
+}

@@ -3,7 +3,7 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 1,
+ "next_voice_index": 0,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 6,
+ "next_music_index": 0,
  "videos": [
   {
    "id": "001v2",
@@ -447,17 +447,39 @@
    "length_s": 22.9,
    "slot": "A",
    "slot_pkt": "2026-12-16T16:00",
-   "status": "scheduled",
+   "status": "published",
    "metricool_post_id": 469978091,
    "metricool_uuid": "7821155004060026918",
    "cloudinary": "ai-daily-drop/024-chatgpt-voice-gpt-live",
    "thumbnail": "ai-daily-drop/024-chatgpt-voice-gpt-live-thumb",
-   "review": "FIX (applied: caption no longer over the weather card (split card, plain gap), hook_cut 0.8 s to a person on a phone, blank orb shot moved after a stock clip and cropped tight, stat line shortened, thumbnail card moved clear of text and logo)"
+   "review": "FIX (applied: caption no longer over the weather card (split card, plain gap), hook_cut 0.8 s to a person on a phone, blank orb shot moved after a stock clip and cropped tight, stat line shortened, thumbnail card moved clear of text and logo)",
+   "youtube_id": "uDouB4U8U5s"
+  },
+  {
+   "id": "025-canva-dream-lab",
+   "title": "Canva Dream Lab: Free AI Turned Pigeons Into a Dragon 🐉",
+   "format": "demo (official Canva demo video, no generation: Cloudinary quota 50/50)",
+   "pillar": "free-ai-tool",
+   "story": "Canva Dream Lab relaunch (15 Dec 2026): 15+ image/video/audio models (Canva Craft 1, GPT Image 2.6, Seedream 5, Seedance 2.5/2.0, Kling 4.0 Flash, MiniMax H3 Max, Eleven Music...) in one workspace, compare takes side by side; Free/Pro/Business (some models paid, AI allowance); Canva's demo: 3 prompts pigeons -> giant pigeon dragon (Canva Newsroom 'Introducing the new Dream Lab' + Help Center; PetaPixel, Unite.AI 15 Dec)",
+   "hook_style": "number",
+   "voice": "bf_emma",
+   "music": "anno-domini-beats-all-for-you",
+   "accent": "yellow",
+   "headline_y": 760,
+   "length_s": 22.0,
+   "slot": "A",
+   "slot_pkt": "2026-12-17T16:00",
+   "status": "scheduled",
+   "metricool_post_id": 471675664,
+   "metricool_uuid": "328998849324535130",
+   "cloudinary": "ai-daily-drop/025-canva-dream-lab",
+   "thumbnail": "ai-daily-drop/025-canva-dream-lab-thumb",
+   "review": "FIX (applied: clip 2 at 1 s = dragon close-up instead of washed-out UI, Seedance scene full-screen slow zoom instead of small card, thumbnail from a clean dragon frame (logo no longer on the inset), brighter frame 0, title 'Free AI Turned Pigeons Into a Dragon')"
   }
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 11
+  "2026-12": 12
  },
  "hook_styles": [
   "shock-claim",
@@ -467,7 +489,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 25,
+ "next_video_number": 26,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",
@@ -543,7 +565,7 @@
   "orange",
   "cyan"
  ],
- "next_accent_index": 0,
+ "next_accent_index": 1,
  "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake.",
- "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 14 Dec 2026, get-usage-details). Still 0 left: use official product example images (023) or NEWS until it resets."
+ "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 16 Dec 2026, get-usage-details). Still 0 left: use official product example media (023, 025) or NEWS until it resets."
 }

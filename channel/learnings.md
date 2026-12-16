@@ -401,3 +401,19 @@
   (calibrated on 018-024: only 021 trips it).
 - L003 published 13 Dec as YT AwaSuESVpvk (state updated); analytics not in yet. L002 now 34 views, 8.2% viewed.
 - vidIQ: 15 credits this run (145 -> 130). Outliers: free + concrete task + no-catch titles break out (signal).
+
+## 2026-12-16 nightly (Wed) - 025 Canva Dream Lab (DEMO, Thu 17 Dec 16:00 PKT, Metricool 471675664)
+- Research: hot = Canva Dream Lab relaunch (15 Dec, 15+ image/video/audio models, Free/Pro/Business), OpenAI Skydive (Mac, Pro only),
+  ChatGPT Chat+Work merge, Gemini agent (US/CA/AU/KR; skipped: 1 Gemini Short a week, 023 was Gemini), Claude widgets (paid beta),
+  ElevenLabs Dubbing v2.5. theneuron.ai Dec-15 digest and aienews.org digests fetch fine; aiweekly.co / theneuron Dec-16 = client_error.
+- Cloudinary image quota still 50/50, so the DEMO used Canva's official launch video (newsroom mp4, 92 s, 1920x1080): its demo
+  chain "feeding pigeons in Central Park" -> "more pigeons, thousands" -> "pigeons form one giant dragon and I'm riding it" (24-39 s)
+  is a ready-made before/after. The video has burned-in captions at the bottom (~0.93 h) and prompt bars (0.65-0.87 h): pre-cut
+  1080x1920 clips with ffmpeg crop=450:800 (top part only) + unsharp + eq brightness; frame-0 detail fixed with a rounded wide
+  16:9 card of the same shot at y 1400 (detail 1.3 -> 4.1).
+- Headline at y 560 covered the face: put the hook headline (2 lines) at y 760 so the result's face stays visible above it.
+- canva.com newsroom needed a WebSearch hit before WebFetch would fetch it (PROVENANCE_REQUIRED otherwise).
+- Review FIX (applied once): 1 s cut to a dragon close-up instead of the pale UI clip, Seedance still as a full-screen slow zoom
+  (not a small card on flat purple), thumbnail made from a clean frame (temporarily point scene-0 clip 1 at c_thumb.png),
+  brighter frame 0, title "Free AI Turned Pigeons Into a Dragon". isAiGeneratedContent TRUE (realistic AI imagery from Canva's demo).
+- Metricool: 024 PUBLISHED (YT uDouB4U8U5s). Subscribers 5; views 107 (11 Dec), 54 (12 Dec), 24 (13 Dec).

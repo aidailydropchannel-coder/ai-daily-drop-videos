@@ -6,8 +6,8 @@
  "music": "anno-domini-beats-all-for-you",
  "accent": "yellow",
  "series": "",
- "title": "Canva Dream Lab: Free AI Video Maker With 15+ Models 🎬",
- "description": "Canva Dream Lab now makes AI video, images and music in one place, with over 15 AI models from Canva, OpenAI, ByteDance (Seedance), Kuaishou (Kling), MiniMax, ElevenLabs and more. Type an idea or start from a still image, pick a model, compare the takes side by side, then open the clip in the Canva editor. Canva says the new Dream Lab is available to Free, Pro and Business users (Canva homepage → More → Dream Lab); some models need a paid plan and every generation uses your AI allowance.\nNew AI tutorial every Sunday on our channel.\n\nWhich model would you try first? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for a free AI tool every week.\n\nSource: Canva Newsroom, \"Introducing the new Dream Lab: Your favorite models, now on Canva\" (December 15, 2026) + Canva Help Center, \"Generate image, video, or audio with Dream Lab\"; PetaPixel, \"Canva Relaunches Dream Lab for AI Video Generation\" (December 15, 2026). Product video and images: Canva.\n\n#AItools #AInews #Shorts #Canva #AIvideo",
+ "title": "Canva Dream Lab: Free AI Turned Pigeons Into a Dragon 🐉",
+ "description": "Canva Dream Lab turned pigeons into a dragon in Canva's own demo, and it's free to try: Canva's AI studio now makes images, video and music in one place.\nCanva Dream Lab now makes AI video, images and music in one place, with over 15 AI models from Canva, OpenAI, ByteDance (Seedance), Kuaishou (Kling), MiniMax, ElevenLabs and more. In Canva's own demo, three prompts turned a photo of feeding pigeons in Central Park into a woman riding a giant pigeon dragon over the city. Type an idea or start from a still image, pick a model, compare the takes side by side, then open the clip in the Canva editor. Canva says the new Dream Lab is available to Free, Pro and Business users (Canva homepage → More → Dream Lab); some models need a paid plan and every generation uses your AI allowance.\nNew AI tutorial every Sunday on our channel.\n\nWhich model would you try first? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for a free AI tool every week.\n\nSource: Canva Newsroom, \"Introducing the new Dream Lab: Your favorite models, now on Canva\" (December 15, 2026) + Canva Help Center, \"Generate image, video, or audio with Dream Lab\"; PetaPixel, \"Canva Relaunches Dream Lab for AI Video Generation\" (December 15, 2026). Product video and images: Canva.\n\n#AItools #AInews #Shorts #Canva #AIvideo",
  "tags": [
   "Canva Dream Lab",
   "Canva",
@@ -32,65 +32,74 @@
    "type": "hook",
    "kicker": "CANVA · FREE PLAN",
    "headline": [
-    "15+ AI",
-    "MODELS",
-    "IN CANVA"
+    "3 PROMPTS",
+    "MADE THIS"
    ],
    "accent_line": 0,
-   "headline_y": 560,
-   "kicker_y": 480,
+   "headline_y": 760,
+   "kicker_y": 680,
    "hook_cut": 1.0,
-   "say": "Canva just put over fifteen AI models in one place.",
+   "say": "Canva's new Dream Lab made this dragon ride in three prompts.",
    "footage": [
+    {
+     "url": "https://content-management-files.canva.com/7e9a4e2b-f9c7-4caa-b599-7b885bc16b38/BRCA26062_Canva-Stitch-50-MB-MetaMastered_90_16x9_FINAL_V01.mp4",
+     "q": "Canva Dream Lab official launch video"
+    },
     {
      "url": "https://content-management-files.canva.com/535960d0-3438-41b7-9777-4042315860b6/DreamLabEntryDemo.mp4",
      "q": "Canva Dream Lab official demo"
-    },
+    }
+   ],
+   "clips": [
+    "c_dragon.mp4@0",
+    "c_dragon2.mp4@0"
+   ]
+  },
+  {
+   "type": "prompt",
+   "kicker": "PROMPT 1",
+   "label": "CANVA'S DEMO",
+   "prompt": "Show me feeding pigeons in Central Park.",
+   "say": "Prompt one: feeding pigeons in Central Park.",
+   "footage": [
     {
      "url": "https://content-management-files.canva.com/7e9a4e2b-f9c7-4caa-b599-7b885bc16b38/BRCA26062_Canva-Stitch-50-MB-MetaMastered_90_16x9_FINAL_V01.mp4",
      "q": "Canva Dream Lab official launch video"
     }
+   ],
+   "clips": [
+    "c_park.mp4@0"
    ]
   },
   {
    "type": "result",
-   "label": "ONE IDEA IN",
-   "say": "Type one idea. It makes the picture, the video, even the music.",
+   "label": "PROMPT 2 + 3",
+   "note": "Canva's own demo · Canva Craft 1",
+   "say": "Two: more pigeons, thousands. Three: turn them into one giant dragon.",
    "footage": [
     {
-     "url": "https://content-management-files.canva.com/f81fe3c1-d149-49b8-bf05-30c394edac72/02_DreamLabPromptandImagefromCraft.png",
-     "q": "Canva Dream Lab prompt and image"
-    },
-    "woman typing laptop bright"
+     "url": "https://content-management-files.canva.com/7e9a4e2b-f9c7-4caa-b599-7b885bc16b38/BRCA26062_Canva-Stitch-50-MB-MetaMastered_90_16x9_FINAL_V01.mp4",
+     "q": "Canva Dream Lab official launch video"
+    }
+   ],
+   "clips": [
+    "c_pigeons.mp4@0",
+    "c_dragon3.mp4@0"
    ]
   },
   {
    "type": "result",
-   "label": "AI VIDEO",
-   "note": "Made with Seedance in Canva",
-   "say": "Pick Seedance or Kling, and a still image starts to move.",
+   "label": "THEN VIDEO",
+   "note": "Seedance 2.5 in Dream Lab",
+   "say": "Then Seedance or Kling turns your pictures into video.",
    "footage": [
     {
      "url": "https://content-management-files.canva.com/d206fdcd-ca60-47c9-a07d-71026c338c29/03_GenerateVideosinDreamLabwithSeedance.png",
      "q": "Canva Dream Lab Seedance video"
-    },
-    "photographer camera studio colorful"
-   ]
-  },
-  {
-   "type": "feature",
-   "kicker": "NO GUESSING",
-   "icon": "spark",
-   "title": "Side by side",
-   "subtitle": "one prompt, many models",
-   "say": "Run one prompt on several models, and compare them side by side.",
-   "footage": [
-    {
-     "url": "https://content-management-files.canva.com/535960d0-3438-41b7-9777-4042315860b6/DreamLabEntryDemo.mp4",
-     "q": "Canva Dream Lab official demo"
-    },
-    "two monitors designer desk",
-    "woman comparing photos laptop"
+    }
+   ],
+   "clips": [
+    "c_seedance.mp4@0"
    ]
   },
   {
@@ -100,32 +109,46 @@
    "right": "Dream Lab",
    "icon_left": "pin",
    "icon_right": "spark",
-   "say": "Open Canva, tap More, then Dream Lab. The free plan works. Some models need Pro.",
+   "say": "Open Canva, tap More, then Dream Lab. Free plan works. Some models need Pro.",
    "footage": [
-    "young man laptop cafe daylight",
+    {
+     "url": "https://content-management-files.canva.com/7e9a4e2b-f9c7-4caa-b599-7b885bc16b38/BRCA26062_Canva-Stitch-50-MB-MetaMastered_90_16x9_FINAL_V01.mp4",
+     "q": "Canva Dream Lab official launch video"
+    },
     "woman smiling tablet sofa"
+   ],
+   "clips": [
+    "c_jackie.mp4@0.3",
+    "s4_1.mp4@1"
    ]
   },
   {
    "type": "cta",
    "kicker": "YOUR TURN",
    "headline": [
-    "Which model",
-    "first?"
+    "What would",
+    "you make?"
    ],
-   "say": "Which would you try first? Follow for a free AI tool every week.",
+   "say": "What would you make? Follow for a free AI tool every week.",
    "footage": [
     "friends laughing looking laptop",
-    "young woman smiling laptop cafe"
+    {
+     "url": "https://content-management-files.canva.com/7e9a4e2b-f9c7-4caa-b599-7b885bc16b38/BRCA26062_Canva-Stitch-50-MB-MetaMastered_90_16x9_FINAL_V01.mp4",
+     "q": "Canva Dream Lab official launch video"
+    }
+   ],
+   "clips": [
+    "s5_0.mp4@1",
+    "c_dragon.mp4@1.2"
    ]
   }
  ],
- "first_comment": "Canva Dream Lab or ChatGPT for AI images: which do you use? 👇",
+ "first_comment": "Would you use Canva or ChatGPT to make AI pictures? 👇",
  "thumb": {
   "lines": [
-   "15+ AI",
-   "MODELS",
-   "IN CANVA"
+   "3 PROMPTS",
+   "MADE",
+   "THIS"
   ],
   "accent": 0,
   "badge": "FREE"

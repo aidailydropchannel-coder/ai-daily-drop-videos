@@ -6,7 +6,8 @@ Request file: requests/<id>.json
 Result: GitHub release "stock-<id>" with <name>.mp4 / <name>.jpg and manifest.json (sources).
 Pixabay Content License: free for commercial use, no attribution required.
 """
-import json, os, subprocess, sys, urllib.parse, urllib.request
+import json, os, subprocess, sys, time, urllib.parse, urllib.request
+sys.stdout.reconfigure(line_buffering=True); sys.stderr.reconfigure(line_buffering=True)
 from pathlib import Path
 
 KEY = os.environ["PIXABAY_API_KEY"]
@@ -18,10 +19,15 @@ def get(url):
         return json.load(r)
 
 
-def download(url, dest):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=300) as r, open(dest, "wb") as f:
+def download(url, dest, timeout=300, deadline=None):
+    # 2026-12-17: an official-media host (about.fb.com) stalled the whole run until the 20-min job timeout.
+    # deadline = max seconds for one file; a slow host now fails that item only.
+    t0 = time.time()
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r, open(dest, "wb") as f:
         while chunk := r.read(1 << 20):
             f.write(chunk)
+            if deadline and time.time() - t0 > deadline:
+                raise TimeoutError(f"download over {deadline}s")
 
 
 BLOCK = {"jesus", "christianity", "religion", "cross", "buddha", "buddhism", "meditation", "zen", "god", "church",
@@ -89,7 +95,7 @@ def main():
                     ext = item["url"].split("?")[0].rsplit(".", 1)[-1].lower()
                     ext = ext if ext in ("jpg", "jpeg", "png", "webp", "mp4") else "jpg"
                     dest = out / f"{item['name']}.{ext}"
-                    download(item["url"], dest)
+                    download(item["url"], dest, timeout=30, deadline=150)
                     manifest.append({"name": item["name"], "q": item.get("q", ""), "file": dest.name, "kind": "url",
                                      "source": item["url"]})
                     print("ok", item["name"], item["url"]); continue

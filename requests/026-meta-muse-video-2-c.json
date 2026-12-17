@@ -1,0 +1,70 @@
+{
+ "id": "026-meta-muse-video-2-c",
+ "items": [
+  {
+   "name": "s0_0",
+   "url": "https://about.fb.com/wp-content/uploads/2026/12/01_Carousel-01.mp4",
+   "q": "Meta Muse video demo 1",
+   "kind": "url"
+  },
+  {
+   "name": "s0_1",
+   "url": "https://about.fb.com/wp-content/uploads/2026/12/02_Carousel-01.mp4",
+   "q": "Meta Muse studio quality 1",
+   "kind": "url"
+  },
+  {
+   "name": "s1_0",
+   "url": "https://about.fb.com/wp-content/uploads/2026/12/02_Carousel-02.mp4",
+   "q": "Meta Muse studio quality 2",
+   "kind": "url"
+  },
+  {
+   "name": "s1_1",
+   "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Header.mp4",
+   "q": "Meta Muse official header video",
+   "kind": "url"
+  },
+  {
+   "name": "s2_0",
+   "q": "girl filming herself phone",
+   "kind": "video"
+  },
+  {
+   "name": "s2_1",
+   "q": "teen girl filming phone park",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "url": "https://about.fb.com/wp-content/uploads/2026/12/03_Carousel-01.mp4",
+   "q": "Meta Muse across apps 1",
+   "kind": "url"
+  },
+  {
+   "name": "s3_1",
+   "q": "woman posting instagram story phone",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "friends taking selfie sunny",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "woman typing phone cafe",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "young woman laughing smartphone",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "friends watching phone video laughing",
+   "kind": "video"
+  }
+ ]
+}

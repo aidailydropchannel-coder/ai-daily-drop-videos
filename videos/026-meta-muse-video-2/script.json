@@ -43,12 +43,12 @@
    "say": "Can Meta's Muse make real videos now? Yes: thirty seconds, with sound.",
    "footage": [
     {
-     "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Header.mp4",
-     "q": "Meta Muse official header video"
-    },
-    {
      "url": "https://about.fb.com/wp-content/uploads/2026/12/01_Carousel-01.mp4",
      "q": "Meta Muse video demo 1"
+    },
+    {
+     "url": "https://about.fb.com/wp-content/uploads/2026/12/02_Carousel-01.mp4",
+     "q": "Meta Muse studio quality 1"
     }
    ]
   },
@@ -59,12 +59,12 @@
    "say": "Muse Video 2 is new this week, and the sound matches the action.",
    "footage": [
     {
-     "url": "https://about.fb.com/wp-content/uploads/2026/12/02_Carousel-01.mp4",
-     "q": "Meta Muse studio quality 1"
-    },
-    {
      "url": "https://about.fb.com/wp-content/uploads/2026/12/02_Carousel-02.mp4",
      "q": "Meta Muse studio quality 2"
+    },
+    {
+     "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Header.mp4",
+     "q": "Meta Muse official header video"
     }
    ]
   },
@@ -90,10 +90,7 @@
      "url": "https://about.fb.com/wp-content/uploads/2026/12/03_Carousel-01.mp4",
      "q": "Meta Muse across apps 1"
     },
-    {
-     "url": "https://about.fb.com/wp-content/uploads/2026/12/03_Carousel-02.mp4",
-     "q": "Meta Muse across apps 2"
-    }
+    "woman posting instagram story phone"
    ]
   },
   {
@@ -119,10 +116,7 @@
    "say": "Thirty seconds of what? Follow for AI news you can use.",
    "footage": [
     "young woman laughing smartphone",
-    {
-     "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Header.mp4",
-     "q": "Meta Muse official header video"
-    }
+    "friends watching phone video laughing"
    ]
   }
  ],

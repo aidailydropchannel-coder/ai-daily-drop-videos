@@ -24,7 +24,7 @@ def download(url, dest, timeout=300, deadline=None):
     # deadline = max seconds for one file; a slow host now fails that item only.
     t0 = time.time()
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r, open(dest, "wb") as f:
-        while chunk := r.read(1 << 20):
+        while chunk := r.read1(1 << 16):
             f.write(chunk)
             if deadline and time.time() - t0 > deadline:
                 raise TimeoutError(f"download over {deadline}s")
@@ -95,7 +95,7 @@ def main():
                     ext = item["url"].split("?")[0].rsplit(".", 1)[-1].lower()
                     ext = ext if ext in ("jpg", "jpeg", "png", "webp", "mp4") else "jpg"
                     dest = out / f"{item['name']}.{ext}"
-                    download(item["url"], dest, timeout=30, deadline=150)
+                    download(item["url"], dest, timeout=30, deadline=120)
                     manifest.append({"name": item["name"], "q": item.get("q", ""), "file": dest.name, "kind": "url",
                                      "source": item["url"]})
                     print("ok", item["name"], item["url"]); continue

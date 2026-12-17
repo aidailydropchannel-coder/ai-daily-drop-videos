@@ -417,3 +417,22 @@
   (not a small card on flat purple), thumbnail made from a clean frame (temporarily point scene-0 clip 1 at c_thumb.png),
   brighter frame 0, title "Free AI Turned Pigeons Into a Dragon". isAiGeneratedContent TRUE (realistic AI imagery from Canva's demo).
 - Metricool: 024 PUBLISHED (YT uDouB4U8U5s). Subscribers 5; views 107 (11 Dec), 54 (12 Dec), 24 (13 Dec).
+
+## 2026-12-17 nightly (Thu) - 026 Meta Muse photo edit (NEWS, Fri 18 Dec 16:00 PKT, Metricool 473399707)
+- Research: hot = Meta Muse Video 2 + Image 2 (16 Dec: 30 s clips with synced sound, photo edits by chat, WhatsApp Meta AI image
+  model, Instagram Restyle), Muse in India (15 Dec, WhatsApp + iOS), ChatGPT Chat+Work merge (paid only), Gemini desktop/Live
+  (skipped: 1 Gemini a week). ai-tldr.dev/releases/archive/<month>/ fetches fine and lists releases per day (good research source);
+  theneuron / aibriefs / aiuniversejournal = client_error. about.fb.com needs a WebSearch hit before WebFetch works.
+- Stock robot: about.fb.com mp4s STALL GitHub runners (first run hung until the 20-min job timeout). engine/fetch_stock.py now
+  uses read1() chunks + a 120 s per-file deadline for official URLs, so a slow host fails only that item (and prints flush).
+  2 of 5 Meta files arrived (02_Carousel-01/-02, 960x836, phone UI on light grey); Muse_Header + 01/03 carousels timed out.
+  Keep official-URL items to <= 5 per request. The sandbox cannot reach about.fb.com; Cloudinary re-hosting of
+  third-party media was blocked by the auto-mode permission check, so do not use it as a workaround.
+- Phone-UI demo clips: crop the phone (crop=380:804:290:16), scale to 1900 tall, pad 1080x1920 with the UI grey 0xF1F2F4 ->
+  sharp, bright frame 0 (brightness 127, detail 8.7, 1 s change 47 with a cut to the coat try-on screen).
+- Story pivoted to what the official media shows (photo edit by one sentence) instead of the 30 s video claim headline.
+- Stat scene over a face looks bad (number covers the face): leave stat scenes without footage (navy card).
+- Review FIX (5, applied once): frame 0 + 1 s cut now both show edits (result, then try-on), before-state shown in the prompt
+  scene, clearer headline "1 SENTENCE / PHOTO EDIT", bright phone stock for the flow card, cta headline at y 560.
+- Metricool: 025 PUBLISHED (YT XYAFgQtofIw), thumbnail accepted again. Subscribers 6 (16 Dec). Views week 8-14 Dec = 237
+  (1-7 Dec = 156, +52%).

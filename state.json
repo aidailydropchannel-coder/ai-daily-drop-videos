@@ -3,7 +3,7 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 0,
+ "next_voice_index": 1,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 0,
+ "next_music_index": 1,
  "videos": [
   {
    "id": "001v2",
@@ -469,17 +469,36 @@
    "length_s": 22.0,
    "slot": "A",
    "slot_pkt": "2026-12-17T16:00",
-   "status": "scheduled",
+   "status": "published",
    "metricool_post_id": 471675664,
    "metricool_uuid": "328998849324535130",
    "cloudinary": "ai-daily-drop/025-canva-dream-lab",
    "thumbnail": "ai-daily-drop/025-canva-dream-lab-thumb",
-   "review": "FIX (applied: clip 2 at 1 s = dragon close-up instead of washed-out UI, Seedance scene full-screen slow zoom instead of small card, thumbnail from a clean dragon frame (logo no longer on the inset), brighter frame 0, title 'Free AI Turned Pigeons Into a Dragon')"
+   "review": "FIX (applied: clip 2 at 1 s = dragon close-up instead of washed-out UI, Seedance scene full-screen slow zoom instead of small card, thumbnail from a clean dragon frame (logo no longer on the inset), brighter frame 0, title 'Free AI Turned Pigeons Into a Dragon')",
+   "youtube_id": "XYAFgQtofIw"
+  },
+  {
+   "id": "026-meta-muse-video-2",
+   "title": "Meta Muse: Free AI Edits Your Photos From One Sentence ✨",
+   "format": "news",
+   "pillar": "biggest-ai-news",
+   "story": "Meta Muse Image 2 + Muse Video 2 (16 Dec 2026): edit photos by one sentence (Meta demo 'Remove the dish' + Marketplace listing draft; coat try-on), video clips up to 30 s with synced sound, image model in Meta AI chat on WhatsApp, Instagram Restyle; Muse app free with usage limit (Meta Newsroom 16 Dec; TechCrunch 16 Dec; Fello AI + aDigitalBoom 17 Dec)",
+   "hook_style": "shock-claim",
+   "voice": "am_michael",
+   "music": "pulsar-the-grey-room-density-time",
+   "accent": "coral",
+   "headline_y": 1470,
+   "length_s": 22.0,
+   "slot": "A",
+   "slot_pkt": "2026-12-18T16:00",
+   "metricool_post_id": 473399707,
+   "status": "scheduled",
+   "review": "FIX (5 applied once)"
   }
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 12
+  "2026-12": 13
  },
  "hook_styles": [
   "shock-claim",
@@ -489,7 +508,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 26,
+ "next_video_number": 27,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",
@@ -565,7 +584,7 @@
   "orange",
   "cyan"
  ],
- "next_accent_index": 1,
+ "next_accent_index": 2,
  "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake.",
  "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 16 Dec 2026, get-usage-details). Still 0 left: use official product example media (023, 025) or NEWS until it resets."
 }

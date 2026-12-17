@@ -1,0 +1,92 @@
+{
+ "id": "026-meta-muse-video-2",
+ "format": "news",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "music": "pulsar-the-grey-room-density-time",
+ "accent": "coral",
+ "series": "",
+ "title": "Meta Muse: Free AI Makes 30-Second Videos With Sound 🎬",
+ "description": "Meta Muse now makes AI videos up to 30 seconds long, with sound that matches the action: Meta launched Muse Video 2 and Muse Image 2 on December 16, 2026.\nType one idea and Muse makes the clip; you can extend it, turn one request into a multi-scene video, or use a photo as a reference so the character stays the same. On Instagram, Restyle can turn a photo into a styled Story video, and the new image model works in Meta AI chats on WhatsApp. The Muse app is free with a usage limit (paid plans give more), and Meta says it is not in every country yet.\nNew AI tutorial every Sunday on our channel.\n\nWhat would your 30 seconds show? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for the AI news you can actually use.\n\nSource: Meta Newsroom, \"Tell Your Story With New Muse Image and Video Features\" (December 16, 2026); TechCrunch, \"Meta's Muse can now make images and videos\" (December 16, 2026); Fello AI, \"Muse Video 2: Specs, Price, Free Access\" (December 17, 2026). Product videos: Meta. Stock footage: Pixabay.\n\n#AItools #AInews #Shorts #MetaAI #AIvideo",
+ "tags": ["Meta Muse", "Muse Video 2", "Meta AI", "Meta AI video", "free AI video generator", "AI video with sound", "Instagram Restyle", "Muse Image 2", "Meta AI app", "free AI tools", "AI news"],
+ "sources": [
+  "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+  "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+  "https://felloai.com/muse-video-2/",
+  "https://adigitalboom.com/news/muse-video-2/"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "META AI · NEW",
+   "headline": ["30-SECOND", "AI VIDEOS", "+ SOUND"],
+   "accent_line": 2,
+   "headline_y": 340,
+   "kicker_y": 260,
+   "hook_cut": 1.0,
+   "say": "Can Meta's Muse make real videos now? Yes: thirty seconds, with sound.",
+   "footage": [
+    {"url": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Header.mp4", "q": "Meta Muse official header video"},
+    {"url": "https://about.fb.com/wp-content/uploads/2026/12/01_Carousel-01.mp4", "q": "Meta Muse video demo 1"}
+   ]
+  },
+  {
+   "type": "result",
+   "label": "MUSE VIDEO 2",
+   "note": "Meta's own demo · new this week",
+   "say": "Muse Video 2 is new this week, and the sound matches the action.",
+   "footage": [
+    {"url": "https://about.fb.com/wp-content/uploads/2026/12/02_Carousel-01.mp4", "q": "Meta Muse studio quality 1"},
+    {"url": "https://about.fb.com/wp-content/uploads/2026/12/02_Carousel-02.mp4", "q": "Meta Muse studio quality 2"}
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 30,
+   "suffix": "s",
+   "label": "PER CLIP, WITH AUDIO",
+   "note": "Extend it or chain scenes",
+   "say": "Too short? Extend the clip, or chain scenes into one video.",
+   "footage": [
+    {"url": "https://about.fb.com/wp-content/uploads/2026/12/01_Carousel-02.mp4", "q": "Meta Muse extend clips"},
+    "teen girl filming phone park"
+   ]
+  },
+  {
+   "type": "result",
+   "label": "ON INSTAGRAM",
+   "note": "Restyle: photo → Story video",
+   "say": "On Instagram, Restyle turns a photo into a styled Story video.",
+   "footage": [
+    {"url": "https://about.fb.com/wp-content/uploads/2026/12/03_Carousel-01.mp4", "q": "Meta Muse across apps 1"},
+    {"url": "https://about.fb.com/wp-content/uploads/2026/12/03_Carousel-02.mp4", "q": "Meta Muse across apps 2"}
+   ]
+  },
+  {
+   "type": "flow",
+   "kicker": "TRY IT",
+   "left": "Muse app",
+   "right": "Type an idea",
+   "icon_left": "chat",
+   "icon_right": "film",
+   "say": "Open the Muse app. It's free, with a usage limit.",
+   "footage": [
+    "friends taking selfie sunny",
+    {"url": "https://about.fb.com/wp-content/uploads/2026/12/03_Carousel-03.mp4", "q": "Meta Muse across apps 3"}
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR TURN",
+   "headline": ["30 seconds", "of what?"],
+   "say": "Thirty seconds of what? Follow for AI news you can use.",
+   "footage": [
+    "young woman laughing smartphone",
+    {"url": "https://about.fb.com/wp-content/uploads/2026/12/02_Carousel-03.mp4", "q": "Meta Muse studio quality 3"}
+   ]
+  }
+ ],
+ "first_comment": "Meta Muse or ChatGPT for AI videos: which would you try? 👇",
+ "thumb": {"lines": ["30-SECOND", "AI VIDEO", "+ SOUND"], "accent": 2, "badge": "NEW"},
+ "hook_style": "question"
+}

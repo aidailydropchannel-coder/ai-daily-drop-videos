@@ -92,3 +92,15 @@ posting cadence.
 - For us: search is ~60-90% of views, so the title must contain the exact query words, and watch time **for that query** decides
   ranking - deliver what the title promises in the first seconds (022, 019).
 - Sources: https://support.google.com/youtube/answer/16090438 ; https://www.revid.ai/blog/youtube-shorts-seo
+
+## 2026-12-19 - Shorts -> long-form funnel ("Related video" link) (evidence: official how-to; no official numbers; weak study)
+- YouTube Help 14075157: Studio -> Content -> Short -> "Related video" -> any public/unlisted video of the channel -> Save. Works after
+  publishing; clickable link under the channel handle in the Shorts player; needs advanced features. No API/Metricool support mentioned.
+- YouTube Official Blog (14 Jul 2026), "How to convert YouTube Shorts views into long-form channel growth": link to the video that
+  matches the viewer's intent (tip -> full tutorial; product -> full review); point to the link in the last 5 s; the Short must
+  stand alone; the long video pays off the promise in its first 5-10 s (no intros/logos). No conversion figures.
+- AIR Media-Tech (28 May 2026; 18k English channels, Mar 2025-Mar 2026; correlational; sells audits): education channels mixing
+  Shorts + long had +37% median subs at small size; suggests 25-40% Shorts by upload count; big sudden shifts to Shorts did worse.
+- Use for us: the tutorial must be on the same topic as Shorts that already get views, or the link has nothing to match.
+Sources: https://support.google.com/youtube/answer/14075157 ; https://blog.youtube/creator-and-artist-stories/youtube-related-videos-traffic-guide/ ;
+https://air.io/en/audience-growth/do-youtube-shorts-help-your-long-form-videos-grow-data-from-18000-channels

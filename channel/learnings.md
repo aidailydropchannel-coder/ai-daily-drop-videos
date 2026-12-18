@@ -436,3 +436,13 @@
   scene, clearer headline "1 SENTENCE / PHOTO EDIT", bright phone stock for the flow card, cta headline at y 560.
 - Metricool: 025 PUBLISHED (YT XYAFgQtofIw), thumbnail accepted again. Subscribers 6 (16 Dec). Views week 8-14 Dec = 237
   (1-7 Dec = 156, +52%).
+
+## 2026-12-19 growth analysis (Sat) - see channel/analysis/2026-12-19.md
+- Views 3,195 lifetime (+80 in ~3 days of data); subscribers 6 (+1 on 16 Dec). Feed 99 views + search 175 in 10-18 Dec.
+- Best new: 024 GPT-Live "OLD VOICE IS GONE" 81% viewed, 48% engaged (record). Worst: 023 Nano Banana 3 "NOW IN KOREAN" 38%, 8 s:
+  real bright product media is not enough when the claim means nothing to the viewer (signal).
+- Pattern (12 Shorts): Gemini/Google median 45 views vs ChatGPT 83 vs other brands 156 -> Gemini max 1 Short every 2 weeks.
+- Long tutorials get no traffic (L003 3 views in 5 days). Sunday topic now follows our best Shorts' topics; Shorts name the
+  tutorial in the description and record `related_long`; owner asked to link Shorts via Studio "Related video" (Metricool can't).
+- 025 + 026 PUBLISHED (YT XYAFgQtofIw, sMoRcnwRZWE); no analytics yet. vidIQ 130 -> 115 credits; extension still not connected.
+- December post budget: 13 used; after L004, 4 Shorts, L005 and the 29 Dec Short = 20. 30 + 31 Dec Shorts go up by hand.

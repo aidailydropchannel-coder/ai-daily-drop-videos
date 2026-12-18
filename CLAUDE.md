@@ -154,6 +154,9 @@ Weekly news got 64 views; tutorials are searched for months. Pick the topic with
 "best free AI tools for students/<job>", "<tool> tutorial for beginners". Prefer high volume + low competition and a
 title that matches the search words exactly. Same engine and steps below; the chapters are the tutorial steps; show
 real results (max 2 generated images, quota permitting). Ignore the "AI News This Week" wording below for topic and title.
+Topic source (2026-12-19): choose among topics our best recent Shorts already cover (see performance.csv / latest.md: Canva AI,
+ChatGPT free features, free AI on your phone), so those Shorts can send viewers to it; the vidIQ check picks the exact search phrase.
+In the report, list the Shorts (title + YouTube id) the owner should link to the new tutorial with Studio's "Related video".
 Tutorial intro (2026-12-12, L002 kept only 9.5%): frame 0 = the finished result; intro <= 10 s; NO "in the next N minutes" line and
 NO sting or chapter card before step 1 (start step 1 by ~12 s); show the real app screen (official help-centre/newsroom screenshots,
 the `prompt` graphic, our own result) in the first 5 s and in every chapter - stock only as short cutaways. See channel/analysis/latest.md.

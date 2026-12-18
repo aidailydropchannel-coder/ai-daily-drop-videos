@@ -492,8 +492,9 @@
    "slot": "A",
    "slot_pkt": "2026-12-18T16:00",
    "metricool_post_id": 473399707,
-   "status": "scheduled",
-   "review": "FIX (5 applied once)"
+   "status": "published",
+   "review": "FIX (5 applied once)",
+   "youtube_id": "sMoRcnwRZWE"
   }
  ],
  "posts_this_month": {

@@ -125,3 +125,10 @@ compliance audit is approved (unaudited API uploads are locked to private, so it
   8 s bright and pleasant; the render warns on a dark run.
 - Subscribers stuck at 5: every end line gives a reason to follow ("a free AI tool every week").
 - Title style from outliers (signal): concrete task + Free + an honest no-catch note ("No Watermark", "On Your Phone").
+
+## Update 2026-12-19 (growth analysis: 3,195 views, 6 subscribers)
+- Biggest problem: the Sunday tutorials get almost no views (L003: 3 in 5 days, L002: 36 in 12 days) while Shorts reach ~3,000.
+  Funnel fix: the Sunday tutorial topic now comes from what our best Shorts already cover (Canva AI, ChatGPT free, free AI on your
+  phone), Shorts on that topic name the tutorial in the description, and the owner links them with Studio's "Related video".
+- Gemini/Google is a pattern now (12 Shorts, median 45 views vs ChatGPT 83, other brands 156): max 1 every 2 weeks.
+- The frame-0 claim must be a gain or loss for the viewer, not a feature spec (024 "old voice is gone" 81% vs 023 "now in Korean" 38%).

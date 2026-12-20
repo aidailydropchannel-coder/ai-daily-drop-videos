@@ -61,7 +61,11 @@
        "FULL DESIGN"
       ],
       "accent": 1
-     }
+     },
+     "clips": [
+      "g0_0_0.mp4@1",
+      "g0_0_1.mp4@1"
+     ]
     },
     {
      "say": "Here's exactly how to use it, step by step.",
@@ -70,6 +74,9 @@
        "url": "https://content-management-files.canva.com/a060c0cd-84c2-4e71-9e51-0ec084603262/Cora_LP_USP_01_4x3_V01.mp4",
        "q": "Canva Cora official product video 1"
       }
+     ],
+     "clips": [
+      "g0_1_0.mp4@1"
      ]
     }
    ]
@@ -91,7 +98,11 @@
       "icon": "spark",
       "title": "Free account",
       "subtitle": "Canva Free is all you need for this tutorial."
-     }
+     },
+     "clips": [
+      "g1_0_0.mp4@1",
+      "g1_0_1.mp4@1"
+     ]
     },
     {
      "say": "On the home page, look at the side panel, and select Cora. That's Canva's new AI assistant, and it replaces the old Canva AI.",
@@ -104,7 +115,10 @@
       "right": "Cora",
       "icon_left": "pin",
       "icon_right": "spark"
-     }
+     },
+     "clips": [
+      "g1_1_0.mp4@1"
+     ]
     },
     {
      "say": "Cora launched on December the eighth, and Canva says it's available on the Free plan, as well as Pro and Business.",
@@ -114,6 +128,10 @@
        "q": "Canva Cora templates official image"
       },
       "young woman smiling laptop"
+     ],
+     "clips": [
+      "g1_2_0.png",
+      "g1_2_1.mp4@1"
      ]
     },
     {
@@ -121,6 +139,10 @@
      "footage": [
       "man laptop cafe daylight",
       "calendar planner desk"
+     ],
+     "clips": [
+      "g1_3_0.mp4@1",
+      "g1_3_1.mp4@1"
      ]
     }
    ]
@@ -138,6 +160,10 @@
        "q": "Canva Cora official product video 2"
       },
       "woman typing laptop office"
+     ],
+     "clips": [
+      "g2_0_0.mp4@1",
+      "g2_0_1.mp4@1"
      ]
     },
     {
@@ -150,7 +176,11 @@
       "type": "prompt",
       "label": "TRY THIS PROMPT",
       "text": "6 slides about saving money for college students. Bright and simple."
-     }
+     },
+     "clips": [
+      "g2_1_0.mp4@1",
+      "g2_1_1.mp4@1"
+     ]
     },
     {
      "say": "Next to the prompt there's a mode menu: Standard, Premium and Ultra. Ultra isn't included on the free plan, and the options depend on your plan.",
@@ -162,33 +192,48 @@
       "icon": "gauge",
       "title": "Pick a mode",
       "subtitle": "Standard · Premium · Ultra (Ultra is paid only)"
-     }
+     },
+     "clips": [
+      "g2_2_0.mp4@1"
+     ]
     },
     {
      "say": "Prefer talking? Select the microphone icon, and say your prompt out loud instead of typing it.",
      "footage": [
       "woman talking phone smiling",
-      "man speaking microphone"
+      "woman speaking smartphone voice"
      ],
      "graphic": {
       "type": "feature",
       "icon": "mic",
       "title": "Speak your prompt",
       "subtitle": "Select the microphone icon next to the prompt box."
-     }
+     },
+     "clips": [
+      "g2_3_0.mp4@1",
+      "g2_3_1.mp4@1"
+     ]
     },
     {
      "say": "Click the plus icon to add a file up to ten megabytes, like your notes, or one of your Canva designs.",
      "footage": [
       "notebook notes desk",
       "documents folder office"
+     ],
+     "clips": [
+      "g2_4_0.mp4@1",
+      "g2_4_1.mp4@1"
      ]
     },
     {
      "say": "Press Enter, and Cora builds the design. It even keeps working if you close the tab.",
      "footage": [
-      "woman closing laptop smiling",
-      "coffee break office"
+      "woman laptop smiling bright",
+      "coffee cup laptop morning"
+     ],
+     "clips": [
+      "g2_5_0.mp4@1",
+      "g2_5_1.mp4@1"
      ]
     }
    ]
@@ -206,6 +251,10 @@
        "q": "Canva Cora edit screenshot"
       },
       "graphic designer computer screen"
+     ],
+     "clips": [
+      "g3_0_0.png",
+      "g3_0_1.mp4@1"
      ]
     },
     {
@@ -213,30 +262,44 @@
      "footage": [
       "designer working computer bright",
       "hand mouse computer"
+     ],
+     "clips": [
+      "g3_1_0.mp4@1",
+      "g3_1_1.mp4@1"
      ]
     },
     {
      "say": "Or let Cora do it. Select an element, open Cora in the side panel, and describe the change.",
      "footage": [
-      "woman pointing laptop screen"
+      "woman laptop office bright"
      ],
      "graphic": {
       "type": "prompt",
       "label": "TRY THIS PROMPT",
       "text": "Rewrite this paragraph to be shorter."
-     }
+     },
+     "clips": [
+      "g3_2_0.mp4@1"
+     ]
     },
     {
      "say": "You can change direction while it's working, too. Just send another message, like: make the colours warmer.",
      "footage": [
       "colorful paint palette",
       "sunset warm colors"
+     ],
+     "clips": [
+      "g3_3_0.mp4@1",
+      "g3_3_1.mp4@1"
      ]
     },
     {
      "say": "When you're happy, select Download to save it.",
      "footage": [
-      "happy woman laptop success"
+      "happy woman laptop"
+     ],
+     "clips": [
+      "g3_4_0.mp4@1"
      ]
     }
    ]
@@ -261,7 +324,11 @@
       "right": "Dream Lab",
       "icon_left": "pin",
       "icon_right": "spark"
-     }
+     },
+     "clips": [
+      "g4_0_0.png",
+      "g4_0_1.mp4@1"
+     ]
     },
     {
      "say": "Dream Lab puts more than fifteen AI models in one place, from Canva, OpenAI, MiniMax, ElevenLabs and more.",
@@ -278,38 +345,53 @@
       "suffix": "+",
       "label": "AI models in Dream Lab",
       "note": "Images · video · music"
-     }
+     },
+     "clips": [
+      "g4_1_0.mp4@1"
+     ]
     },
     {
      "say": "Type your idea, for example: a cosy reading corner with plants, in warm morning light. Keep the Image tab selected, and pick a model from the menu.",
      "footage": [
       "woman typing laptop cafe",
-      "cozy room plants sunlight"
+      "living room plants sunlight"
      ],
      "graphic": {
       "type": "prompt",
       "label": "TRY THIS PROMPT",
       "text": "A cosy reading corner with plants, in warm morning light."
-     }
+     },
+     "clips": [
+      "g4_2_0.mp4@1",
+      "g4_2_1.mp4@1"
+     ]
     },
     {
      "say": "Look for the little crown. No crown means anyone can use it, while you have AI allowance left. A gold crown means it needs a paid plan.",
      "footage": [
-      "golden crown",
-      "young man phone smiling"
+      "woman smiling smartphone",
+      "man smiling laptop"
      ],
      "graphic": {
       "type": "feature",
       "icon": "shield",
       "title": "No crown = free",
       "subtitle": "Gold crown = paid plan needed"
-     }
+     },
+     "clips": [
+      "g4_3_0.mp4@1",
+      "g4_3_1.mp4@1"
+     ]
     },
     {
      "say": "The default model is Canva Craft, and its medium quality works on every plan. You can make up to four images per prompt.",
      "footage": [
       "art gallery paintings",
-      "colorful abstract art"
+      "colorful painting art"
+     ],
+     "clips": [
+      "g4_4_0.mp4@1",
+      "g4_4_1.mp4@1"
      ]
     },
     {
@@ -317,6 +399,10 @@
      "footage": [
       "taking photo smartphone",
       "photographer camera park"
+     ],
+     "clips": [
+      "g4_5_0.mp4@1",
+      "g4_5_1.mp4@1"
      ]
     }
    ]
@@ -333,13 +419,20 @@
        "url": "https://content-management-files.canva.com/d206fdcd-ca60-47c9-a07d-71026c338c29/03_GenerateVideosinDreamLabwithSeedance.png",
        "q": "Canva Dream Lab Seedance video official"
       },
-      "film camera"
+      "video camera tripod outdoor"
+     ],
+     "clips": [
+      "g5_0_0.png",
+      "g5_0_1.mp4@1"
      ]
     },
     {
      "say": "Video models include Seedance, MiniMax, and Kling.",
      "footage": [
       "video editing computer"
+     ],
+     "clips": [
+      "g5_1_0.mp4@1"
      ]
     },
     {
@@ -347,13 +440,21 @@
      "footage": [
       "pigeons park",
       "city skyline day"
+     ],
+     "clips": [
+      "g5_2_0.mp4@1",
+      "g5_2_1.mp4@1"
      ]
     },
     {
      "say": "Then open the clip in the Canva editor to trim it, resize it, and add it to your design.",
      "footage": [
-      "video editor timeline",
+      "video editing laptop",
       "woman editing video laptop"
+     ],
+     "clips": [
+      "g5_3_0.mp4@1",
+      "g5_3_1.mp4@1"
      ]
     },
     {
@@ -363,7 +464,11 @@
        "url": "https://content-management-files.canva.com/8d02bcd9-72e1-44d8-86c8-890c5a10df41/Audio23x.png",
        "q": "Canva Dream Lab audio official"
       },
-      "headphones music listening"
+      "woman headphones smiling"
+     ],
+     "clips": [
+      "g5_4_0.png",
+      "g5_4_1.mp4@1"
      ]
     }
    ]
@@ -383,33 +488,51 @@
       "icon": "chart",
       "title": "Limited AI allowance",
       "subtitle": "Shared by Cora and Dream Lab on Canva Free"
-     }
+     },
+     "clips": [
+      "g6_0_0.mp4@1"
+     ]
     },
     {
      "say": "To make it last, ask for fewer images, shorter videos, or a cheaper model, like Lucid Origin.",
      "footage": [
       "hourglass sand",
       "checklist notebook pen"
+     ],
+     "clips": [
+      "g6_1_0.mp4@1",
+      "g6_1_1.mp4@1"
      ]
     },
     {
      "say": "If you need more, the paid Pro plan has a higher allowance, but you don't need it for anything in this tutorial.",
      "footage": [
       "young man laptop home daylight"
+     ],
+     "clips": [
+      "g6_2_0.mp4@1"
      ]
     },
     {
      "say": "Dream Lab works best with English prompts, and text inside images may come out in English.",
      "footage": [
-      "world map globe",
-      "woman reading tablet"
+      "people laptop smiling",
+      "woman tablet smiling"
+     ],
+     "clips": [
+      "g6_3_0.mp4@1",
+      "g6_3_1.mp4@1"
      ]
     },
     {
      "say": "And always check the result. AI can get facts and spellings wrong, so read every slide before you share it.",
      "footage": [
-      "woman reading laptop",
+      "proofreading document pen",
       "magnifying glass paper"
+     ],
+     "clips": [
+      "g6_4_0.mp4@1",
+      "g6_4_1.mp4@1"
      ]
     }
    ]
@@ -432,7 +555,10 @@
        "Video + music tabs",
        "Watch your AI allowance"
       ]
-     }
+     },
+     "clips": [
+      "g7_0_0.mp4@1"
+     ]
     }
    ]
   },

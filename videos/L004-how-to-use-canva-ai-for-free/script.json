@@ -7,7 +7,7 @@
  "music": "laniakea-the-grey-room-density-time",
  "title": "How to Use Canva AI for Free (2026 Step-by-Step Tutorial)",
  "description_intro": "How to use Canva AI for free, step by step: make a whole design from one prompt with Cora (Canva's new AI assistant), edit it with Cora, then create AI images, videos and music in Dream Lab, all on the Canva Free plan. Plus the free limits and how to make your AI allowance last.\n\nWhat will you make first: slides, images or a video? Tell us in the comments!\n\nNew AI tutorial every Sunday on our channel, plus new AI Shorts during the week. 🔔 Subscribe to AI Daily Drop.",
- "sources_text": "Sources:\n- Canva Newsroom, \"Meet Cora: your imagination has a new assistant\" (Dec 8, 2026): Cora for Canva Free, Pro and Business; Standard, Premium and Ultra\n- Canva Help Center, \"Using Cora\" and \"Edit designs with Ask Cora\" (checked Dec 20, 2026): side panel → Cora, modes vary by plan, uploads up to 10 MB, keeps working if you close the tab, Edit this design, Download\n- Canva Help Center, \"AI access\" + Pricing page (checked Dec 20, 2026): Free = limited AI allowance, no Ultra mode in Cora\n- Canva Help Center, \"Generate image, video, or audio with Dream Lab\" + canva.com/features/dream-lab (checked Dec 20, 2026): Home → More → Dream Lab, crowns, Canva Craft medium quality for everyone, up to 4 images, Lucid Origin, English prompts\n- 9to5Mac, \"Canva introduces Cora, its next-generation AI design agent\" (Dec 8, 2026); PetaPixel, \"Canva Relaunches Dream Lab for AI Video Generation\" (Dec 15, 2026): 15+ models, Free/Pro/Business\nProduct images and videos: Canva. Stock footage: Pixabay.",
+ "sources_text": "Sources:\n- Canva Newsroom, \"Meet Cora: your imagination has a new assistant\" (Dec 8, 2026): Cora for Canva Free, Pro and Business; Standard, Premium and Ultra\n- Canva Help Center, \"Using Cora\" and \"Edit designs with Ask Cora\" (checked Dec 20, 2026): side panel → Cora, modes vary by plan, uploads up to 10 MB, keeps working if you close the tab, Edit this design, Download; canva.com/canva-cora (Cora replaces Canva AI)\n- Canva Help Center, \"AI access\" + Pricing page (checked Dec 20, 2026): Free = limited AI allowance, no Ultra mode in Cora\n- Canva Help Center, \"Generate image, video, or audio with Dream Lab\" + canva.com/features/dream-lab (checked Dec 20, 2026): Home → More → Dream Lab, crowns, Canva Craft medium quality for everyone, up to 4 images, up to 16 reference images if the model supports them, Lucid Origin, English prompts\n- 9to5Mac, \"Canva introduces Cora, its next-generation AI design agent\" (Dec 8, 2026); PetaPixel, \"Canva Relaunches Dream Lab for AI Video Generation\" (Dec 15, 2026): 15+ models from Canva, OpenAI, ByteDance, Kuaishou, MiniMax, ElevenLabs and Meta; Free/Pro/Business\nProduct images and videos: Canva. Stock footage: Pixabay.",
  "hashtags": "#Canva #CanvaAI #AItools #CanvaTutorial #FreeAI",
  "tags": [
   "how to use canva ai",
@@ -35,7 +35,8 @@
   "https://www.canva.com/help/generate-with-dreamlab/",
   "https://www.canva.com/features/dream-lab/",
   "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
-  "https://petapixel.com/2026/12/15/canva-relaunches-dream-lab-for-ai-video-generation/"
+  "https://petapixel.com/2026/12/15/canva-relaunches-dream-lab-for-ai-video-generation/",
+  "https://www.canva.com/canva-cora/"
  ],
  "segments": [
   {
@@ -63,9 +64,10 @@
       "accent": 1
      },
      "clips": [
-      "g0_0_0.mp4@1",
-      "g0_0_1.mp4@1"
-     ]
+      "g1_2_0.png",
+      "g0_0_0.mp4@6"
+     ],
+     "clips_locked": true
     },
     {
      "say": "Here's exactly how to use it, step by step.",
@@ -76,8 +78,10 @@
       }
      ],
      "clips": [
-      "g0_1_0.mp4@1"
-     ]
+      "g0_1_0.mp4@0.3",
+      "g0_0_0.mp4@0.3"
+     ],
+     "clips_locked": true
     }
    ]
   },
@@ -102,7 +106,8 @@
      "clips": [
       "g1_0_0.mp4@1",
       "g1_0_1.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     },
     {
      "say": "On the home page, look at the side panel, and select Cora. That's Canva's new AI assistant, and it replaces the old Canva AI.",
@@ -117,8 +122,10 @@
       "icon_right": "spark"
      },
      "clips": [
-      "g1_1_0.mp4@1"
-     ]
+      "g4_1_0.mp4@0.3",
+      "g0_0_0.mp4@2.5"
+     ],
+     "clips_locked": true
     },
     {
      "say": "Cora launched on December the eighth, and Canva says it's available on the Free plan, as well as Pro and Business.",
@@ -130,9 +137,10 @@
       "young woman smiling laptop"
      ],
      "clips": [
-      "g1_2_0.png",
+      "g0_0_0.mp4@14",
       "g1_2_1.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     },
     {
      "say": "It's rolling out in stages, so if you don't see Cora yet, check again soon. You can also open it from inside any design.",
@@ -143,7 +151,8 @@
      "clips": [
       "g1_3_0.mp4@1",
       "g1_3_1.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     }
    ]
   },
@@ -162,9 +171,10 @@
       "woman typing laptop office"
      ],
      "clips": [
-      "g2_0_0.mp4@1",
+      "g2_0_0.mp4@3",
       "g2_0_1.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     },
     {
      "say": "Be specific: what it is, who it's for, and the style. For example: six slides about saving money, for college students, bright and simple.",
@@ -180,7 +190,8 @@
      "clips": [
       "g2_1_0.mp4@1",
       "g2_1_1.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     },
     {
      "say": "Next to the prompt there's a mode menu: Standard, Premium and Ultra. Ultra isn't included on the free plan, and the options depend on your plan.",
@@ -194,8 +205,10 @@
       "subtitle": "Standard · Premium · Ultra (Ultra is paid only)"
      },
      "clips": [
+      "g0_0_0.mp4@26.3",
       "g2_2_0.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     },
     {
      "say": "Prefer talking? Select the microphone icon, and say your prompt out loud instead of typing it.",
@@ -212,7 +225,8 @@
      "clips": [
       "g2_3_0.mp4@1",
       "g2_3_1.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     },
     {
      "say": "Click the plus icon to add a file up to ten megabytes, like your notes, or one of your Canva designs.",
@@ -221,9 +235,10 @@
       "documents folder office"
      ],
      "clips": [
-      "g2_4_0.mp4@1",
+      "g0_1_0.mp4@3",
       "g2_4_1.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     },
     {
      "say": "Press Enter, and Cora builds the design. It even keeps working if you close the tab.",
@@ -232,9 +247,10 @@
       "coffee cup laptop morning"
      ],
      "clips": [
-      "g2_5_0.mp4@1",
+      "g0_0_0.mp4@8",
       "g2_5_1.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     }
    ]
   },
@@ -255,7 +271,8 @@
      "clips": [
       "g3_0_0.png",
       "g3_0_1.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     },
     {
      "say": "Every part stays editable. Click any text or picture, and change it by hand, like any Canva design.",
@@ -264,9 +281,10 @@
       "hand mouse computer"
      ],
      "clips": [
-      "g3_1_0.mp4@1",
-      "g3_1_1.mp4@1"
-     ]
+      "g0_0_0.mp4@12",
+      "g3_1_0.mp4@1"
+     ],
+     "clips_locked": true
     },
     {
      "say": "Or let Cora do it. Select an element, open Cora in the side panel, and describe the change.",
@@ -279,8 +297,10 @@
       "text": "Rewrite this paragraph to be shorter."
      },
      "clips": [
-      "g3_2_0.mp4@1"
-     ]
+      "g0_0_0.mp4@36",
+      "g3_1_1.mp4@1"
+     ],
+     "clips_locked": true
     },
     {
      "say": "You can change direction while it's working, too. Just send another message, like: make the colours warmer.",
@@ -291,7 +311,8 @@
      "clips": [
       "g3_3_0.mp4@1",
       "g3_3_1.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     },
     {
      "say": "When you're happy, select Download to save it.",
@@ -299,8 +320,9 @@
       "happy woman laptop"
      ],
      "clips": [
-      "g3_4_0.mp4@1"
-     ]
+      "g0_0_0.mp4@20"
+     ],
+     "clips_locked": true
     }
    ]
   },
@@ -328,7 +350,8 @@
      "clips": [
       "g4_0_0.png",
       "g4_0_1.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     },
     {
      "say": "Dream Lab puts more than fifteen AI models in one place, from Canva, OpenAI, MiniMax, ElevenLabs and more.",
@@ -347,8 +370,9 @@
       "note": "Images · video · music"
      },
      "clips": [
-      "g4_1_0.mp4@1"
-     ]
+      "g4_1_0.mp4@2"
+     ],
+     "clips_locked": true
     },
     {
      "say": "Type your idea, for example: a cosy reading corner with plants, in warm morning light. Keep the Image tab selected, and pick a model from the menu.",
@@ -362,9 +386,10 @@
       "text": "A cosy reading corner with plants, in warm morning light."
      },
      "clips": [
-      "g4_2_0.mp4@1",
-      "g4_2_1.mp4@1"
-     ]
+      "g0_0_1c.mp4@20",
+      "g4_2_0.mp4@1"
+     ],
+     "clips_locked": true
     },
     {
      "say": "Look for the little crown. No crown means anyone can use it, while you have AI allowance left. A gold crown means it needs a paid plan.",
@@ -379,9 +404,9 @@
       "subtitle": "Gold crown = paid plan needed"
      },
      "clips": [
-      "g4_3_0.mp4@1",
-      "g4_3_1.mp4@1"
-     ]
+      "g0_0_1c.mp4@66"
+     ],
+     "clips_locked": true
     },
     {
      "say": "The default model is Canva Craft, and its medium quality works on every plan. You can make up to four images per prompt.",
@@ -390,9 +415,10 @@
       "colorful painting art"
      ],
      "clips": [
-      "g4_4_0.mp4@1",
-      "g4_4_1.mp4@1"
-     ]
+      "g0_0_1c.mp4@84",
+      "g0_0_1c.mp4@86"
+     ],
+     "clips_locked": true
     },
     {
      "say": "Got a photo you like? Add it as a reference image, and Dream Lab uses it to guide the result. Some models take up to sixteen of them.",
@@ -401,9 +427,10 @@
       "photographer camera park"
      ],
      "clips": [
-      "g4_5_0.mp4@1",
-      "g4_5_1.mp4@1"
-     ]
+      "g4_5_1.mp4@1",
+      "g4_5_0.mp4@4"
+     ],
+     "clips_locked": true
     }
    ]
   },
@@ -423,8 +450,9 @@
      ],
      "clips": [
       "g5_0_0.png",
-      "g5_0_1.mp4@1"
-     ]
+      "g0_0_1c.mp4@48"
+     ],
+     "clips_locked": true
     },
     {
      "say": "Video models include Seedance, MiniMax, and Kling.",
@@ -432,8 +460,9 @@
       "video editing computer"
      ],
      "clips": [
-      "g5_1_0.mp4@1"
-     ]
+      "g5_0_0.png"
+     ],
+     "clips_locked": true
     },
     {
      "say": "In Canva's own demo, three prompts turned a woman feeding pigeons in the park into her riding a giant pigeon dragon over the city.",
@@ -442,9 +471,11 @@
       "city skyline day"
      ],
      "clips": [
-      "g5_2_0.mp4@1",
-      "g5_2_1.mp4@1"
-     ]
+      "g0_0_1c.mp4@26",
+      "g0_0_1c.mp4@32.5",
+      "g0_0_1c.mp4@38"
+     ],
+     "clips_locked": true
     },
     {
      "say": "Then open the clip in the Canva editor to trim it, resize it, and add it to your design.",
@@ -453,9 +484,10 @@
       "woman editing video laptop"
      ],
      "clips": [
-      "g5_3_0.mp4@1",
-      "g5_3_1.mp4@1"
-     ]
+      "g5_3_1.mp4@1",
+      "g0_0_1c.mp4@50"
+     ],
+     "clips_locked": true
     },
     {
      "say": "The Audio tab makes music, too. Describe the mood and the genre, and add your own lyrics if you like.",
@@ -468,8 +500,9 @@
      ],
      "clips": [
       "g5_4_0.png",
-      "g5_4_1.mp4@1"
-     ]
+      "g0_0_1c.mp4@12"
+     ],
+     "clips_locked": true
     }
    ]
   },
@@ -490,8 +523,10 @@
       "subtitle": "Shared by Cora and Dream Lab on Canva Free"
      },
      "clips": [
-      "g6_0_0.mp4@1"
-     ]
+      "g6_0_0.mp4@1",
+      "g4_1_0.mp4@0.5"
+     ],
+     "clips_locked": true
     },
     {
      "say": "To make it last, ask for fewer images, shorter videos, or a cheaper model, like Lucid Origin.",
@@ -500,9 +535,10 @@
       "checklist notebook pen"
      ],
      "clips": [
-      "g6_1_0.mp4@1",
+      "g0_0_1c.mp4@64.3",
       "g6_1_1.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     },
     {
      "say": "If you need more, the paid Pro plan has a higher allowance, but you don't need it for anything in this tutorial.",
@@ -510,8 +546,9 @@
       "young man laptop home daylight"
      ],
      "clips": [
-      "g6_2_0.mp4@1"
-     ]
+      "g6_3_0.mp4@1"
+     ],
+     "clips_locked": true
     },
     {
      "say": "Dream Lab works best with English prompts, and text inside images may come out in English.",
@@ -520,9 +557,9 @@
       "woman tablet smiling"
      ],
      "clips": [
-      "g6_3_0.mp4@1",
       "g6_3_1.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     },
     {
      "say": "And always check the result. AI can get facts and spellings wrong, so read every slide before you share it.",
@@ -531,9 +568,10 @@
       "magnifying glass paper"
      ],
      "clips": [
-      "g6_4_0.mp4@1",
-      "g6_4_1.mp4@1"
-     ]
+      "g6_4_1.mp4@1",
+      "g0_0_0.mp4@40"
+     ],
+     "clips_locked": true
     }
    ]
   },
@@ -557,8 +595,9 @@
       ]
      },
      "clips": [
-      "g7_0_0.mp4@1"
-     ]
+      "g0_0_1c.mp4@84"
+     ],
+     "clips_locked": true
     }
    ]
   },
@@ -579,5 +618,73 @@
    ]
   }
  ],
- "chapter_label": "STEP"
+ "chapter_label": "STEP",
+ "thumbs": [
+  {
+   "name": "A",
+   "idea": "result-first: Canva's own AI video result (pigeon dragon) + text-to-video benefit",
+   "lines": [
+    "TEXT TO",
+    "VIDEO"
+   ],
+   "accent": 1,
+   "accent_color": "yellow",
+   "badge": "FREE",
+   "hero": {
+    "type": "image",
+    "src": "g0_0_1c.mp4@36.3"
+   }
+  },
+  {
+   "name": "B",
+   "idea": "one prompt -> full design, Cora design result hero",
+   "lines": [
+    "1 PROMPT",
+    "FULL DESIGN"
+   ],
+   "accent": 1,
+   "accent_color": "yellow",
+   "badge": "FREE",
+   "hero": {
+    "type": "image",
+    "src": "g1_2_0.png"
+   }
+  },
+  {
+   "name": "C",
+   "idea": "giant $0 + icons (L002/L003 winner style)",
+   "lines": [
+    "CANVA AI",
+    "FOR $0"
+   ],
+   "accent": 1,
+   "accent_color": "yellow",
+   "badge": "FREE",
+   "hero": {
+    "type": "number",
+    "text": "$0",
+    "icons": [
+     "spark",
+     "pen",
+     "film",
+     "mic"
+    ],
+    "font": 360,
+    "cx": 975,
+    "cy": 300
+   }
+  }
+ ],
+ "thumb_choice": "B",
+ "chapters": [
+  "00:00 Intro",
+  "00:10 Step 1: Open Cora, Canva's AI",
+  "00:40 Step 2: Make a design from one prompt",
+  "01:27 Step 3: Edit the design with Cora",
+  "02:00 Step 4: Free AI images in Dream Lab",
+  "02:53 Step 5: AI videos and music",
+  "03:29 Step 6: Free limits and tips",
+  "04:07 Recap"
+ ],
+ "description": "How to use Canva AI for free, step by step: make a whole design from one prompt with Cora (Canva's new AI assistant), edit it with Cora, then create AI images, videos and music in Dream Lab, all on the Canva Free plan. Plus the free limits and how to make your AI allowance last.\n\nWhat will you make first: slides, images or a video? Tell us in the comments!\n\nNew AI tutorial every Sunday on our channel, plus new AI Shorts during the week. 🔔 Subscribe to AI Daily Drop.\n\nChapters:\n00:00 Intro\n00:10 Step 1: Open Cora, Canva's AI\n00:40 Step 2: Make a design from one prompt\n01:27 Step 3: Edit the design with Cora\n02:00 Step 4: Free AI images in Dream Lab\n02:53 Step 5: AI videos and music\n03:29 Step 6: Free limits and tips\n04:07 Recap\n\nSources:\n- Canva Newsroom, \"Meet Cora: your imagination has a new assistant\" (Dec 8, 2026): Cora for Canva Free, Pro and Business; Standard, Premium and Ultra\n- Canva Help Center, \"Using Cora\" and \"Edit designs with Ask Cora\" (checked Dec 20, 2026): side panel → Cora, modes vary by plan, uploads up to 10 MB, keeps working if you close the tab, Edit this design, Download; canva.com/canva-cora (Cora replaces Canva AI)\n- Canva Help Center, \"AI access\" + Pricing page (checked Dec 20, 2026): Free = limited AI allowance, no Ultra mode in Cora\n- Canva Help Center, \"Generate image, video, or audio with Dream Lab\" + canva.com/features/dream-lab (checked Dec 20, 2026): Home → More → Dream Lab, crowns, Canva Craft medium quality for everyone, up to 4 images, up to 16 reference images if the model supports them, Lucid Origin, English prompts\n- 9to5Mac, \"Canva introduces Cora, its next-generation AI design agent\" (Dec 8, 2026); PetaPixel, \"Canva Relaunches Dream Lab for AI Video Generation\" (Dec 15, 2026): 15+ models from Canva, OpenAI, ByteDance, Kuaishou, MiniMax, ElevenLabs and Meta; Free/Pro/Business\nProduct images and videos: Canva. Stock footage: Pixabay.\n\n#Canva #CanvaAI #AItools #CanvaTutorial #FreeAI"
 }

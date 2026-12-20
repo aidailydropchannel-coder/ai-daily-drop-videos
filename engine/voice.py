@@ -25,7 +25,7 @@ _LEX = LEXICONS["us"]
 # Extra pronunciations for brand / tech words (misaki symbols: A=eɪ I=aɪ O=oʊ W=aʊ Y=ɔɪ).
 CUSTOM = {
     "a": "ɐ", "A": "ɐ",
-    "AI": "ˈAˈI", "AIs": "ˈAˈIz", "ChatGPT": "ʧˈæt ʤˌiˌpiˈti", "GPT": "ʤˌiˌpiˈti", "Canva": "kˈænvə", "NotebookLM": "nˈOtbʊk ˌɛlˈɛm", "PDFs": "pˌidˌiˈɛfs", "PDF": "pˌidˌiˈɛf", "waitlist": "wˈAtlˌɪst", "Cora": "kˈɔɹə", "Canva's": "kˈænvəz",
+    "AI": "ˈAˈI", "AIs": "ˈAˈIz", "ChatGPT": "ʧˈæt ʤˌiˌpiˈti", "GPT": "ʤˌiˌpiˈti", "Canva": "kˈænvə", "NotebookLM": "nˈOtbʊk ˌɛlˈɛm", "PDFs": "pˌidˌiˈɛfs", "PDF": "pˌidˌiˈɛf", "waitlist": "wˈAtlˌɪst", "Cora": "kˈɔɹə", "Canva's": "kˈænvəz", "ElevenLabs": "ɪlˈɛvənlˌæbz",
     "Microsoft": "mˈIkɹəsˌɔft", "OpenAI": "ˈOpᵊn ˌAˈI", "Claude": "klˈɔd", "Anthropic": "ænθɹˈɑpɪk",
     "Gemini": "ʤˈɛmᵻnI", "Midjourney": "mˈɪdʤˌɜɹni", "Nvidia": "ɛnvˈɪdiə",
     "NVIDIA": "ɛnvˈɪdiə", "app": "ˈæp", "apps": "ˈæps", "API": "ˌAˌpiˈI",

@@ -1,0 +1,457 @@
+{
+ "id": "L004-how-to-use-canva-ai-for-free",
+ "format": "long",
+ "episode": 4,
+ "voice": "bm_george",
+ "speed": 1.04,
+ "music": "laniakea-the-grey-room-density-time",
+ "title": "How to Use Canva AI for Free (2026 Step-by-Step Tutorial)",
+ "description_intro": "How to use Canva AI for free, step by step: make a whole design from one prompt with Cora (Canva's new AI assistant), edit it with Cora, then create AI images, videos and music in Dream Lab, all on the Canva Free plan. Plus the free limits and how to make your AI allowance last.\n\nWhat will you make first: slides, images or a video? Tell us in the comments!\n\nNew AI tutorial every Sunday on our channel, plus new AI Shorts during the week. 🔔 Subscribe to AI Daily Drop.",
+ "sources_text": "Sources:\n- Canva Newsroom, \"Meet Cora: your imagination has a new assistant\" (Dec 8, 2026): Cora for Canva Free, Pro and Business; Standard, Premium and Ultra\n- Canva Help Center, \"Using Cora\" and \"Edit designs with Ask Cora\" (checked Dec 20, 2026): side panel → Cora, modes vary by plan, uploads up to 10 MB, keeps working if you close the tab, Edit this design, Download\n- Canva Help Center, \"AI access\" + Pricing page (checked Dec 20, 2026): Free = limited AI allowance, no Ultra mode in Cora\n- Canva Help Center, \"Generate image, video, or audio with Dream Lab\" + canva.com/features/dream-lab (checked Dec 20, 2026): Home → More → Dream Lab, crowns, Canva Craft medium quality for everyone, up to 4 images, Lucid Origin, English prompts\n- 9to5Mac, \"Canva introduces Cora, its next-generation AI design agent\" (Dec 8, 2026); PetaPixel, \"Canva Relaunches Dream Lab for AI Video Generation\" (Dec 15, 2026): 15+ models, Free/Pro/Business\nProduct images and videos: Canva. Stock footage: Pixabay.",
+ "hashtags": "#Canva #CanvaAI #AItools #CanvaTutorial #FreeAI",
+ "tags": [
+  "how to use canva ai",
+  "how to use canva ai for free",
+  "canva ai tutorial",
+  "canva ai",
+  "canva ai free",
+  "canva cora",
+  "canva dream lab",
+  "canva ai video",
+  "canva ai video generator",
+  "canva ai image generator",
+  "how to use canva",
+  "canva tutorial for beginners",
+  "free ai tools",
+  "AI tutorial"
+ ],
+ "first_comment": "Quick poll: what do you make in Canva most? 1) School slides 2) Social posts 3) Videos 4) Business designs 👇",
+ "sources": [
+  "https://canva.com/newsroom/news/cora-ai-creative-partner/",
+  "https://www.canva.com/help/using-cora/",
+  "https://www.canva.com/help/edit-designs-with-ask-cora/",
+  "https://www.canva.com/en/help/ai-access/",
+  "https://www.canva.com/en/pricing/",
+  "https://www.canva.com/help/generate-with-dreamlab/",
+  "https://www.canva.com/features/dream-lab/",
+  "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+  "https://petapixel.com/2026/12/15/canva-relaunches-dream-lab-for-ai-video-generation/"
+ ],
+ "segments": [
+  {
+   "kind": "cold_open",
+   "lines": [
+    {
+     "say": "This is Canva AI on the free plan: whole designs, images, and even videos, from one sentence.",
+     "footage": [
+      {
+       "url": "https://content-management-files.canva.com/1d0008a4-e90d-42ee-90d9-19f848b7c562/CoraLaunchDoctypesVideo.mp4",
+       "q": "Canva Cora official design types video"
+      },
+      {
+       "url": "https://content-management-files.canva.com/7e9a4e2b-f9c7-4caa-b599-7b885bc16b38/BRCA26062_Canva-Stitch-50-MB-MetaMastered_90_16x9_FINAL_V01.mp4",
+       "q": "Canva Dream Lab official launch video"
+      }
+     ],
+     "graphic": {
+      "type": "headline",
+      "kicker": "CANVA AI · FREE",
+      "lines": [
+       "ONE PROMPT",
+       "FULL DESIGN"
+      ],
+      "accent": 1
+     }
+    },
+    {
+     "say": "Here's exactly how to use it, step by step.",
+     "footage": [
+      {
+       "url": "https://content-management-files.canva.com/a060c0cd-84c2-4e71-9e51-0ec084603262/Cora_LP_USP_01_4x3_V01.mp4",
+       "q": "Canva Cora official product video 1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "Step 1: Open Cora, Canva's AI",
+   "short": "OPEN CORA",
+   "card": false,
+   "lines": [
+    {
+     "say": "Step one: go to canva dot com, and sign up or log in with a free account.",
+     "footage": [
+      "woman laptop home daylight",
+      "hands typing laptop keyboard"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "spark",
+      "title": "Free account",
+      "subtitle": "Canva Free is all you need for this tutorial."
+     }
+    },
+    {
+     "say": "On the home page, look at the side panel, and select Cora. That's Canva's new AI assistant, and it replaces the old Canva AI.",
+     "footage": [
+      "laptop screen website bright"
+     ],
+     "graphic": {
+      "type": "flow",
+      "left": "Home",
+      "right": "Cora",
+      "icon_left": "pin",
+      "icon_right": "spark"
+     }
+    },
+    {
+     "say": "Cora launched on December the eighth, and Canva says it's available on the Free plan, as well as Pro and Business.",
+     "footage": [
+      {
+       "url": "https://content-management-files.canva.com/2c30fcd4-f904-4eda-b097-a927d83923b7/03CreatorMadeTemplates.png",
+       "q": "Canva Cora templates official image"
+      },
+      "young woman smiling laptop"
+     ]
+    },
+    {
+     "say": "It's rolling out in stages, so if you don't see Cora yet, check again soon. You can also open it from inside any design.",
+     "footage": [
+      "man laptop cafe daylight",
+      "calendar planner desk"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "Step 2: Make a design from one prompt",
+   "short": "PROMPT",
+   "lines": [
+    {
+     "say": "Step two: tell Cora what you want. Type a prompt, or pick a suggested design type, like a presentation or a social post.",
+     "footage": [
+      {
+       "url": "https://content-management-files.canva.com/53a92a4e-cf0a-4d2d-a780-8514977a4040/Cora_LP_USP_02_4x3_V01.mp4",
+       "q": "Canva Cora official product video 2"
+      },
+      "woman typing laptop office"
+     ]
+    },
+    {
+     "say": "Be specific: what it is, who it's for, and the style. For example: six slides about saving money, for college students, bright and simple.",
+     "footage": [
+      "piggy bank coins",
+      "college students laptop"
+     ],
+     "graphic": {
+      "type": "prompt",
+      "label": "TRY THIS PROMPT",
+      "text": "6 slides about saving money for college students. Bright and simple."
+     }
+    },
+    {
+     "say": "Next to the prompt there's a mode menu: Standard, Premium and Ultra. Ultra isn't included on the free plan, and the options depend on your plan.",
+     "footage": [
+      "person thinking laptop"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "gauge",
+      "title": "Pick a mode",
+      "subtitle": "Standard · Premium · Ultra (Ultra is paid only)"
+     }
+    },
+    {
+     "say": "Prefer talking? Select the microphone icon, and say your prompt out loud instead of typing it.",
+     "footage": [
+      "woman talking phone smiling",
+      "man speaking microphone"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "mic",
+      "title": "Speak your prompt",
+      "subtitle": "Select the microphone icon next to the prompt box."
+     }
+    },
+    {
+     "say": "Click the plus icon to add a file up to ten megabytes, like your notes, or one of your Canva designs.",
+     "footage": [
+      "notebook notes desk",
+      "documents folder office"
+     ]
+    },
+    {
+     "say": "Press Enter, and Cora builds the design. It even keeps working if you close the tab.",
+     "footage": [
+      "woman closing laptop smiling",
+      "coffee break office"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "Step 3: Edit the design with Cora",
+   "short": "EDIT",
+   "lines": [
+    {
+     "say": "Step three: make it yours. Below the result, select Edit this design, and it opens in the normal Canva editor.",
+     "footage": [
+      {
+       "url": "https://content-management-files.canva.com/965e0ccc-f0b7-4e7c-9b20-2dfafb8730fb/16_9USP-Editanythinganytime.png",
+       "q": "Canva Cora edit screenshot"
+      },
+      "graphic designer computer screen"
+     ]
+    },
+    {
+     "say": "Every part stays editable. Click any text or picture, and change it by hand, like any Canva design.",
+     "footage": [
+      "designer working computer bright",
+      "hand mouse computer"
+     ]
+    },
+    {
+     "say": "Or let Cora do it. Select an element, open Cora in the side panel, and describe the change.",
+     "footage": [
+      "woman pointing laptop screen"
+     ],
+     "graphic": {
+      "type": "prompt",
+      "label": "TRY THIS PROMPT",
+      "text": "Rewrite this paragraph to be shorter."
+     }
+    },
+    {
+     "say": "You can change direction while it's working, too. Just send another message, like: make the colours warmer.",
+     "footage": [
+      "colorful paint palette",
+      "sunset warm colors"
+     ]
+    },
+    {
+     "say": "When you're happy, select Download to save it.",
+     "footage": [
+      "happy woman laptop success"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "Step 4: Free AI images in Dream Lab",
+   "short": "IMAGES",
+   "lines": [
+    {
+     "say": "Step four: AI images. On the Canva home page, select More, then Dream Lab.",
+     "footage": [
+      {
+       "url": "https://content-management-files.canva.com/ac64d9b3-f0e3-4894-8986-0c64f7574f53/Images23x.png",
+       "q": "Canva Dream Lab images official"
+      },
+      "man using laptop home"
+     ],
+     "graphic": {
+      "type": "flow",
+      "left": "More",
+      "right": "Dream Lab",
+      "icon_left": "pin",
+      "icon_right": "spark"
+     }
+    },
+    {
+     "say": "Dream Lab puts more than fifteen AI models in one place, from Canva, OpenAI, MiniMax, ElevenLabs and more.",
+     "footage": [
+      {
+       "url": "https://content-management-files.canva.com/535960d0-3438-41b7-9777-4042315860b6/DreamLabEntryDemo.mp4",
+       "q": "Canva Dream Lab official demo"
+      }
+     ],
+     "graphic": {
+      "type": "stat",
+      "value": 15,
+      "prefix": "",
+      "suffix": "+",
+      "label": "AI models in Dream Lab",
+      "note": "Images · video · music"
+     }
+    },
+    {
+     "say": "Type your idea, for example: a cosy reading corner with plants, in warm morning light. Keep the Image tab selected, and pick a model from the menu.",
+     "footage": [
+      "woman typing laptop cafe",
+      "cozy room plants sunlight"
+     ],
+     "graphic": {
+      "type": "prompt",
+      "label": "TRY THIS PROMPT",
+      "text": "A cosy reading corner with plants, in warm morning light."
+     }
+    },
+    {
+     "say": "Look for the little crown. No crown means anyone can use it, while you have AI allowance left. A gold crown means it needs a paid plan.",
+     "footage": [
+      "golden crown",
+      "young man phone smiling"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "shield",
+      "title": "No crown = free",
+      "subtitle": "Gold crown = paid plan needed"
+     }
+    },
+    {
+     "say": "The default model is Canva Craft, and its medium quality works on every plan. You can make up to four images per prompt.",
+     "footage": [
+      "art gallery paintings",
+      "colorful abstract art"
+     ]
+    },
+    {
+     "say": "Got a photo you like? Add it as a reference image, and Dream Lab uses it to guide the result. Some models take up to sixteen of them.",
+     "footage": [
+      "taking photo smartphone",
+      "photographer camera park"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "Step 5: AI videos and music",
+   "short": "VIDEO",
+   "lines": [
+    {
+     "say": "Step five: video. Switch to the Video tab, describe what should happen, and choose the length, the shape, and whether it has sound.",
+     "footage": [
+      {
+       "url": "https://content-management-files.canva.com/d206fdcd-ca60-47c9-a07d-71026c338c29/03_GenerateVideosinDreamLabwithSeedance.png",
+       "q": "Canva Dream Lab Seedance video official"
+      },
+      "film camera"
+     ]
+    },
+    {
+     "say": "Video models include Seedance, MiniMax, and Kling.",
+     "footage": [
+      "video editing computer"
+     ]
+    },
+    {
+     "say": "In Canva's own demo, three prompts turned a woman feeding pigeons in the park into her riding a giant pigeon dragon over the city.",
+     "footage": [
+      "pigeons park",
+      "city skyline day"
+     ]
+    },
+    {
+     "say": "Then open the clip in the Canva editor to trim it, resize it, and add it to your design.",
+     "footage": [
+      "video editor timeline",
+      "woman editing video laptop"
+     ]
+    },
+    {
+     "say": "The Audio tab makes music, too. Describe the mood and the genre, and add your own lyrics if you like.",
+     "footage": [
+      {
+       "url": "https://content-management-files.canva.com/8d02bcd9-72e1-44d8-86c8-890c5a10df41/Audio23x.png",
+       "q": "Canva Dream Lab audio official"
+      },
+      "headphones music listening"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "title": "Step 6: Free limits and tips",
+   "short": "LIMITS",
+   "lines": [
+    {
+     "say": "Step six: the limits. The free plan has a limited AI allowance, shared by Cora and Dream Lab. Canva doesn't publish the exact number.",
+     "footage": [
+      "wallet coins table"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "chart",
+      "title": "Limited AI allowance",
+      "subtitle": "Shared by Cora and Dream Lab on Canva Free"
+     }
+    },
+    {
+     "say": "To make it last, ask for fewer images, shorter videos, or a cheaper model, like Lucid Origin.",
+     "footage": [
+      "hourglass sand",
+      "checklist notebook pen"
+     ]
+    },
+    {
+     "say": "If you need more, the paid Pro plan has a higher allowance, but you don't need it for anything in this tutorial.",
+     "footage": [
+      "young man laptop home daylight"
+     ]
+    },
+    {
+     "say": "Dream Lab works best with English prompts, and text inside images may come out in English.",
+     "footage": [
+      "world map globe",
+      "woman reading tablet"
+     ]
+    },
+    {
+     "say": "And always check the result. AI can get facts and spellings wrong, so read every slide before you share it.",
+     "footage": [
+      "woman reading laptop",
+      "magnifying glass paper"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "recap",
+   "lines": [
+    {
+     "say": "Quick recap. Cora for designs, Ask Cora to edit them, and Dream Lab for images, video and music, all on the free plan, with limits.",
+     "footage": [
+      "sunny city timelapse"
+     ],
+     "graphic": {
+      "type": "bullets",
+      "title": "CANVA AI FOR FREE",
+      "items": [
+       "Home → Cora: design from 1 prompt",
+       "Edit this design + Cora",
+       "More → Dream Lab: images",
+       "Video + music tabs",
+       "Watch your AI allowance"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "lines": [
+    {
+     "say": "What will you make first: slides, images, or a video? Tell me in the comments. And subscribe to AI Daily Drop, for a new AI tutorial every Sunday.",
+     "footage": [],
+     "graphic": {
+      "type": "cta",
+      "lines": [
+       "What will you",
+       "make first?"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "chapter_label": "STEP"
+}

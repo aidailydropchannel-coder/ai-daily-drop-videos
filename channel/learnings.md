@@ -446,3 +446,20 @@
   tutorial in the description and record `related_long`; owner asked to link Shorts via Studio "Related video" (Metricool can't).
 - 025 + 026 PUBLISHED (YT XYAFgQtofIw, sMoRcnwRZWE); no analytics yet. vidIQ 130 -> 115 credits; extension still not connected.
 - December post budget: 13 used; after L004, 4 Shorts, L005 and the 29 Dec Short = 20. 30 + 31 Dec Shorts go up by hand.
+
+## 2026-12-20 Sunday - L004 "How to Use Canva AI for Free (2026 Step-by-Step Tutorial)" (Sun 20 Dec 21:00 PKT, Metricool 476682610)
+- Topic from our best Shorts (022 Canva Cora, 025 Dream Lab), per rule F. vidIQ (5 credits, 115 -> 110): "how to use canva ai" 73/47
+  ~80k/month +32% (IN 30%, US 15%, PH 11%); "canva ai tutorial" 74/49 (PK 17%); "canva ai video" 80/18 ~245k (low competition:
+  a good future tutorial/Short topic, but check which video models are free first).
+- Canva help pages fetch fine after a WebSearch hit. Free plan: "limited AI allowance" (no number published), no Ultra mode in Cora;
+  Dream Lab crowns: none = anyone, grey = in your plan, gold = upgrade; Canva Craft medium quality for everyone.
+- No Cloudinary image generated: a Canva tutorial must show Canva's own output, so all product shots are Canva's official media
+  (Cora doctypes 4K mp4 45 s, Dream Lab launch mp4 92 s, 4 PNGs). Dream Lab launch video has burned-in captions at the bottom:
+  pre-cropped copy g0_0_1c.mp4 (crop=1700:956:110:0, scale 1920x1080) so they don't clash with our captions.
+- Pixabay retries often return the SAME clip for similar words (fan woman, office woman, paint, fireplace came back twice):
+  change the subject, not just adjectives, or reuse official footage at another timestamp.
+- Headline graphic dims the footage: a dim/dark shot (dragon) at frame 0 looks murky. Use a bright, busy-colour result (template grid).
+- Review FIX (5, applied once): see state.json long_videos L004 "review". Thumbnail B chosen (bright templates hero, benefit the first
+  30 s pays off); A "TEXT TO VIDEO" rejected because video only comes at 2:53 and some video models need a paid plan.
+- Render 268 s (04:28), -14.2 LUFS, true peak -4.3 dBFS, 91 MB after the 2-pass fit. Step 1 at 0:10, no sting.
+- Metricool: views 13-17 Dec = 121 (24, 6, 21, 53, 17), 18-19 Dec not in yet; subscribers 6. December posts: 14 of 20 used.

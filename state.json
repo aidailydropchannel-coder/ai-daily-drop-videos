@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 1,
+ "next_music_index": 2,
  "videos": [
   {
    "id": "001v2",
@@ -409,7 +409,8 @@
    "status": "published",
    "title": "Canva Cora: Free AI That Designs Slides and Posts 🎨",
    "review": "FIX (applied: payoff scene uses Cora chat screenshot instead of the empty white UI, no reused hook clip, reversed sharp laptop-closing shot, sharper daylight shots in scene 4, note over prompt box removed)",
-   "youtube_id": "rlusaTNmncQ"
+   "youtube_id": "rlusaTNmncQ",
+   "related_long": "L004-how-to-use-canva-ai-for-free"
   },
   {
    "id": "023-gemini-nano-banana-3",
@@ -475,7 +476,8 @@
    "cloudinary": "ai-daily-drop/025-canva-dream-lab",
    "thumbnail": "ai-daily-drop/025-canva-dream-lab-thumb",
    "review": "FIX (applied: clip 2 at 1 s = dragon close-up instead of washed-out UI, Seedance scene full-screen slow zoom instead of small card, thumbnail from a clean dragon frame (logo no longer on the inset), brighter frame 0, title 'Free AI Turned Pigeons Into a Dragon')",
-   "youtube_id": "XYAFgQtofIw"
+   "youtube_id": "XYAFgQtofIw",
+   "related_long": "L004-how-to-use-canva-ai-for-free"
   },
   {
    "id": "026-meta-muse-video-2",
@@ -499,7 +501,7 @@
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 13
+  "2026-12": 14
  },
  "hook_styles": [
   "shock-claim",
@@ -569,9 +571,33 @@
    "thumbnail": "ai-daily-drop/L003-best-free-ai-tools-for-students-thumb",
    "review": "FIX (applied: frame-0 Canva clip shifted so the prompt bar no longer hits the headline; official Gemini Notebook quiz image + Grammarly press-kit logo added; 'marketing' whiteboard + repeated shot removed; bright recap shot; thumbnail '4 AI TOOLS FOR STUDY' with 4 icons; citation claim rewritten to Google Help wording + source)",
    "youtube_id": "AwaSuESVpvk"
+  },
+  {
+   "id": "L004-how-to-use-canva-ai-for-free",
+   "episode": 4,
+   "format": "tutorial",
+   "title": "How to Use Canva AI for Free (2026 Step-by-Step Tutorial)",
+   "topic": "Search tutorial: Canva Free AI step by step: open Cora (side panel), design from one prompt (modes, mic, + upload 10 MB), edit (Edit this design + Cora), Dream Lab images (More → Dream Lab, crowns, Canva Craft medium, 4 images, references), video + music tabs, free allowance limits + tips. Facts: Canva Newsroom Cora (8 Dec), Canva Help (Using Cora, Ask Cora, AI access, Dream Lab), canva.com/canva-cora, features/dream-lab, 9to5Mac, PetaPixel",
+   "keyword": "how to use canva ai (vidIQ 20 Dec: volume 73, competition 47, ~80k/month, +32%, IN 30% US 15% PH 11%); related 'canva ai tutorial' 74/49 ~88k (PK 17%), 'canva ai video' 80/18 ~245k, 'canva ai video generator' 74/25 ~95k, 'canva ai' 89/54 ~960k",
+   "length_s": 268.2,
+   "voice": "bm_george",
+   "music": "laniakea-the-grey-room-density-time",
+   "thumbnail_choice": "B",
+   "ai_image": null,
+   "slot_pkt": "2026-12-20T21:00",
+   "status": "scheduled",
+   "metricool_post_id": 476682610,
+   "metricool_uuid": "-3087789212079862353",
+   "cloudinary": "ai-daily-drop/L004-how-to-use-canva-ai-for-free",
+   "thumbnail": "ai-daily-drop/L004-how-to-use-canva-ai-for-free-thumb",
+   "related_shorts": [
+    "022-canva-cora-free (rlusaTNmncQ)",
+    "025-canva-dream-lab (XYAFgQtofIw)"
+   ],
+   "review": "FIX (applied: bright Cora templates grid at frame 0 instead of dim dragon, thumbnail B '1 PROMPT FULL DESIGN' with templates hero instead of A 'TEXT TO VIDEO', Seedance UI on the video-models line, allowance chapter shows Dream Lab model menu, sources added for 'replaces Canva AI', model makers and 16 reference images)"
   }
  ],
- "next_long_number": 4,
+ "next_long_number": 5,
  "series_counters": {
   "Free AI Tool": 3,
   "3 AI Tools You Missed": 1

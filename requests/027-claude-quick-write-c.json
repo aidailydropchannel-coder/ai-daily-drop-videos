@@ -1,0 +1,20 @@
+{
+ "id": "027-claude-quick-write-c",
+ "items": [
+  {
+   "name": "s0_1",
+   "q": "woman video call laptop smiling",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "q": "man talking headset computer",
+   "kind": "video"
+  },
+  {
+   "name": "s1_1",
+   "q": "woman speaking microphone desk",
+   "kind": "video"
+  }
+ ]
+}

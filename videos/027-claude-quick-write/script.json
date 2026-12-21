@@ -44,9 +44,10 @@
      "url": "https://assets.claude.com/e5cf3765a7265a7d23dfe873635afcb1fa37ce21.gif",
      "q": "Anthropic official Quick write demo"
     },
-    "woman talking laptop smiling"
+    "woman video call laptop smiling"
    ],
    "clips": [
+    "s0_0.mp4@1",
     "s0_1.mp4@1"
    ]
   },
@@ -57,8 +58,8 @@
    "prompt": "Let's meet at 3, actually, make it 4.",
    "say": "Just hold one key and talk: let's meet at three, actually, make it four.",
    "footage": [
-    "man speaking laptop office",
-    "businessman headset computer"
+    "man talking headset computer",
+    "woman speaking microphone desk"
    ],
    "clips": [
     "s1_0.mp4@1",
@@ -89,7 +90,9 @@
      "q": "Anthropic official Quick write demo"
     }
    ],
-   "clips": []
+   "clips": [
+    "s3_0.mp4@1"
+   ]
   },
   {
    "type": "stat",

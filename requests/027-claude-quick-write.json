@@ -1,0 +1,47 @@
+{
+ "id": "027-claude-quick-write",
+ "items": [
+  {
+   "name": "s0_0",
+   "url": "https://assets.claude.com/e5cf3765a7265a7d23dfe873635afcb1fa37ce21.gif",
+   "q": "Anthropic official Quick write demo",
+   "kind": "url"
+  },
+  {
+   "name": "s0_1",
+   "q": "woman talking laptop smiling",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "q": "man speaking laptop office",
+   "kind": "video"
+  },
+  {
+   "name": "s1_1",
+   "q": "businessman headset computer",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "woman reading laptop happy",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "url": "https://assets.claude.com/e5cf3765a7265a7d23dfe873635afcb1fa37ce21.gif",
+   "q": "Anthropic official Quick write demo",
+   "kind": "url"
+  },
+  {
+   "name": "s5_0",
+   "q": "young man laughing laptop",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "student girl laptop home",
+   "kind": "video"
+  }
+ ]
+}

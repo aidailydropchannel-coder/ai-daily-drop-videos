@@ -1,0 +1,78 @@
+{
+ "id": "027-claude-quick-write",
+ "format": "demo",
+ "voice": "bf_emma",
+ "speed": 1.15,
+ "music": "singularity-the-grey-room-density-time",
+ "accent": "lime",
+ "series": "Free AI Tool #4",
+ "title": "Claude Now Types for You in Almost Any App (Free) 🎙️",
+ "description": "Claude now types for you in almost any app, for free: Anthropic added Quick write (beta) to the Claude desktop app on December 17, 2026.\nHold one key, talk, and Claude types a cleaned-up version wherever your cursor is: in Anthropic's example, \"Let's meet at 3, actually, make it 4\" becomes \"Let's meet at 4.\" A second shortcut asks Claude to draft or edit text, like a quick email reply. It works on Mac, Windows and Linux, and Claude dictation now supports 60 languages. Quick write is on the Free, Pro, Max and Ultra plans (rolling out gradually, not on Team or Enterprise yet). Turn it on in the Claude desktop app: Settings → Desktop app → Dictate anywhere. It does not type into terminals or password fields.\nNew AI tutorial every Sunday on our channel.\n\nTalk or type: which is faster for you? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for a free AI tool every week.\n\nSource: Anthropic (claude.com), \"Talk instead of type with Claude in more apps and languages\" (December 17, 2026) + Claude Help Center, \"Use quick write in Claude Desktop\"; The Decoder, \"Claude's new Quick Write feature lets you dictate into almost any desktop app\" (December 17, 2026); Notebookcheck (December 18, 2026). Product demo: Anthropic. Stock footage: Pixabay.\n\n#AItools #AInews #Shorts #Claude #VoiceTyping",
+ "tags": ["Claude", "Claude Quick Write", "Claude AI", "Anthropic", "AI dictation", "voice typing", "speech to text free", "free AI tools", "Claude desktop app", "AI news"],
+ "sources": [
+  "https://claude.com/resources/articles/talk-instead-of-type",
+  "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop",
+  "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+  "https://www.notebookcheck.net/Claude-quick-write-dictates-into-any-app-What-Anthropic-keeps.1482408.0.html"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "CLAUDE · FREE",
+   "headline": ["JUST TALK.", "IT TYPES."],
+   "accent_line": 1,
+   "headline_y": 340,
+   "kicker_y": 270,
+   "hook_cut": 1.0,
+   "say": "Claude can now type for you in almost any app, for free.",
+   "footage": [
+    {"url": "https://assets.claude.com/e5cf3765a7265a7d23dfe873635afcb1fa37ce21.gif", "q": "Anthropic official Quick write demo"},
+    "woman talking laptop smiling"
+   ]
+  },
+  {
+   "type": "prompt",
+   "kicker": "HOLD ONE KEY",
+   "label": "YOU SAY",
+   "prompt": "Let's meet at 3, actually, make it 4.",
+   "say": "Just hold one key and talk: let's meet at three, actually, make it four.",
+   "footage": ["man speaking laptop office", "businessman headset computer"]
+  },
+  {
+   "type": "prompt",
+   "kicker": "CLEANED UP",
+   "label": "CLAUDE TYPES",
+   "prompt": "Let's meet at 4.",
+   "say": "Claude types the clean version: let's meet at four.",
+   "footage": ["woman reading laptop happy"]
+  },
+  {
+   "type": "result",
+   "label": "WRITE FOR ME",
+   "note": "Anthropic's demo · drafts an email reply",
+   "say": "Another key even drafts a whole email reply for you.",
+   "footage": [
+    {"url": "https://assets.claude.com/e5cf3765a7265a7d23dfe873635afcb1fa37ce21.gif", "q": "Anthropic official Quick write demo"}
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 60,
+   "suffix": "",
+   "label": "LANGUAGES",
+   "note": "Mac · Windows · Linux",
+   "say": "It works in sixty languages, on Mac, Windows and Linux."
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR TURN",
+   "headline": ["Talk or", "type?"],
+   "headline_y": 560,
+   "say": "Talk or type? Follow for a free AI tool every week.",
+   "footage": ["young man laughing laptop", "student girl laptop home"]
+  }
+ ],
+ "first_comment": "Would you use voice typing at work or school? Yes or no 👇",
+ "thumb": {"lines": ["JUST TALK", "CLAUDE", "TYPES IT"], "accent": 1, "badge": "FREE"},
+ "hook_style": "you-can-now"
+}

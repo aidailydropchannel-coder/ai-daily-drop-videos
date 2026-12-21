@@ -93,9 +93,15 @@ def main():
                 if item.get("kind") == "url":
                     # official product/press image or video from the company's own newsroom / media kit
                     ext = item["url"].split("?")[0].rsplit(".", 1)[-1].lower()
-                    ext = ext if ext in ("jpg", "jpeg", "png", "webp", "mp4") else "jpg"
+                    ext = ext if ext in ("jpg", "jpeg", "png", "webp", "mp4", "gif") else "jpg"
                     dest = out / f"{item['name']}.{ext}"
                     download(item["url"], dest, timeout=30, deadline=120)
+                    if ext == "gif":  # official animated GIF (2026-12-21): convert to mp4 so the engine can use it
+                        mp4 = out / f"{item['name']}.mp4"
+                        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(dest), "-movflags", "faststart",
+                                        "-pix_fmt", "yuv420p", "-vf", "scale=trunc(iw/2)*2:trunc(ih/2)*2",
+                                        "-c:v", "libx264", "-crf", "16", str(mp4)], check=True)
+                        dest.unlink(); dest = mp4
                     manifest.append({"name": item["name"], "q": item.get("q", ""), "file": dest.name, "kind": "url",
                                      "source": item["url"]})
                     print("ok", item["name"], item["url"]); continue

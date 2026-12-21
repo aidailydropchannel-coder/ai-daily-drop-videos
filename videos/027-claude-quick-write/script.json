@@ -6,8 +6,8 @@
  "music": "singularity-the-grey-room-density-time",
  "accent": "lime",
  "series": "Free AI Tool #4",
- "title": "Claude Now Types for You in Almost Any App (Free) 🎙️",
- "description": "Claude now types for you in almost any app, for free: Anthropic added Quick write (beta) to the Claude desktop app on December 17, 2026.\nHold one key, talk, and Claude types a cleaned-up version wherever your cursor is: in Anthropic's example, \"Let's meet at 3, actually, make it 4\" becomes \"Let's meet at 4.\" A second shortcut asks Claude to draft or edit text, like a quick email reply. It works on Mac, Windows and Linux, and Claude dictation now supports 60 languages. Quick write is on the Free, Pro, Max and Ultra plans (rolling out gradually, not on Team or Enterprise yet). Turn it on in the Claude desktop app: Settings → Desktop app → Dictate anywhere. It does not type into terminals or password fields.\nNew AI tutorial every Sunday on our channel.\n\nTalk or type: which is faster for you? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for a free AI tool every week.\n\nSource: Anthropic (claude.com), \"Talk instead of type with Claude in more apps and languages\" (December 17, 2026) + Claude Help Center, \"Use quick write in Claude Desktop\"; The Decoder, \"Claude's new Quick Write feature lets you dictate into almost any desktop app\" (December 17, 2026); Notebookcheck (December 18, 2026). Product demo: Anthropic. Stock footage: Pixabay.\n\n#AItools #AInews #Shorts #Claude #VoiceTyping",
+ "title": "Claude Types for You in Almost Any Computer App (Free) 🎙️",
+ "description": "Claude now types for you in almost any app on your computer, for free: Anthropic added Quick write (beta) to the Claude desktop app on December 17, 2026.\nHold one key, talk, and Claude types a cleaned-up version wherever your cursor is: in Anthropic's example, \"Let's meet at 3, actually, make it 4\" becomes \"Let's meet at 4.\" A second shortcut asks Claude to draft or edit text, like a quick email reply. It works on Mac, Windows and Linux, and Claude dictation now supports 60 languages. Quick write is on the Free, Pro, Max and Ultra plans (rolling out gradually, not on Team or Enterprise yet). Turn it on in the Claude desktop app: Settings → Desktop app → Dictate anywhere. It does not type into terminals or password fields.\nNew AI tutorial every Sunday on our channel.\n\nTalk or type: which is faster for you? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for a free AI tool every week.\n\nSource: Anthropic (claude.com), \"Talk instead of type with Claude in more apps and languages\" (December 17, 2026) + Claude Help Center, \"Use quick write in Claude Desktop\"; The Decoder, \"Claude's new Quick Write feature lets you dictate into almost any desktop app\" (December 17, 2026); Notebookcheck (December 18, 2026). Product demo: Anthropic. Stock footage: Pixabay.\n\n#AItools #AInews #Shorts #Claude #VoiceTyping",
  "tags": [
   "Claude",
   "Claude Quick Write",
@@ -29,7 +29,7 @@
  "scenes": [
   {
    "type": "hook",
-   "kicker": "CLAUDE · FREE",
+   "kicker": "CLAUDE DESKTOP · FREE",
    "headline": [
     "JUST TALK.",
     "IT TYPES."
@@ -38,7 +38,7 @@
    "headline_y": 340,
    "kicker_y": 270,
    "hook_cut": 1.0,
-   "say": "Claude can now type for you in almost any app, for free.",
+   "say": "Claude can now type for you in almost any app on your computer, for free.",
    "footage": [
     {
      "url": "https://assets.claude.com/e5cf3765a7265a7d23dfe873635afcb1fa37ce21.gif",
@@ -48,7 +48,7 @@
    ],
    "clips": [
     "gif_hook.mp4@5.6",
-    "s0_1v.mp4@0.5"
+    "s5_0.mp4@1"
    ]
   },
   {
@@ -58,12 +58,13 @@
    "prompt": "Let's meet at 3, actually, make it 4.",
    "say": "Just hold one key and talk. Say: let's meet at three, actually, make it four.",
    "footage": [
-    "woman talking to laptop",
-    "man dictating computer"
+    {
+     "url": "https://assets.claude.com/e5cf3765a7265a7d23dfe873635afcb1fa37ce21.gif",
+     "q": "Anthropic official Quick write demo"
+    }
    ],
    "clips": [
-    "s5_1.mp4@0.5",
-    "s0_1v.mp4@3"
+    "gif_p.mp4@0.6"
    ]
   },
   {
@@ -73,10 +74,10 @@
    "prompt": "Let's meet at 4.",
    "say": "Claude types the clean version for you: let's meet at four.",
    "footage": [
-    "woman reading laptop happy"
+    "woman typing laptop home"
    ],
    "clips": [
-    "s5_0.mp4@4"
+    "s5_1.mp4@6"
    ]
   },
   {
@@ -91,7 +92,7 @@
     }
    ],
    "clips": [
-    "gif_r.mp4@4.8"
+    "gif_r.mp4@4.6"
    ]
   },
   {

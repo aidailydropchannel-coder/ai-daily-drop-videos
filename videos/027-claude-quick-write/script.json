@@ -47,8 +47,8 @@
     "woman video call laptop smiling"
    ],
    "clips": [
-    "s0_0.mp4@1",
-    "s0_1.mp4@1"
+    "gif_hook.mp4@5.6",
+    "s0_1v.mp4@0.5"
    ]
   },
   {
@@ -56,14 +56,14 @@
    "kicker": "HOLD ONE KEY",
    "label": "YOU SAY",
    "prompt": "Let's meet at 3, actually, make it 4.",
-   "say": "Just hold one key and talk: let's meet at three, actually, make it four.",
+   "say": "Just hold one key and talk. Say: let's meet at three, actually, make it four.",
    "footage": [
-    "man talking headset computer",
-    "woman speaking microphone desk"
+    "woman talking to laptop",
+    "man dictating computer"
    ],
    "clips": [
-    "s1_0.mp4@1",
-    "s1_1.mp4@1"
+    "s5_1.mp4@0.5",
+    "s0_1v.mp4@3"
    ]
   },
   {
@@ -71,19 +71,19 @@
    "kicker": "CLEANED UP",
    "label": "CLAUDE TYPES",
    "prompt": "Let's meet at 4.",
-   "say": "Claude types the clean version: let's meet at four.",
+   "say": "Claude types the clean version for you: let's meet at four.",
    "footage": [
     "woman reading laptop happy"
    ],
    "clips": [
-    "s2_0.mp4@1"
+    "s5_0.mp4@4"
    ]
   },
   {
    "type": "result",
    "label": "WRITE FOR ME",
    "note": "Anthropic's demo · drafts an email reply",
-   "say": "Another key even drafts a whole email reply for you.",
+   "say": "And a second key even drafts a whole email reply for you.",
    "footage": [
     {
      "url": "https://assets.claude.com/e5cf3765a7265a7d23dfe873635afcb1fa37ce21.gif",
@@ -91,7 +91,7 @@
     }
    ],
    "clips": [
-    "s3_0.mp4@1"
+    "gif_r.mp4@4.8"
    ]
   },
   {
@@ -100,7 +100,7 @@
    "suffix": "",
    "label": "LANGUAGES",
    "note": "Mac · Windows · Linux",
-   "say": "It works in sixty languages, on Mac, Windows and Linux."
+   "say": "Dictation works in sixty languages, on Mac, Windows and Linux."
   },
   {
    "type": "cta",
@@ -116,8 +116,8 @@
     "student girl laptop home"
    ],
    "clips": [
-    "s5_0.mp4@1",
-    "s5_1.mp4@1"
+    "s2_0.mp4@2",
+    "gif_v.mp4@16"
    ]
   }
  ],

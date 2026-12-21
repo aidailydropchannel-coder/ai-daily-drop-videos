@@ -1,0 +1,15 @@
+{
+ "id": "027-claude-quick-write-d",
+ "items": [
+  {
+   "name": "s1_0",
+   "q": "woman talking to laptop",
+   "kind": "video"
+  },
+  {
+   "name": "s1_1",
+   "q": "man dictating computer",
+   "kind": "video"
+  }
+ ]
+}

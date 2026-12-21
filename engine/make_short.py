@@ -64,6 +64,10 @@ def stock(vid, retry="", only=None):
     for m in man:
         if "file" in m:
             sh("curl", "-sSL", "-o", str(bd / "stock" / m["file"]), base + m["file"])
+            if m["file"].endswith(".gif"):  # official GIF -> mp4 for the engine (2026-12-21)
+                g = bd / "stock" / m["file"]; m["file"] = m["file"][:-4] + ".mp4"
+                sh("ffmpeg", "-loglevel", "error", "-y", "-i", str(g), "-pix_fmt", "yuv420p",
+                   "-vf", "scale=trunc(iw/2)*2:trunc(ih/2)*2", "-c:v", "libx264", "-crf", "16", str(bd / "stock" / m["file"]))
             print("ok ", m["name"], m["q"], "|", (m.get("tags") or "")[:80])
         else:
             print("ERR", m["name"], m["q"], m.get("error"))

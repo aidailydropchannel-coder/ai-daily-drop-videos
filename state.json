@@ -3,7 +3,7 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 1,
+ "next_voice_index": 0,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 2,
+ "next_music_index": 3,
  "videos": [
   {
    "id": "001v2",
@@ -497,11 +497,33 @@
    "status": "published",
    "review": "FIX (5 applied once)",
    "youtube_id": "sMoRcnwRZWE"
+  },
+  {
+   "id": "027-claude-quick-write",
+   "title": "Claude Types for You in Almost Any Computer App (Free) 🎙️",
+   "format": "demo (official Anthropic demo GIF, no generation: Cloudinary quota 50/50)",
+   "pillar": "free-ai-tool",
+   "series": "Free AI Tool #4",
+   "story": "Claude Quick write (beta, 17 Dec 2026): hold a key, talk, Claude types cleaned-up text in almost any desktop app ('Let's meet at 3, actually, make it 4' -> 'Let's meet at 4.'); second shortcut drafts/edits; Mac/Windows/Linux; Free, Pro, Max, Ultra; dictation 60 languages (claude.com 'Talk instead of type' + Claude Help Center; The Decoder 17 Dec, Notebookcheck 18 Dec)",
+   "hook_style": "you-can-now",
+   "voice": "bf_emma",
+   "music": "singularity-the-grey-room-density-time",
+   "accent": "lime",
+   "headline_y": 340,
+   "length_s": 22.8,
+   "slot": "A",
+   "slot_pkt": "2026-12-22T16:00",
+   "metricool_post_id": 479117130,
+   "metricool_uuid": "-1826201572906088581",
+   "cloudinary": "ai-daily-drop/027-claude-quick-write",
+   "thumbnail": "ai-daily-drop/027-claude-quick-write-thumb",
+   "status": "scheduled",
+   "review": "FIX (applied once: 1 s cut to a bright face instead of a blank wall, scene 1 shows Claude's own dictation pill instead of an off-topic fan shot, no repeated stock clip, 'desktop / on your computer' in kicker, voice and title, result note clear of the GIF's toast)"
   }
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 14
+  "2026-12": 15
  },
  "hook_styles": [
   "shock-claim",
@@ -511,7 +533,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 27,
+ "next_video_number": 28,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",
@@ -599,7 +621,7 @@
  ],
  "next_long_number": 5,
  "series_counters": {
-  "Free AI Tool": 3,
+  "Free AI Tool": 4,
   "3 AI Tools You Missed": 1
  },
  "long_voice": "bm_george",
@@ -611,7 +633,7 @@
   "orange",
   "cyan"
  ],
- "next_accent_index": 2,
+ "next_accent_index": 3,
  "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake.",
  "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 16 Dec 2026, get-usage-details). Still 0 left: use official product example media (023, 025) or NEWS until it resets."
 }

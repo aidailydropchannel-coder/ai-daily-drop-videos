@@ -463,3 +463,18 @@
   30 s pays off); A "TEXT TO VIDEO" rejected because video only comes at 2:53 and some video models need a paid plan.
 - Render 268 s (04:28), -14.2 LUFS, true peak -4.3 dBFS, 91 MB after the 2-pass fit. Step 1 at 0:10, no sting.
 - Metricool: views 13-17 Dec = 121 (24, 6, 21, 53, 17), 18-19 Dec not in yet; subscribers 6. December posts: 14 of 20 used.
+
+## 2026-12-21 (Mon night) - 027 Claude Quick Write (DEMO, Tue 22 Dec 16:00 PKT, Metricool 479117130)
+- Research: no big free consumer launch on 19-21 Dec; ChatGPT GPT-Live-1.2 (18 Dec) live video is paid only and voice was 024.
+  Picked Claude Quick write (17 Dec, free plan, desktop) - Claude is on the rule-5 preferred list; Gemini still paused until 29 Dec.
+- Cloudinary image generation still 50/50 (get-usage-details 21 Dec): DEMO used Anthropic's official demo GIF (claude.com article).
+- Stock robot: official GIFs are now kept as .gif on the runner (the runner has NO ffmpeg - the first try failed) and
+  `make_short.py stock` converts them to mp4 locally. assets.claude.com is not reachable from the sandbox; the robot fetches it fine.
+- Landscape UI GIFs (1080x608) look tiny after the 9:16 centre crop: pre-make vertical copies (tight crop around the UI that
+  matters, scale to 1080 wide, pad with the UI colour 0xC6D4E1 at the y the scene needs). Frame 0 detail stays ~1.1 (flat UI).
+- Pixabay has no "person talking to a laptop" clips (3 tries: beach couple, office men, woman on phone). Show the product's own
+  dictation UI instead of stock for "talk" scenes.
+- Review FIX (5, applied once): blank wall at the 1 s cut, off-topic/dark stock in 2-8 s, repeated clip, "almost any app" must say
+  desktop/computer (Shorts viewers are on phones), note over the GIF's toast. Length 22.8 s.
+- Metricool: 026 + L004 PUBLISHED (L004 YT JrBRWfhw_9I). Views 14-18 Dec: 6, 21, 53, 17, 107 (18 Dec, 026 day); subscribers 6.
+  December posts: 15 of 20 used.

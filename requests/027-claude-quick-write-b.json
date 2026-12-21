@@ -1,0 +1,17 @@
+{
+ "id": "027-claude-quick-write-b",
+ "items": [
+  {
+   "name": "s0_0",
+   "url": "https://assets.claude.com/e5cf3765a7265a7d23dfe873635afcb1fa37ce21.gif",
+   "q": "Anthropic official Quick write demo",
+   "kind": "url"
+  },
+  {
+   "name": "s3_0",
+   "url": "https://assets.claude.com/e5cf3765a7265a7d23dfe873635afcb1fa37ce21.gif",
+   "q": "Anthropic official Quick write demo",
+   "kind": "url"
+  }
+ ]
+}

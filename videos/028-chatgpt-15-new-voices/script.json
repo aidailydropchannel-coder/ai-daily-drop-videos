@@ -36,7 +36,7 @@
    ],
    "accent_line": 0,
    "headline_y": 560,
-   "hook_cut": 1.0,
+   "hook_cut": 0.9,
    "say": "ChatGPT just got fifteen new voices, and free users get them too.",
    "footage": [
     "woman talking smartphone smiling",
@@ -44,8 +44,8 @@
     "woman laughing talking phone daylight"
    ],
    "clips": [
-    "s0_1.mp4@1",
-    "s0_2.mp4@1"
+    "s0_2.mp4@1",
+    "s2_0.mp4@1"
    ]
   },
   {
@@ -75,7 +75,7 @@
     "tourists map city smiling"
    ],
    "clips": [
-    "s2_0.mp4@1"
+    "s1_0.mp4@2"
    ]
   },
   {
@@ -103,7 +103,7 @@
     "finger touching phone screen closeup"
    ],
    "clips": [
-    "s4_0.mp4@0"
+    "s0_1.mp4@7"
    ]
   },
   {
@@ -113,7 +113,7 @@
     "Which",
     "voice?"
    ],
-   "headline_y": 380,
+   "headline_y": 560,
    "say": "Which voice will you pick? Follow for free AI tools weekly.",
    "footage": [
     "couple selfie beach sunny",

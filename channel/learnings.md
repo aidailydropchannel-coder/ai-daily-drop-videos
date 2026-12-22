@@ -478,3 +478,18 @@
   desktop/computer (Shorts viewers are on phones), note over the GIF's toast. Length 22.8 s.
 - Metricool: 026 + L004 PUBLISHED (L004 YT JrBRWfhw_9I). Views 14-18 Dec: 6, 21, 53, 17, 107 (18 Dec, 026 day); subscribers 6.
   December posts: 15 of 20 used.
+
+## 2026-12-22 (Tue night) - 028 ChatGPT 15 new voices (NEWS, Wed 23 Dec 16:00 PKT, Metricool 481083755)
+- Research: quiet news days (19-22 Dec): Claude Opus/Sonnet 5.6 (model names = niche, and Claude was 027), Meta Muse lawsuit
+  (legal, skip), ChatGPT "Your Year" recap NOT launched for 2026 (gulfnews/findskill, as of 21 Dec). Picked the 18 Dec GPT-Live-1.2
+  update angle that 024 did not cover: 15 new voices for Free incl. an Indian English accent (our IN/PK audience).
+- No official OpenAI video; the only still ("Live video in ChatGPT Voice") is dark, has burned-in text and shows a PAID feature,
+  so it was left out: stock opener (render warns "stock-only opener"; accepted, frame 0 brightness 104).
+- Two similar "woman on phone" clips give only ~18 change at the 1 s cut: the clip-2 shot must differ in subject/composition
+  (couple close-up gave 22.6).
+- Pixabay retries again returned the same clips for "earbuds/phone" words (3 duplicates); "grandmother video call tablet" returned a
+  green-screen SUBSCRIBE button, "tourists map city" a night fountain.
+- Review FIX (5, applied once): grim call-centre close-up in 1-5 s, glum frame 0, stat over a text-heavy departure board,
+  CTA headline over the pill/face, low-effort grey prompt background. Length 24.2 s.
+- Metricool: 027 PUBLISHED (YT aSBqas3DNrE). Views 16-19 Dec: 53, 17, 107, 37 (20-21 Dec not in yet); subscribers 6.
+  December posts: 16 of 20 used (24 + 25 Dec Shorts, L005 27 Dec, 29 Dec Short = 20; 30 + 31 Dec by hand).

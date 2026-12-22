@@ -3,7 +3,7 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 0,
+ "next_voice_index": 1,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 3,
+ "next_music_index": 4,
  "videos": [
   {
    "id": "001v2",
@@ -517,13 +517,36 @@
    "metricool_uuid": "-1826201572906088581",
    "cloudinary": "ai-daily-drop/027-claude-quick-write",
    "thumbnail": "ai-daily-drop/027-claude-quick-write-thumb",
+   "status": "published",
+   "review": "FIX (applied once: 1 s cut to a bright face instead of a blank wall, scene 1 shows Claude's own dictation pill instead of an off-topic fan shot, no repeated stock clip, 'desktop / on your computer' in kicker, voice and title, result note clear of the GIF's toast)",
+   "youtube_id": "aSBqas3DNrE"
+  },
+  {
+   "id": "028-chatgpt-15-new-voices",
+   "title": "ChatGPT Now Has 15 New Voices, Even on Free 🎙️",
+   "format": "news",
+   "pillar": "ai-trick",
+   "story": "ChatGPT GPT-Live-1.2 update (18 Dec 2026): 15 new voices incl. Free/Go (English UK/India/Australia/Ireland, Egyptian Arabic, Mandarin, Spanish (Spain), Turkish) -> 41 voices in 11 languages; Free/Go default voice model GPT-Live-1.2 Quip (smarter, better audio perception); live video paid only; gradual rollout (OpenAI 'Introducing GPT-Live-1.2' 18 Dec; Gizbot 20 Dec; aDigitalBoom)",
+   "hook_style": "number",
+   "voice": "am_michael",
+   "music": "fascination-gregory-allison",
+   "accent": "orange",
+   "headline_y": 560,
+   "length_s": 24.2,
+   "slot": "A",
+   "slot_pkt": "2026-12-23T16:00",
+   "metricool_post_id": 481083755,
+   "metricool_uuid": "-6835725726898107116",
+   "cloudinary": "ai-daily-drop/028-chatgpt-15-new-voices",
+   "thumbnail": "ai-daily-drop/028-chatgpt-15-new-voices-thumb",
    "status": "scheduled",
-   "review": "FIX (applied once: 1 s cut to a bright face instead of a blank wall, scene 1 shows Claude's own dictation pill instead of an off-topic fan shot, no repeated stock clip, 'desktop / on your computer' in kicker, voice and title, result note clear of the GIF's toast)"
+   "related_long": "L002-how-to-use-chatgpt-for-free",
+   "review": "FIX (applied once: bright smiling woman at frame 0 + bright couple at the 0.9 s cut instead of grim call-centre close-up, stat '41' no longer over an airport departure board, CTA headline lowered to 560 off the YOUR TURN pill and face, prompt scene on a bright smiling phone user instead of a grey hand)"
   }
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 15
+  "2026-12": 16
  },
  "hook_styles": [
   "shock-claim",
@@ -533,7 +556,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 28,
+ "next_video_number": 29,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",
@@ -633,7 +656,7 @@
   "orange",
   "cyan"
  ],
- "next_accent_index": 3,
+ "next_accent_index": 4,
  "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake.",
  "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 16 Dec 2026, get-usage-details). Still 0 left: use official product example media (023, 025) or NEWS until it resets."
 }

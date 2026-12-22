@@ -1,0 +1,35 @@
+{
+ "id": "028-chatgpt-15-new-voices-b",
+ "items": [
+  {
+   "name": "s0_1",
+   "q": "woman earbuds talking phone street",
+   "kind": "video"
+  },
+  {
+   "name": "s0_2",
+   "q": "young man phone call sunny",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "crowd people walking city day",
+   "kind": "video"
+  },
+  {
+   "name": "s2_1",
+   "q": "group friends laughing park",
+   "kind": "video"
+  },
+  {
+   "name": "s3_1",
+   "q": "woman smiling earbuds phone",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "man using phone sofa daylight",
+   "kind": "video"
+  }
+ ]
+}

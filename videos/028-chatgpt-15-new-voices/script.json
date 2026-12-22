@@ -1,0 +1,121 @@
+{
+ "id": "028-chatgpt-15-new-voices",
+ "format": "news",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "music": "fascination-gregory-allison",
+ "accent": "orange",
+ "title": "ChatGPT Now Has 15 New Voices, Even on Free 🎙️",
+ "description": "ChatGPT now has 15 new voices, and free users get them too: OpenAI added them on December 18, 2026 with its GPT-Live-1.2 voice update.\nFull step-by-step tutorial: How to Use ChatGPT for Free (2026 Beginner Tutorial) on our channel.\nThe new voices add English with UK, Indian, Australian and Irish accents, plus Egyptian Arabic, Mandarin Chinese, Spanish (Spain) and Turkish, for 41 voices in 11 languages. Free and Go users also get a smarter default voice model (GPT-Live-1.2 Quip) that hears you better and follows instructions more closely; live video stays on paid plans. Open voice mode and pick a voice in the settings. It is rolling out gradually, so it may take a few days to reach your account.\nNew AI tutorial every Sunday on our channel.\n\nWhich voice will you pick? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for a free AI tool every week.\n\nSource: OpenAI, \"Introducing GPT-Live-1.2\" (December 18, 2026) + ChatGPT release notes (December 18, 2026); Gizbot, \"ChatGPT Voice Gets Smarter For Free Users In India, Plus A New Indian English Voice\" (December 20, 2026); aDigitalBoom, \"ChatGPT New Features in December\". Product image: OpenAI. Stock footage: Pixabay.\n\n#AItools #AInews #Shorts #ChatGPT #ChatGPTVoice",
+ "tags": [
+  "ChatGPT",
+  "ChatGPT voice",
+  "ChatGPT new voices",
+  "ChatGPT voice mode",
+  "ChatGPT free",
+  "GPT-Live",
+  "OpenAI",
+  "AI voice",
+  "free AI tools",
+  "AI news"
+ ],
+ "sources": [
+  "https://openai.com/index/introducing-gpt-live-1-2/",
+  "https://www.gizbot.com/artificial-intelligence/chatgpt-voice-gpt-live-1-2-free-users-india-indian-english-voice-130517.html",
+  "https://adigitalboom.com/insights/chatgpt-new-features-december-2026/"
+ ],
+ "related_long": "L002-how-to-use-chatgpt-for-free",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "CHATGPT · FREE",
+   "headline": [
+    "15 NEW",
+    "VOICES",
+    "FOR FREE"
+   ],
+   "accent_line": 0,
+   "headline_y": 560,
+   "hook_cut": 1.0,
+   "say": "ChatGPT just got fifteen new voices, and free users get them too.",
+   "footage": [
+    {
+     "url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png",
+     "q": "OpenAI ChatGPT Voice image"
+    },
+    "woman talking smartphone smiling",
+    "young man phone call sunny"
+   ]
+  },
+  {
+   "type": "feature",
+   "icon": "mic",
+   "title": "NEW ACCENTS",
+   "subtitle": "UK · India · Australia · Ireland",
+   "say": "New English accents: British, Indian, Australian and Irish.",
+   "footage": [
+    "london street people day",
+    "woman headphones smiling park"
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 41,
+   "suffix": "",
+   "label": "VOICES",
+   "note": "in 11 languages",
+   "say": "Plus Arabic, Mandarin, Spanish and Turkish. That's forty one voices.",
+   "footage": [
+    "crowd people walking city day",
+    "friends talking cafe"
+   ]
+  },
+  {
+   "type": "feature",
+   "icon": "spark",
+   "title": "SMARTER",
+   "subtitle": "Free voice now hears you better",
+   "say": "Free users also get a smarter voice model that hears you better.",
+   "footage": [
+    "man listening phone earbuds",
+    "girl voice message phone"
+   ]
+  },
+  {
+   "type": "prompt",
+   "kicker": "TRY IT",
+   "label": "HOW TO",
+   "prompt": "Open voice mode → settings → pick a voice",
+   "say": "Open voice mode and pick one in settings. It's rolling out now.",
+   "footage": [
+    "hand holding smartphone screen",
+    "woman scrolling phone sofa"
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR TURN",
+   "headline": [
+    "Which",
+    "voice?"
+   ],
+   "headline_y": 380,
+   "say": "Which voice will you pick? Follow for free AI tools weekly.",
+   "footage": [
+    "young woman laughing phone",
+    "students smiling phones outdoor"
+   ]
+  }
+ ],
+ "first_comment": "Do you talk to ChatGPT out loud, or only type? 👇",
+ "thumb": {
+  "lines": [
+   "15 NEW",
+   "CHATGPT",
+   "VOICES"
+  ],
+  "accent": 0,
+  "badge": "FREE"
+ },
+ "hook_style": "number"
+}

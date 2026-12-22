@@ -1,0 +1,71 @@
+{
+ "id": "028-chatgpt-15-new-voices",
+ "items": [
+  {
+   "name": "s0_0",
+   "url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png",
+   "q": "OpenAI ChatGPT Voice image",
+   "kind": "url"
+  },
+  {
+   "name": "s0_1",
+   "q": "woman talking smartphone smiling",
+   "kind": "video"
+  },
+  {
+   "name": "s0_2",
+   "q": "young man phone call sunny",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "q": "london street people day",
+   "kind": "video"
+  },
+  {
+   "name": "s1_1",
+   "q": "woman headphones smiling park",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "crowd people walking city day",
+   "kind": "video"
+  },
+  {
+   "name": "s2_1",
+   "q": "friends talking cafe",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "q": "man listening phone earbuds",
+   "kind": "video"
+  },
+  {
+   "name": "s3_1",
+   "q": "girl voice message phone",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "hand holding smartphone screen",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "woman scrolling phone sofa",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "young woman laughing phone",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "students smiling phones outdoor",
+   "kind": "video"
+  }
+ ]
+}

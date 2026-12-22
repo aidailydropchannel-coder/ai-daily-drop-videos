@@ -104,3 +104,18 @@ posting cadence.
 - Use for us: the tutorial must be on the same topic as Shorts that already get views, or the link has nothing to match.
 Sources: https://support.google.com/youtube/answer/14075157 ; https://blog.youtube/creator-and-artist-stories/youtube-related-videos-traffic-guide/ ;
 https://air.io/en/audience-growth/do-youtube-shorts-help-your-long-form-videos-grow-data-from-18000-channels
+
+## 2026-12-23 - How a new channel gets its first long-form views (evidence: one official quote via a third party; advice = opinion)
+- Creator Insider (1 Sep 2026, Todd Beaupré, as quoted by OutlierKit 7 Sep 2026): for a channel with no viewer history YouTube
+  matches the video's topic to viewers' "topical preferences", shows it to a small group, and grows it only if they watch;
+  a video that fails this test is not a penalty on the channel. So the topic must be obvious from title, thumbnail and description.
+  (Not verified against the original video transcript.)
+- vidIQ (via Modern Creator summary, 28 Sep 2026; no study, anecdotes): small channels get first views from search by using the
+  exact phrase people type as the title, keywords in the first two description lines, saying the keyword in the first 30 s,
+  chapters named with searchable terms (each can rank), and a thumbnail that adds a concrete detail instead of repeating the title.
+  Search videos build slowly over weeks.
+- For us: our 3 tutorials chose big queries and were never shown; choose new-feature long-tail queries where we can be one of
+  few results, and judge a tutorial after 3-4 weeks, not days.
+Sources: https://outlierkit.com/resources/how-youtube-recommends-new-channels/ ;
+https://moderncreator.app/2026-09-28-vidiq-how-to-get-your-first-10-000-views-with-youtube-search
+Next topics to rotate: titles/thumbnails CTR; series/playlists; what monetised faceless channels did; posting cadence; Shorts hooks.

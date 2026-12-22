@@ -132,3 +132,13 @@ compliance audit is approved (unaudited API uploads are locked to private, so it
   phone), Shorts on that topic name the tutorial in the description, and the owner links them with Studio's "Related video".
 - Gemini/Google is a pattern now (12 Shorts, median 45 views vs ChatGPT 83, other brands 156): max 1 every 2 weeks.
 - The frame-0 claim must be a gain or loss for the viewer, not a feature spec (024 "old voice is gone" 81% vs 023 "now in Korean" 38%).
+
+## Update 2026-12-23 (growth analysis: 3,383 views, 6 subscribers)
+- Tutorials: 3 of 3 aimed at big head keywords (ChatGPT free, AI tools for students, Canva AI) and got 36 / 4 / 8 views. From L005 the
+  Sunday tutorial targets a NEW feature (last ~6 weeks) of a brand our Shorts cover, where few tutorials exist yet, title
+  "How to Use <Feature> (<Brand> 2026 Tutorial)". Retention is fine now (L004 21.7%); reach is the problem.
+- Shorts titles (pattern, non-Google): a task the viewer can do ("Free AI Edits Your Photos", median ~145 views) beats a result story
+  ("Turned Pigeons Into a Dragon", median ~29). Same brand: Canva Cora 158 vs Dream Lab 5. Search = 74% of views.
+- Trending formats among small channels this month (vidIQ outliers): ChatGPT "secret codes" lists, OpenAI Skydive, free phone tools
+  with "No PC, No Watermark". Never copy; use as topic signals.
+

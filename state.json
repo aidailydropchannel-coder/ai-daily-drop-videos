@@ -630,7 +630,7 @@
    "thumbnail_choice": "B",
    "ai_image": null,
    "slot_pkt": "2026-12-20T21:00",
-   "status": "scheduled",
+   "status": "published",
    "metricool_post_id": 476682610,
    "metricool_uuid": "-3087789212079862353",
    "cloudinary": "ai-daily-drop/L004-how-to-use-canva-ai-for-free",
@@ -639,7 +639,8 @@
     "022-canva-cora-free (rlusaTNmncQ)",
     "025-canva-dream-lab (XYAFgQtofIw)"
    ],
-   "review": "FIX (applied: bright Cora templates grid at frame 0 instead of dim dragon, thumbnail B '1 PROMPT FULL DESIGN' with templates hero instead of A 'TEXT TO VIDEO', Seedance UI on the video-models line, allowance chapter shows Dream Lab model menu, sources added for 'replaces Canva AI', model makers and 16 reference images)"
+   "review": "FIX (applied: bright Cora templates grid at frame 0 instead of dim dragon, thumbnail B '1 PROMPT FULL DESIGN' with templates hero instead of A 'TEXT TO VIDEO', Seedance UI on the video-models line, allowance chapter shows Dream Lab model menu, sources added for 'replaces Canva AI', model makers and 16 reference images)",
+   "youtube_id": "JrBRWfhw_9I"
   }
  ],
  "next_long_number": 5,

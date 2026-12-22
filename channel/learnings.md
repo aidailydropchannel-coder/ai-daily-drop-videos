@@ -493,3 +493,12 @@
   CTA headline over the pill/face, low-effort grey prompt background. Length 24.2 s.
 - Metricool: 027 PUBLISHED (YT aSBqas3DNrE). Views 16-19 Dec: 53, 17, 107, 37 (20-21 Dec not in yet); subscribers 6.
   December posts: 16 of 20 used (24 + 25 Dec Shorts, L005 27 Dec, 29 Dec Short = 20; 30 + 31 Dec by hand).
+
+## 2026-12-23 (Wed 02:10, growth analysis) - see channel/analysis/2026-12-23.md
+- 3,383 views (+188 in ~4 days of data), 6 subscribers (flat since 16 Dec). Search 74% of views, Shorts feed 22%, related video 4.
+- Best new: 026 Meta Muse "Free AI Edits Your Photos From One Sentence" 140 views in ~4 days. Worst ever: 025 Canva Dream Lab
+  "Turned Pigeons Into a Dragon" 5 views (73% viewed by the few who saw it): a story title matches no search.
+- Pattern: task titles (~145 median views) beat result-story titles (~29); Shorts rule 7 rewritten.
+- Pattern: 3 of 3 tutorials on head keywords got 36 / 4 / 8 views. From L005: NEW feature long-tail tutorial (latest.md rule F).
+- 025 frames at 1 s and 3 s look hazy (cross-fade): new rule 13, check the 1.0-1.5 s frame.
+- vidIQ: 15 credits used (95 left until 12 Jan). Outliers: ChatGPT "secret codes", OpenAI Skydive, free phone tools.

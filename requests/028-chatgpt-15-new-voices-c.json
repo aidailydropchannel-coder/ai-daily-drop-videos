@@ -1,0 +1,35 @@
+{
+ "id": "028-chatgpt-15-new-voices-c",
+ "items": [
+  {
+   "name": "s0_2",
+   "q": "smiling man headset call office",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "airport travelers walking",
+   "kind": "video"
+  },
+  {
+   "name": "s2_1",
+   "q": "tourists map city smiling",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "grandmother video call tablet",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "couple selfie beach sunny",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "teenager laughing headphones",
+   "kind": "video"
+  }
+ ]
+}

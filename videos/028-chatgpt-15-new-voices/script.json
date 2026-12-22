@@ -41,10 +41,9 @@
    "footage": [
     "woman talking smartphone smiling",
     "woman earbuds talking phone street",
-    "smiling man headset call office"
+    "woman laughing talking phone daylight"
    ],
    "clips": [
-    "s0_0.png",
     "s0_1.mp4@1",
     "s0_2.mp4@1"
    ]
@@ -60,7 +59,7 @@
     "woman headphones smiling park"
    ],
    "clips": [
-    "s1_0.mp4@1",
+    "s5_0.mp4@1",
     "s1_1.mp4@1"
    ]
   },
@@ -72,12 +71,11 @@
    "note": "in 11 languages",
    "say": "Plus Arabic, Mandarin, Spanish and Turkish. That's forty one voices.",
    "footage": [
-    "airport travelers walking",
+    "friends talking cafe daylight",
     "tourists map city smiling"
    ],
    "clips": [
-    "s2_0.mp4@1",
-    "s2_1.mp4@1"
+    "s2_0.mp4@1"
    ]
   },
   {
@@ -91,8 +89,7 @@
     "woman smiling earbuds phone"
    ],
    "clips": [
-    "s3_0.mp4@1",
-    "s3_1.mp4@1"
+    "s3_0.mp4@1"
    ]
   },
   {
@@ -103,11 +100,10 @@
    "say": "Open voice mode and pick one in settings. It's rolling out now.",
    "footage": [
     "hand holding smartphone screen",
-    "grandmother video call tablet"
+    "finger touching phone screen closeup"
    ],
    "clips": [
-    "s4_0.mp4@1",
-    "s4_1.mp4@1"
+    "s4_0.mp4@0"
    ]
   },
   {
@@ -124,8 +120,7 @@
     "teenager laughing headphones"
    ],
    "clips": [
-    "s5_0.mp4@1",
-    "s5_1.mp4@1"
+    "s3_1.mp4@1"
    ]
   }
  ],

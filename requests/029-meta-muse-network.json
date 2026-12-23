@@ -1,0 +1,49 @@
+{
+ "id": "029-meta-muse-network",
+ "items": [
+  {
+   "name": "s0_0",
+   "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Header.mp4",
+   "q": "Meta official Muse Network header video",
+   "kind": "url"
+  },
+  {
+   "name": "s0_1",
+   "q": "friends dinner restaurant laughing",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "url": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4",
+   "q": "Meta official Muse Network tutorial",
+   "kind": "url"
+  },
+  {
+   "name": "s2_0",
+   "url": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4",
+   "q": "Meta official Muse Network tutorial",
+   "kind": "url"
+  },
+  {
+   "name": "s3_0",
+   "q": "woman smartphone smiling cafe",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "url": "https://about.fb.com/wp-content/uploads/2026/12/02_-Shared-Spaces-Tutorial-1.mp4",
+   "q": "Meta official Shared Spaces tutorial",
+   "kind": "url"
+  },
+  {
+   "name": "s5_0",
+   "q": "group friends picnic park",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "couple cooking kitchen happy",
+   "kind": "video"
+  }
+ ]
+}

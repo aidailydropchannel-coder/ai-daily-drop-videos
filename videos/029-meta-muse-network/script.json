@@ -1,0 +1,123 @@
+{
+ "id": "029-meta-muse-network",
+ "format": "demo",
+ "voice": "bf_emma",
+ "speed": 1.15,
+ "music": "snowfall-asher-fulero",
+ "accent": "cyan",
+ "title": "Meta Muse Network: Your AI Plans Dinner With Friends' AI 🍽️",
+ "description": "Meta Muse Network lets your AI plan dinner with your friends by talking to their AI: Meta launched it in the Muse app on December 21, 2026.\nAsk your Muse to find a night that works, and it messages your friend's Muse. In Meta's example the two Muses check both calendars and settle on Thursday, and your friend's Muse never sees why you are busy on Wednesday. You choose who to connect with and what your Muse may share with each person, the Muses talk over an encrypted channel, and you can follow the conversation live and step in. To start, open the Muse app → side menu → Network, or ask your Muse to send an invite (you must be Facebook friends or follow each other on Instagram, and both people approve). New Shared Spaces let you and friends build trip plans, shopping lists and concert calendars together. Meta says Muse Network is coming to WhatsApp too.\nNew AI tutorial every Sunday on our channel.\n\nWhat would you let your AI plan first? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for a free AI tool every week.\n\nSource: Meta Newsroom, \"Muse Network: Connect Your Muses and Get More Done Together\" (December 21, 2026); 9to5Mac, Meta Muse Network dinner plans (December 21, 2026); iPhone in Canada, \"Your Muse Can Now Talk to Your Friends' and Family's Muses: Here's How\" (December 21, 2026). Product demo: Meta. Stock footage: Pixabay.\n\n#AItools #AInews #Shorts #MetaAI #MuseNetwork",
+ "tags": [
+  "Meta Muse",
+  "Muse Network",
+  "Meta AI",
+  "Meta Muse app",
+  "AI agent",
+  "AI assistant",
+  "AI planner",
+  "plan with friends",
+  "free AI tools",
+  "AI news"
+ ],
+ "sources": [
+  "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+  "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+  "https://iphoneincanada.ca/2026/12/21/muse-network-meta"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "META MUSE · NEW",
+   "headline": [
+    "YOUR AI",
+    "PLANS WITH",
+    "FRIENDS"
+   ],
+   "accent_line": 1,
+   "headline_y": 340,
+   "kicker_y": 270,
+   "hook_cut": 1.0,
+   "say": "Meta's Muse can now plan dinner with your friends, by talking to their AI.",
+   "footage": [
+    {
+     "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Header.mp4",
+     "q": "Meta official Muse Network header video"
+    },
+    "friends dinner restaurant laughing"
+   ]
+  },
+  {
+   "type": "prompt",
+   "kicker": "MUSE NETWORK",
+   "label": "YOU ASK",
+   "prompt": "Find a night for dinner with my friend.",
+   "say": "Ask Muse to find a night, and it messages your friend's Muse.",
+   "footage": [
+    {
+     "url": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4",
+     "q": "Meta official Muse Network tutorial"
+    }
+   ]
+  },
+  {
+   "type": "result",
+   "label": "AI RESULT",
+   "note": "Meta's demo · agreed on Thursday",
+   "say": "The two check both calendars and agree on Thursday.",
+   "footage": [
+    {
+     "url": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4",
+     "q": "Meta official Muse Network tutorial"
+    }
+   ]
+  },
+  {
+   "type": "feature",
+   "icon": "lock",
+   "title": "YOU DECIDE",
+   "subtitle": "What it shares · watch the chat live",
+   "say": "You pick what it can share, and you can watch the chat live.",
+   "footage": [
+    "woman smartphone smiling cafe"
+   ]
+  },
+  {
+   "type": "result",
+   "label": "SHARED SPACES",
+   "note": "Trip plans · shopping lists",
+   "say": "Shared spaces also build trip plans and shopping lists together.",
+   "footage": [
+    {
+     "url": "https://about.fb.com/wp-content/uploads/2026/12/02_-Shared-Spaces-Tutorial-1.mp4",
+     "q": "Meta official Shared Spaces tutorial"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR TURN",
+   "headline": [
+    "What should",
+    "it plan?"
+   ],
+   "headline_y": 560,
+   "say": "What should your AI plan? Follow for a free AI tool weekly.",
+   "footage": [
+    "group friends picnic park",
+    "couple cooking kitchen happy"
+   ]
+  }
+ ],
+ "first_comment": "Would you let an AI talk to your friends for you? Yes or no 👇",
+ "thumb": {
+  "lines": [
+   "MY AI",
+   "TALKS TO",
+   "YOUR AI"
+  ],
+  "accent": 1,
+  "badge": "NEW"
+ },
+ "hook_style": "you-can-now",
+ "related_long": null
+}

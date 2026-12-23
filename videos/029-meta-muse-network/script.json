@@ -44,6 +44,9 @@
      "q": "Meta official Muse Network header video"
     },
     "friends dinner restaurant laughing"
+   ],
+   "clips": [
+    "s0_1.mp4@1"
    ]
   },
   {
@@ -57,6 +60,9 @@
      "url": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4",
      "q": "Meta official Muse Network tutorial"
     }
+   ],
+   "clips": [
+    "s1_0.mp4@1"
    ]
   },
   {
@@ -69,6 +75,9 @@
      "url": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4",
      "q": "Meta official Muse Network tutorial"
     }
+   ],
+   "clips": [
+    "s2_0.mp4@1"
    ]
   },
   {
@@ -79,6 +88,9 @@
    "say": "You pick what it can share, and you can watch the chat live.",
    "footage": [
     "woman smartphone smiling cafe"
+   ],
+   "clips": [
+    "s3_0.mp4@1"
    ]
   },
   {
@@ -91,7 +103,8 @@
      "url": "https://about.fb.com/wp-content/uploads/2026/12/02_-Shared-Spaces-Tutorial-1.mp4",
      "q": "Meta official Shared Spaces tutorial"
     }
-   ]
+   ],
+   "clips": []
   },
   {
    "type": "cta",
@@ -105,6 +118,10 @@
    "footage": [
     "group friends picnic park",
     "couple cooking kitchen happy"
+   ],
+   "clips": [
+    "s5_0.mp4@1",
+    "s5_1.mp4@1"
    ]
   }
  ],

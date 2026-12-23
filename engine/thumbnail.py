@@ -16,6 +16,11 @@ from render import W, H, BG, ACC, ACC_LIGHT, WHITE, F_BLACK, F_XBOLD, glow, text
 
 
 def frame_from(path, t):
+    if str(path).lower().endswith((".png", ".jpg", ".jpeg", ".webp")):  # still image: ffmpeg -ss 0 on a jpg gives no frame (029)
+        im = Image.open(path).convert("RGB"); s = max(W / im.width, H / im.height)
+        im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+        l, t0 = (im.width - W) // 2, (im.height - H) // 2
+        return im.crop((l, t0, l + W, t0 + H))
     out = "/tmp/_thumb_bg.jpg"
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(t), "-i", str(path), "-frames:v", "1",
                     "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}", "-q:v", "2", out], check=True)
@@ -27,7 +32,7 @@ def make(vid):
     th = spec.get("thumb") or {}
     lines = th.get("lines") or [l.upper() for l in spec["scenes"][0].get("headline", [spec["title"]])][:3]
     accent = th.get("accent", len(lines) - 1)
-    clips = spec["scenes"][0].get("clips") or []
+    clips = ([th["bg"]] if th.get("bg") else []) or spec["scenes"][0].get("clips") or []  # "bg": a stock file for the cover (029)
     stock = ROOT / "build" / vid / "stock"
     if clips and (stock / clips[0].split("@")[0]).exists():
         name, _, st = clips[0].partition("@")

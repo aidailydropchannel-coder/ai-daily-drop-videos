@@ -46,7 +46,8 @@
     "young woman smiling smartphone sunlight"
    ],
    "clips": [
-    "s0_0.jpg"
+    "s2_0.mp4@13.0",
+    "s0_1.mp4@2"
    ]
   },
   {
@@ -60,7 +61,7 @@
     }
    ],
    "clips": [
-    "s1_0.mp4@1"
+    "s1_0.mp4@1.9"
    ],
    "note": "Muse app → Network → invite",
    "label_y": 240,
@@ -79,14 +80,16 @@
     }
    ],
    "clips": [
-    "s2_0.mp4@1"
+    "s2_0.mp4@11.3"
    ]
   },
   {
-   "type": "feature",
-   "icon": "lock",
-   "title": "YOU DECIDE",
-   "subtitle": "What it shares · watch the chat live",
+   "type": "result",
+   "label": "YOU DECIDE",
+   "label_y": 240,
+   "note": "It asks before sharing anything",
+   "note_pill": true,
+   "note_y": 1170,
    "say": "You pick what it shares, and you can watch their chat live.",
    "footage": [
     {
@@ -95,7 +98,7 @@
     }
    ],
    "clips": [
-    "s3_0.mp4@1"
+    "s1_0.mp4@6.3"
    ]
   },
   {
@@ -110,10 +113,12 @@
     }
    ],
    "clips": [
-    "s4_0.mp4@1"
+    "s4_0.mp4@3.9",
+    "s4_0.mp4@9.9"
    ],
    "note_pill": true,
-   "note_y": 1250
+   "note_y": 1170,
+   "label_y": 240
   },
   {
    "type": "cta",
@@ -131,7 +136,7 @@
     }
    ],
    "clips": [
-    "s5_0.mp4@1"
+    "s0_0v.jpg"
    ]
   }
  ],
@@ -143,7 +148,8 @@
    "YOUR AI"
   ],
   "accent": 1,
-  "badge": "NEW"
+  "badge": "NEW",
+  "bg": "s0_0v.jpg"
  },
  "hook_style": "you-can-now",
  "related_long": null

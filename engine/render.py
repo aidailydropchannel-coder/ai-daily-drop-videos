@@ -567,11 +567,13 @@ class Scene:
     def prep_result(self):
         self.rlabel = pill(self.s.get("label", "AI RESULT"), F_XBOLD(48), fg=BG, bg=ACC, pad=(36, 16))
         self.rnote = glow(text_sprite(self.s.get("note", ""), F_SEMI(40), fill=WHITE), color=(0, 0, 0), radius=10, strength=1.3) if self.s.get("note") else None
+        if self.s.get("note") and self.s.get("note_pill"):  # 029 review: note on a solid pill so it stays readable over app UI text
+            self.rnote = pill(self.s["note"], F_SEMI(40), fg=WHITE, bg=BG, pad=(30, 14))
 
     def draw_result(self, c, t):
         p = ease_back(prog(t, 0.05, 0.4))
-        place(c, self.rlabel, W / 2, 330, alpha=clamp(p), scale=0.8 + 0.2 * p)
-        if self.rnote: place(c, self.rnote, W / 2, 1180, alpha=clamp(p))
+        place(c, self.rlabel, W / 2, self.s.get("label_y", 330), alpha=clamp(p), scale=0.8 + 0.2 * p)
+        if self.rnote: place(c, self.rnote, W / 2, self.s.get("note_y", 1180), alpha=clamp(p))
 
     # --- frame ---
     def draw(self, c, t):

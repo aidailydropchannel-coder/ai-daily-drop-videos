@@ -30,8 +30,8 @@
    "kicker": "META MUSE · NEW",
    "headline": [
     "YOUR AI",
-    "PLANS WITH",
-    "FRIENDS"
+    "PLANS",
+    "DINNER"
    ],
    "accent_line": 1,
    "headline_y": 340,
@@ -40,20 +40,20 @@
    "say": "Meta's Muse can now plan dinner with your friends, by talking to their AI.",
    "footage": [
     {
-     "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Social-Share.jpg?w=1200",
-     "q": "Meta official Muse Network image"
+     "url": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4",
+     "q": "Meta official Muse Network tutorial"
     },
-    "woman laughing phone daylight"
+    "friends restaurant laughing phone"
    ],
    "clips": [
-    "s0_0.jpg",
-    "s0_1.mp4@1"
+    "s0_0v.jpg",
+    "s5_1.mp4@1"
    ]
   },
   {
    "type": "result",
    "label": "STEP 1",
-   "say": "Open Network in the Muse app and invite a friend.",
+   "say": "First, open Network in the Muse app and invite a friend.",
    "footage": [
     {
      "url": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4",
@@ -61,21 +61,26 @@
     }
    ],
    "clips": [
-    "s1_0.mp4@1"
+    "s1_0.mp4@1.9"
    ],
-   "note": "Muse app → Network → invite"
+   "note": "Muse app → Network → invite",
+   "label_y": 240,
+   "note_pill": true
   },
   {
    "type": "prompt",
    "kicker": "THEN ASK",
    "label": "YOU ASK",
    "prompt": "Find a night we're both free for dinner.",
-   "say": "Then ask for dinner. Your Muses check calendars and pick Thursday.",
+   "say": "Ask for dinner: in Meta's example, both Muses check calendars and pick Thursday.",
    "footage": [
     {
      "url": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4",
      "q": "Meta official Muse Network tutorial"
     }
+   ],
+   "clips": [
+    "s2_0.mp4@12.3"
    ]
   },
   {
@@ -83,9 +88,12 @@
    "icon": "lock",
    "title": "YOU DECIDE",
    "subtitle": "What it shares · watch the chat live",
-   "say": "You pick what it shares, and can watch their chat live.",
+   "say": "You pick what it shares, and you can watch their chat live.",
    "footage": [
-    "woman smartphone smiling cafe"
+    {
+     "url": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4",
+     "q": "Meta official Muse Network tutorial"
+    }
    ],
    "clips": [
     "s3_0.mp4@1"
@@ -95,7 +103,7 @@
    "type": "result",
    "label": "SHARED SPACES",
    "note": "Family hub · trip plans · lists",
-   "say": "Shared spaces let friends build trip plans and lists together.",
+   "say": "Shared spaces let friends build trip plans and shopping lists together.",
    "footage": [
     {
      "url": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4",
@@ -103,8 +111,10 @@
     }
    ],
    "clips": [
-    "s4_0.mp4@1"
-   ]
+    "s4_0.mp4@3.8"
+   ],
+   "note_pill": true,
+   "note_y": 1250
   },
   {
    "type": "cta",
@@ -116,12 +126,13 @@
    "headline_y": 560,
    "say": "What should your AI plan? Follow for a free AI tool weekly.",
    "footage": [
-    "friends dinner table laughing daylight",
-    "couple cooking kitchen happy"
+    {
+     "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Social-Share.jpg?w=1200",
+     "q": "Meta official Muse Network image"
+    }
    ],
    "clips": [
-    "s5_0.mp4@1",
-    "s5_1.mp4@1"
+    "s0_0v.jpg"
    ]
   }
  ],

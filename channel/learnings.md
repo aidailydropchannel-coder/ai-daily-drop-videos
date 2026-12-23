@@ -502,3 +502,19 @@
 - Pattern: 3 of 3 tutorials on head keywords got 36 / 4 / 8 views. From L005: NEW feature long-tail tutorial (latest.md rule F).
 - 025 frames at 1 s and 3 s look hazy (cross-fade): new rule 13, check the 1.0-1.5 s frame.
 - vidIQ: 15 credits used (95 left until 12 Jan). Outliers: ChatGPT "secret codes", OpenAI Skydive, free phone tools.
+
+## 2026-12-23 (Wed night) - 029 Meta Muse Network (DEMO, Thu 24 Dec 16:00 PKT, Metricool 482996450)
+- Research (22-23 Dec): Meta Muse Network (21 Dec, agents plan with friends' agents), Claude 3D Builds (21 Dec, paid plans only,
+  and Claude was 027), Claude Sonnet/Opus 5.6 (model names), Samsung "Hey ChatGPT" (rumour). Picked Muse Network: broad,
+  everyday task (plan dinner), official Meta tutorial video. Free/paid is not stated by Meta, so no "Free" claim in title/voice.
+- Cloudinary image generation still 50/50 (23 Dec): DEMO used Meta's official tutorial mp4 + newsroom share image.
+- about.fb.com large mp4s (header, Shared Spaces tutorial) time out on the robot (>120 s) AND on Cloudinary upload (90 s, 9 MB
+  fetched): use the smaller files from the same post (01 tutorial, 3.4 MB) or the share jpg.
+- Engine: thumbnail.py frame_from now opens still images with PIL (ffmpeg -ss 0 on a jpg gave no frame and crashed the
+  render); "thumb": {"bg": "<stock file>"} picks the cover background; result scenes take label_y, note_y and
+  "note_pill": true (solid pill, readable over app UI). note_y 1250 collides with the caption: keep ~1170.
+- `stock --only` resets EVERY scene's clips to "@1" defaults: set the clips again after any retry.
+- Review FIX (5, applied once): padded still at frame 0 looked unfinished (use the product video), hazy couple at 1 s,
+  grey back-of-head stock for "you decide", notes over UI text, demo claim worded as Meta's example. Length 22.7 s.
+- Metricool: 028 PUBLISHED (YT O5I6QqZNzzY) with a warning: the first comment could not be added. Views 16-20 Dec:
+  53, 17, 107, 37, 26 (21-22 Dec not in yet); subscribers 6. December posts: 17 of 20 used.

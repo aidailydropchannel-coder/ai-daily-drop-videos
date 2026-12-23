@@ -3,7 +3,7 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 1,
+ "next_voice_index": 0,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 4,
+ "next_music_index": 5,
  "videos": [
   {
    "id": "001v2",
@@ -539,14 +539,38 @@
    "metricool_uuid": "-6835725726898107116",
    "cloudinary": "ai-daily-drop/028-chatgpt-15-new-voices",
    "thumbnail": "ai-daily-drop/028-chatgpt-15-new-voices-thumb",
-   "status": "scheduled",
+   "status": "published",
    "related_long": "L002-how-to-use-chatgpt-for-free",
-   "review": "FIX (applied once: bright smiling woman at frame 0 + bright couple at the 0.9 s cut instead of grim call-centre close-up, stat '41' no longer over an airport departure board, CTA headline lowered to 560 off the YOUR TURN pill and face, prompt scene on a bright smiling phone user instead of a grey hand)"
+   "review": "FIX (applied once: bright smiling woman at frame 0 + bright couple at the 0.9 s cut instead of grim call-centre close-up, stat '41' no longer over an airport departure board, CTA headline lowered to 560 off the YOUR TURN pill and face, prompt scene on a bright smiling phone user instead of a grey hand)",
+   "youtube_id": "O5I6QqZNzzY",
+   "note": "Metricool ERROR-status warning: first comment could not be added (video is live)"
+  },
+  {
+   "id": "029-meta-muse-network",
+   "title": "Meta Muse Network: Your AI Plans Dinner With Friends' AI 🍽️",
+   "format": "demo (official Meta Muse Network tutorial video + newsroom image, no generation: Cloudinary quota 50/50)",
+   "pillar": "free-ai-tool",
+   "story": "Meta Muse Network (21 Dec 2026): your Muse agent coordinates with friends'/family's Muses over an encrypted channel (Meta example: both Muses check calendars and agree on Thursday dinner), you choose what it shares and can watch the chat live; Shared Spaces (trip plans, shopping lists, concert calendars); setup Muse app -> Network; coming to WhatsApp (Meta Newsroom 21 Dec; 9to5Mac + iPhone in Canada 21 Dec)",
+   "hook_style": "you-can-now",
+   "voice": "bf_emma",
+   "music": "snowfall-asher-fulero",
+   "accent": "cyan",
+   "headline_y": 340,
+   "length_s": 22.7,
+   "slot": "A",
+   "slot_pkt": "2026-12-24T16:00",
+   "status": "scheduled",
+   "metricool_post_id": 482996450,
+   "metricool_uuid": "4029298465633226510",
+   "cloudinary": "ai-daily-drop/029-meta-muse-network",
+   "thumbnail": "ai-daily-drop/029-meta-muse-network-thumb",
+   "review": "FIX (applied once: opener = official tutorial video instead of padded still, bright woman-with-phone at 1 s, scene 3 shows Meta's approval screen instead of grey stock, notes on solid pills clear of UI text, scene 2 line says 'in Meta's example')",
+   "related_long": null
   }
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 16
+  "2026-12": 17
  },
  "hook_styles": [
   "shock-claim",
@@ -556,7 +580,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 29,
+ "next_video_number": 30,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",
@@ -657,7 +681,7 @@
   "orange",
   "cyan"
  ],
- "next_accent_index": 4,
+ "next_accent_index": 0,
  "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake.",
- "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 16 Dec 2026, get-usage-details). Still 0 left: use official product example media (023, 025) or NEWS until it resets."
+ "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 23 Dec 2026, get-usage-details). Still 0 left: use official product example media or NEWS until it resets."
 }

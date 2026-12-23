@@ -43,18 +43,17 @@
      "url": "https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Social-Share.jpg?w=1200",
      "q": "Meta official Muse Network image"
     },
-    "friends dinner restaurant laughing"
+    "woman laughing phone daylight"
    ],
    "clips": [
+    "s0_0.jpg",
     "s0_1.mp4@1"
    ]
   },
   {
-   "type": "prompt",
-   "kicker": "MUSE NETWORK",
-   "label": "YOU ASK",
-   "prompt": "Find a night for dinner with my friend.",
-   "say": "Ask Muse to find a night, and it messages your friend's Muse.",
+   "type": "result",
+   "label": "STEP 1",
+   "say": "Open Network in the Muse app and invite a friend.",
    "footage": [
     {
      "url": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4",
@@ -63,21 +62,20 @@
    ],
    "clips": [
     "s1_0.mp4@1"
-   ]
+   ],
+   "note": "Muse app → Network → invite"
   },
   {
-   "type": "result",
-   "label": "AI RESULT",
-   "note": "Meta's demo · agreed on Thursday",
-   "say": "The two check both calendars and agree on Thursday.",
+   "type": "prompt",
+   "kicker": "THEN ASK",
+   "label": "YOU ASK",
+   "prompt": "Find a night we're both free for dinner.",
+   "say": "Then ask for dinner. Your Muses check calendars and pick Thursday.",
    "footage": [
     {
      "url": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4",
      "q": "Meta official Muse Network tutorial"
     }
-   ],
-   "clips": [
-    "s2_0.mp4@1"
    ]
   },
   {
@@ -85,7 +83,7 @@
    "icon": "lock",
    "title": "YOU DECIDE",
    "subtitle": "What it shares · watch the chat live",
-   "say": "You pick what it can share, and you can watch the chat live.",
+   "say": "You pick what it shares, and can watch their chat live.",
    "footage": [
     "woman smartphone smiling cafe"
    ],
@@ -96,15 +94,17 @@
   {
    "type": "result",
    "label": "SHARED SPACES",
-   "note": "Trip plans · shopping lists",
-   "say": "Shared spaces also build trip plans and shopping lists together.",
+   "note": "Family hub · trip plans · lists",
+   "say": "Shared spaces let friends build trip plans and lists together.",
    "footage": [
     {
      "url": "https://about.fb.com/wp-content/uploads/2026/12/01_-Muse-Network-Video-Tutorial.mp4",
      "q": "Meta official Muse Network tutorial"
     }
    ],
-   "clips": []
+   "clips": [
+    "s4_0.mp4@1"
+   ]
   },
   {
    "type": "cta",
@@ -116,7 +116,7 @@
    "headline_y": 560,
    "say": "What should your AI plan? Follow for a free AI tool weekly.",
    "footage": [
-    "group friends picnic park",
+    "friends dinner table laughing daylight",
     "couple cooking kitchen happy"
    ],
    "clips": [

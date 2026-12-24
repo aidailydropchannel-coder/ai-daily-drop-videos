@@ -1,0 +1,20 @@
+{
+ "id": "030-chatgpt-santa-voice-d",
+ "items": [
+  {
+   "name": "s0_0",
+   "q": "santa claus outdoors snow day",
+   "kind": "video"
+  },
+  {
+   "name": "s3_1",
+   "q": "woman christmas sweater phone smiling",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "family opening christmas gifts morning",
+   "kind": "video"
+  }
+ ]
+}

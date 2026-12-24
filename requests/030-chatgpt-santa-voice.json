@@ -1,0 +1,70 @@
+{
+ "id": "030-chatgpt-santa-voice",
+ "items": [
+  {
+   "name": "s0_0",
+   "q": "santa claus smiling waving",
+   "kind": "video"
+  },
+  {
+   "name": "s0_1",
+   "q": "woman talking smartphone christmas",
+   "kind": "video"
+  },
+  {
+   "name": "s0_2",
+   "q": "santa claus laughing",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "q": "hand holding smartphone screen",
+   "kind": "video"
+  },
+  {
+   "name": "s1_1",
+   "q": "woman using smartphone christmas tree",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "snow falling daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s2_1",
+   "q": "snowflakes falling winter forest",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "q": "family christmas tree living room",
+   "kind": "video"
+  },
+  {
+   "name": "s3_1",
+   "q": "friends laughing christmas sweaters",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "christmas gifts wrapping table",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "woman opening gift smiling",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "woman laughing christmas sweater",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "couple laughing christmas lights day",
+   "kind": "video"
+  }
+ ]
+}

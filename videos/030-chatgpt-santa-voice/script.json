@@ -1,0 +1,119 @@
+{
+ "id": "030-chatgpt-santa-voice",
+ "format": "news",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "music": "resolution-or-reflection-the-grey-room-clark-sims",
+ "accent": "yellow",
+ "title": "ChatGPT Santa Voice: Talk to Santa Free on Your Phone 🎅",
+ "description": "ChatGPT Santa voice is back: talk to Santa for free in ChatGPT Voice, on the Free, Go, Plus and Pro plans, for the 2026 holidays.\nFull step-by-step tutorial: How to Use ChatGPT for Free (2026 Beginner Tutorial) on our channel.\nUpdate the ChatGPT app on iPhone or Android, open Voice and tap the snowflake in the top-right corner: snow falls on the screen and Santa answers. Tap the snowflake again to go back to your normal voice. On the web, pick Santa in the voice menu. New this year: you can bring Santa into a chat you have already started. Santa leaves the app on January 1, 2027.\nNew AI tutorial every Sunday on our channel.\n\nWhat would you ask Santa? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for a free AI tool every week.\n\nSource: Android Headlines, \"OpenAI Brings Back Santa Voice Mode to ChatGPT for 2026 With a New Mid-Chat Twist\" (December 18, 2026); GadgetGuy, \"ChatGPT gets Aussie voices, Live Video and a summer Santa\" (December 24, 2026); The Modems, \"ChatGPT's Santa Voice: How To Turn It On\" (December 18, 2026). Stock footage: Pixabay.\n\n#AItools #AInews #Shorts #ChatGPT #ChatGPTSanta",
+ "tags": [
+  "ChatGPT Santa",
+  "ChatGPT Santa voice",
+  "talk to Santa",
+  "ChatGPT voice mode",
+  "ChatGPT free",
+  "ChatGPT Christmas",
+  "OpenAI",
+  "AI Santa",
+  "free AI tools",
+  "AI news"
+ ],
+ "sources": [
+  "https://www.androidheadlines.com/2026/12/openai-brings-back-santa-voice-mode-chatgpt-2026.html",
+  "https://www.gadgetguy.com.au/chatgpt-gets-aussie-voices-live-video-and-a-summer-santa-whats-new-in-australia/",
+  "https://themodems.com/lifestyle/chatgpt-santa-voice-how-to-turn-on/",
+  "https://t2online.in/tech/tech-news/chatgpt-to-offer-30-day-goal-challenge-from-december-25/2009986"
+ ],
+ "related_long": "L002-how-to-use-chatgpt-for-free",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "CHATGPT · FREE",
+   "headline": [
+    "TALK TO",
+    "SANTA",
+    "FOR FREE"
+   ],
+   "accent_line": 1,
+   "headline_y": 560,
+   "hook_cut": 1.0,
+   "say": "Want ChatGPT to talk like Santa? He's back, and it's free.",
+   "footage": [
+    "santa claus smiling waving",
+    "woman talking smartphone christmas",
+    "santa claus laughing"
+   ]
+  },
+  {
+   "type": "prompt",
+   "kicker": "HOW TO",
+   "label": "TRY IT",
+   "prompt": "Open Voice → tap the snowflake",
+   "say": "Open voice mode and tap the snowflake in the top corner.",
+   "footage": [
+    "hand holding smartphone screen",
+    "woman using smartphone christmas tree"
+   ]
+  },
+  {
+   "type": "feature",
+   "icon": "spark",
+   "title": "LET IT SNOW",
+   "subtitle": "Snow falls, then Santa talks",
+   "say": "Snow falls on your screen, and Santa starts talking.",
+   "footage": [
+    "snow falling daylight",
+    "snowflakes falling winter forest"
+   ]
+  },
+  {
+   "type": "feature",
+   "icon": "chat",
+   "title": "NEW: MID-CHAT",
+   "subtitle": "Bring Santa into any chat",
+   "say": "New this year: bring Santa into a chat you already started.",
+   "footage": [
+    "family christmas tree living room",
+    "friends laughing christmas sweaters"
+   ]
+  },
+  {
+   "type": "stat",
+   "value": 4,
+   "suffix": "",
+   "label": "PLANS",
+   "note": "Free · Go · Plus · Pro",
+   "say": "It works on Free, Go, Plus and Pro, until January first.",
+   "footage": [
+    "christmas gifts wrapping table",
+    "woman opening gift smiling"
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR TURN",
+   "headline": [
+    "Ask",
+    "Santa?"
+   ],
+   "headline_y": 380,
+   "say": "What would you ask Santa? Follow for free AI tools weekly.",
+   "footage": [
+    "woman laughing christmas sweater",
+    "couple laughing christmas lights day"
+   ]
+  }
+ ],
+ "first_comment": "Santa voice or your normal ChatGPT voice: which is more fun? 👇",
+ "thumb": {
+  "lines": [
+   "TALK TO",
+   "SANTA IN",
+   "CHATGPT"
+  ],
+  "accent": 1,
+  "badge": "FREE"
+ },
+ "hook_style": "question"
+}

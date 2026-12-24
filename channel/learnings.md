@@ -518,3 +518,19 @@
   grey back-of-head stock for "you decide", notes over UI text, demo claim worded as Meta's example. Length 22.7 s.
 - Metricool: 028 PUBLISHED (YT O5I6QqZNzzY) with a warning: the first comment could not be added. Views 16-20 Dec:
   53, 17, 107, 37, 26 (21-22 Dec not in yet); subscribers 6. December posts: 17 of 20 used.
+
+## 2026-12-24 (Thu night) - 030 ChatGPT Santa voice (NEWS, Fri 25 Dec 16:00 PKT, Metricool 484664496)
+- Research (holiday week, quiet): CapCut plugin in ChatGPT (30 Nov, US only: too old), ChatGPT sound generation (23 Dec, paid only),
+  ChatGPT Dot meetings (Business/Enterprise), OpenAI x NORAD Holiday Workshop (14 Dec), "30-day goal challenge from 25 Dec"
+  (t2online only, no plan details: unconfirmed, skipped). Picked Santa voice: free on all consumer plans, posting day = Christmas.
+- Primary source gap: no OpenAI help-centre/blog page for Santa voice 2026 was reachable (release notes page needed approval; the
+  announcement is an OpenAI staff post on X). Facts kept to what 3 outlets agree on (Free/Go/Plus/Pro, snowflake, mid-chat, leaves 1 Jan).
+- Pixabay Christmas footage is dim (warm interiors, brightness 61-73). Only bright options were off-topic (a couple, cartoon houses).
+  Reviewer was right that an unrelated bright face at frame 0 is worse than an on-topic Santa at brightness 70: accepted the
+  frame-0 brightness warning (70) for relevance. For seasonal topics, a bright official image would be the fix.
+- "family video call tablet christmas" returned a green-screen SUBSCRIBE button again (same as 028's tablet search): avoid "tablet".
+- Review FIX (5, applied once): off-topic couple at frame 0 + thumbnail, washed-out phone-less shot for "tap the snowflake",
+  random park shot + unreadable note in the stat, dark CTA background and kicker touching the headline. Length 21.8 s.
+- Metricool: 029 PUBLISHED (YT Wl59FaCrnh8). Views 14-21 Dec: 6, 21, 53, 17, 107, 37, 26, 19 (22-23 Dec not in yet); subscribers 6.
+  December posts: 18 of 20 used (L005 27 Dec + 29 Dec Short = 20; 30 + 31 Dec by hand).
+- Weekly: 14-20 Dec 267 views vs 7-13 Dec 247 (+8%); subs 5 -> 6.

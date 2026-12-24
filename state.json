@@ -3,7 +3,7 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 0,
+ "next_voice_index": 1,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 5,
+ "next_music_index": 6,
  "videos": [
   {
    "id": "001v2",
@@ -559,18 +559,41 @@
    "length_s": 22.7,
    "slot": "A",
    "slot_pkt": "2026-12-24T16:00",
-   "status": "scheduled",
+   "status": "published",
    "metricool_post_id": 482996450,
    "metricool_uuid": "4029298465633226510",
    "cloudinary": "ai-daily-drop/029-meta-muse-network",
    "thumbnail": "ai-daily-drop/029-meta-muse-network-thumb",
    "review": "FIX (applied once: opener = official tutorial video instead of padded still, bright woman-with-phone at 1 s, scene 3 shows Meta's approval screen instead of grey stock, notes on solid pills clear of UI text, scene 2 line says 'in Meta's example')",
-   "related_long": null
+   "related_long": null,
+   "youtube_id": "Wl59FaCrnh8"
+  },
+  {
+   "id": "030-chatgpt-santa-voice",
+   "title": "ChatGPT Santa Voice: Talk to Santa Free on Your Phone 🎅",
+   "format": "news",
+   "pillar": "biggest-ai-news",
+   "story": "ChatGPT Santa voice back for the 2026 holidays (from 18 Dec): Free, Go, Plus, Pro; app: Voice -> tap snowflake (top right), snow falls; web: Santa in voice picker; new: bring Santa into an existing chat; leaves the app 1 Jan 2027 (Android Headlines 18 Dec; The Modems 18 Dec; GadgetGuy 24 Dec; OpenAI staff post on X; no OpenAI help-centre page reachable)",
+   "hook_style": "question",
+   "voice": "am_michael",
+   "music": "resolution-or-reflection-the-grey-room-clark-sims",
+   "accent": "yellow",
+   "headline_y": 560,
+   "length_s": 21.8,
+   "slot": "A",
+   "slot_pkt": "2026-12-25T16:00",
+   "metricool_post_id": 484664496,
+   "metricool_uuid": "-2873224538277983021",
+   "cloudinary": "ai-daily-drop/030-chatgpt-santa-voice",
+   "thumbnail": "ai-daily-drop/030-chatgpt-santa-voice-thumb",
+   "status": "scheduled",
+   "review": "FIX (applied once: Santa opens frame 0 instead of an unrelated couple, Santa thumbnail bg, hand-with-phone for the snowflake step, Christmas living room for the stat + 'UNTIL JAN 1' label, CTA loops back to Santa with full question and lower headline; t2online removed from sources)",
+   "related_long": "L002-how-to-use-chatgpt-for-free"
   }
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 17
+  "2026-12": 18
  },
  "hook_styles": [
   "shock-claim",
@@ -580,7 +603,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 30,
+ "next_video_number": 31,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",
@@ -681,7 +704,7 @@
   "orange",
   "cyan"
  ],
- "next_accent_index": 0,
+ "next_accent_index": 1,
  "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake.",
  "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 23 Dec 2026, get-usage-details). Still 0 left: use official product example media or NEWS until it resets."
 }

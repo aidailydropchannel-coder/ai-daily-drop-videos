@@ -22,8 +22,7 @@
  "sources": [
   "https://www.androidheadlines.com/2026/12/openai-brings-back-santa-voice-mode-chatgpt-2026.html",
   "https://www.gadgetguy.com.au/chatgpt-gets-aussie-voices-live-video-and-a-summer-santa-whats-new-in-australia/",
-  "https://themodems.com/lifestyle/chatgpt-santa-voice-how-to-turn-on/",
-  "https://t2online.in/tech/tech-news/chatgpt-to-offer-30-day-goal-challenge-from-december-25/2009986"
+  "https://themodems.com/lifestyle/chatgpt-santa-voice-how-to-turn-on/"
  ],
  "related_long": "L002-how-to-use-chatgpt-for-free",
  "scenes": [
@@ -45,8 +44,8 @@
     "santa claus laughing"
    ],
    "clips": [
-    "s5_1.mp4@1",
-    "s0_2.mp4@1"
+    "s0_2.mp4@1",
+    "s0_1.mp4@1"
    ]
   },
   {
@@ -60,7 +59,7 @@
     "smiling woman phone sofa"
    ],
    "clips": [
-    "s1_1.mp4@1"
+    "s1_0.mp4@1"
    ]
   },
   {
@@ -96,7 +95,7 @@
    "type": "stat",
    "value": 4,
    "suffix": "",
-   "label": "PLANS",
+   "label": "PLANS · UNTIL JAN 1",
    "note": "Free · Go · Plus · Pro",
    "say": "It works on Free, Go, Plus and Pro, until January first.",
    "footage": [
@@ -104,24 +103,25 @@
     "woman opening gift smiling"
    ],
    "clips": [
-    "s4_1.mp4@1"
+    "s4_0.mp4@1"
    ]
   },
   {
    "type": "cta",
    "kicker": "YOUR TURN",
    "headline": [
-    "Ask",
+    "What would",
+    "you ask",
     "Santa?"
    ],
-   "headline_y": 380,
+   "headline_y": 420,
    "say": "What would you ask Santa? Follow for free AI tools weekly.",
    "footage": [
     "woman laughing christmas sweater",
     "happy girl talking phone outdoors"
    ],
    "clips": [
-    "s5_0.mp4@1"
+    "s0_2.mp4@6"
    ]
   }
  ],
@@ -133,7 +133,8 @@
    "CHATGPT"
   ],
   "accent": 1,
-  "badge": "FREE"
+  "badge": "FREE",
+  "bg": "s0_2.mp4"
  },
  "hook_style": "question"
 }

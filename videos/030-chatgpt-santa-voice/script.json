@@ -43,6 +43,11 @@
     "santa claus smiling waving",
     "woman talking smartphone christmas",
     "santa claus laughing"
+   ],
+   "clips": [
+    "s0_0.mp4@1",
+    "s0_1.mp4@1",
+    "s0_2.mp4@1"
    ]
   },
   {
@@ -53,7 +58,11 @@
    "say": "Open voice mode and tap the snowflake in the top corner.",
    "footage": [
     "hand holding smartphone screen",
-    "woman using smartphone christmas tree"
+    "smiling woman phone sofa"
+   ],
+   "clips": [
+    "s1_0.mp4@1",
+    "s1_1.mp4@1"
    ]
   },
   {
@@ -65,6 +74,10 @@
    "footage": [
     "snow falling daylight",
     "snowflakes falling winter forest"
+   ],
+   "clips": [
+    "s2_0.mp4@1",
+    "s2_1.mp4@1"
    ]
   },
   {
@@ -75,7 +88,11 @@
    "say": "New this year: bring Santa into a chat you already started.",
    "footage": [
     "family christmas tree living room",
-    "friends laughing christmas sweaters"
+    "family video call tablet christmas"
+   ],
+   "clips": [
+    "s3_0.mp4@1",
+    "s3_1.mp4@1"
    ]
   },
   {
@@ -88,6 +105,10 @@
    "footage": [
     "christmas gifts wrapping table",
     "woman opening gift smiling"
+   ],
+   "clips": [
+    "s4_0.mp4@1",
+    "s4_1.mp4@1"
    ]
   },
   {
@@ -101,7 +122,11 @@
    "say": "What would you ask Santa? Follow for free AI tools weekly.",
    "footage": [
     "woman laughing christmas sweater",
-    "couple laughing christmas lights day"
+    "happy girl talking phone outdoors"
+   ],
+   "clips": [
+    "s5_0.mp4@1",
+    "s5_1.mp4@1"
    ]
   }
  ],

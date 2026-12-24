@@ -1,0 +1,20 @@
+{
+ "id": "030-chatgpt-santa-voice-b",
+ "items": [
+  {
+   "name": "s1_1",
+   "q": "smiling woman phone sofa",
+   "kind": "video"
+  },
+  {
+   "name": "s3_1",
+   "q": "family video call tablet christmas",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "happy girl talking phone outdoors",
+   "kind": "video"
+  }
+ ]
+}

@@ -119,3 +119,18 @@ https://air.io/en/audience-growth/do-youtube-shorts-help-your-long-form-videos-g
 Sources: https://outlierkit.com/resources/how-youtube-recommends-new-channels/ ;
 https://moderncreator.app/2026-09-28-vidiq-how-to-get-your-first-10-000-views-with-youtube-search
 Next topics to rotate: titles/thumbnails CTR; series/playlists; what monetised faceless channels did; posting cadence; Shorts hooks.
+
+## 2026-12-26 - Shorts -> subscribers and "Shorts series" (evidence: official announcement; no official conversion data; guides = opinion)
+- YouTube Official Blog (Made on YouTube, 23 Sep 2026): "Shorts series" lets creators "structure their Shorts into seasons and episodes",
+  with "sequential playback" so viewers keep watching; rolling out on web, mobile and TV. No subscriber or watch figures given.
+- TechCrunch (23 Sep 2026): the feature is "rolling out to creators in the YouTube Partner Program" -> not available to a channel
+  outside YPP (us, 8 subscribers). A public playlist is the nearest free substitute.
+- OutlierKit summary of Creator Insider (Todd Sherman, Shorts product lead, 23 Aug 2023): YouTube shows a Short to a seed set of people
+  likely to enjoy it, then widens or tapers reach by their response; early views are exploratory, a weak Short is a lesson, not a penalty.
+  No official statement on what drives subscribing from Shorts was found; 2026 "Shorts to subscribers" guides give no YouTube data.
+- For us: subscribing needs a reason to come back (a recurring promise + a payoff video). Until series is open to us, use the
+  "Follow for a free AI tool every week" line, Related-video links to tutorials, and evergreen how-to Shorts that keep earning search views.
+Sources: https://blog.youtube/news-and-events/made-on-youtube-creators-shorts-series-tv-features/ ;
+https://techcrunch.com/2026/09/23/youtubes-new-short-series-feature-brings-episodic-viewing-to-shorts/ ;
+https://outlierkit.com/resources/youtube-shorts-algorithm/
+Next topics to rotate: titles/thumbnails CTR (long video); what monetised faceless channels did; posting cadence; Shorts hooks; retention editing.

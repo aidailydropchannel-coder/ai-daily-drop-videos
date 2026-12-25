@@ -142,3 +142,16 @@ compliance audit is approved (unaudited API uploads are locked to private, so it
 - Trending formats among small channels this month (vidIQ outliers): ChatGPT "secret codes" lists, OpenAI Skydive, free phone tools
   with "No PC, No Watermark". Never copy; use as topic signals.
 
+
+## Update 2026-12-26 (growth analysis: 3,656 views, 8 subscribers)
+- Pattern: news Shorts stop getting views after ~1 week (022, 024, 012, 011, 010 flat since 23 Dec); only lasting how-to's keep growing
+  (026 "edits your photos" +53 in week 2, 018 Christmas card +15 in week 3, tutorial L004 +23). Search = 62% of views.
+- New pillar **"Evergreen how-to"** on Thursdays (the Wed-night run, DEMO style): an everyday task + a free phone AI + the result,
+  title = the exact search phrase ("How to Fix a Blurry Photo With Free AI"). 3-week test from 31 Dec; compare week-2/3 views with news.
+  Weekly plan from now: Tue DEMO (new feature shown), Wed NEWS, Thu EVERGREEN HOW-TO, Fri NEWS.
+- Best start ever: 028 "ChatGPT Now Has 15 New Voices, Even on Free" (111 in ~3 days): number + gain + Free + everyday brand.
+  ChatGPT voice is our strongest cluster (024, 028, 030) -> suggested topic for the next tutorial.
+- Shorts feed views doubled (53 -> 101 a week). Desktop-only features underperform (027 61 views): prefer phone features.
+- YouTube "Shorts series" (seasons/episodes, Sep 2026) is for YPP channels only: not available to us yet. Public playlists are the
+  free substitute (owner, in Studio, optional).
+- January: 17 Shorts + 5 Sundays = 22 posts; the Thu 28 + Fri 29 Jan Shorts are hand uploads.

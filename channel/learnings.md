@@ -534,3 +534,14 @@
 - Metricool: 029 PUBLISHED (YT Wl59FaCrnh8). Views 14-21 Dec: 6, 21, 53, 17, 107, 37, 26, 19 (22-23 Dec not in yet); subscribers 6.
   December posts: 18 of 20 used (L005 27 Dec + 29 Dec Short = 20; 30 + 31 Dec by hand).
 - Weekly: 14-20 Dec 267 views vs 7-13 Dec 247 (+8%); subs 5 -> 6.
+
+## 2026-12-26 (Sat 02:10, growth analysis) - see channel/analysis/2026-12-26.md
+- 3,656 views (+273 since 23 Dec), 8 subscribers (6 -> 8, first growth since 16 Dec). 23 Dec = 151 views, best day since November.
+  Traffic 20-26 Dec: search 62%, Shorts feed 34% (101, doubled).
+- Best start ever: 028 "ChatGPT Now Has 15 New Voices, Even on Free" 111 views in ~3 days. 026 still growing (193). 027 desktop-only 61.
+- Pattern: news Shorts go flat after ~1 week; lasting how-to's (026, 018, L004) keep growing -> new rule 14: Thursday = evergreen how-to
+  Short (3-week test from 31 Dec). Rule 15: phone-first features.
+- Shorts series (seasons/episodes) is YPP-only: not open to us. 028's Metricool status is ERROR only because the first comment failed.
+- Frames at 1 s look hazy in 027/029/030 too, but 026 (best) is also hazy: no link to views, rule 13 stays, no engine change.
+- vidIQ: 15 credits used (80 left until 12 Jan). Outliers: everyday AI tasks (Gemini dining-space layout 5M, exam questions 124k,
+  photo-fix commands 16.5k).

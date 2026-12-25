@@ -77,6 +77,8 @@ Copy the format of `videos/001v2/script.json`. Rules that make people stay:
 - New brand/tech words the voice may mispronounce: add them to CUSTOM in engine/voice.py (misaki symbols, see file).
 
 ### 3a. Two formats (alternate; Tue + Thu = DEMO, Wed + Fri = NEWS)
+Since 2026-12-26 the Thursday Short (Wed-night run) is an **EVERGREEN HOW-TO** in DEMO style: a lasting everyday task + a free
+phone AI + the result, title = the exact search phrase, no "new" claim (see channel/analysis/latest.md rule 14). Tuesday stays a DEMO of a new feature.
 - **DEMO ("show the result")**: show a real, surprising AI result on screen. Make it with Cloudinary
   `generate-image` (managed_asset, public_id `ai-daily-drop/<id>-result`, aspect 9:16, model family nano-banana) or
   `generate-image-from-images` (before -> after, e.g. a Pixabay photo turned into a cartoon/3D/painting).

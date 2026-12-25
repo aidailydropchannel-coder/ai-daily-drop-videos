@@ -586,9 +586,10 @@
    "metricool_uuid": "-2873224538277983021",
    "cloudinary": "ai-daily-drop/030-chatgpt-santa-voice",
    "thumbnail": "ai-daily-drop/030-chatgpt-santa-voice-thumb",
-   "status": "scheduled",
+   "status": "published",
    "review": "FIX (applied once: Santa opens frame 0 instead of an unrelated couple, Santa thumbnail bg, hand-with-phone for the snowflake step, Christmas living room for the stat + 'UNTIL JAN 1' label, CTA loops back to Santa with full question and lower headline; t2online removed from sources)",
-   "related_long": "L002-how-to-use-chatgpt-for-free"
+   "related_long": "L002-how-to-use-chatgpt-for-free",
+   "youtube_id": "IWJ9Ly1L6c0"
   }
  ],
  "posts_this_month": {

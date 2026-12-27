@@ -1,0 +1,61 @@
+{
+ "id": "L005-how-to-change-chatgpt-voice-b",
+ "orientation": "landscape",
+ "items": [
+  {
+   "name": "g1_2_1",
+   "q": "man listening phone earbuds",
+   "kind": "video"
+  },
+  {
+   "name": "g2_4_0",
+   "q": "young man interview practice",
+   "kind": "video"
+  },
+  {
+   "name": "g3_1_0",
+   "q": "headphones music listening",
+   "kind": "video"
+  },
+  {
+   "name": "g3_4_0",
+   "q": "smartphone chat messages",
+   "kind": "video"
+  },
+  {
+   "name": "g3_4_1",
+   "q": "man sitting bench phone",
+   "kind": "video"
+  },
+  {
+   "name": "g4_0_0",
+   "q": "woman phone kitchen morning",
+   "kind": "video"
+  },
+  {
+   "name": "g4_4_1",
+   "q": "people talking market",
+   "kind": "video"
+  },
+  {
+   "name": "g5_0_0",
+   "q": "hand holding phone window light",
+   "kind": "video"
+  },
+  {
+   "name": "g5_3_0",
+   "q": "woman walking phone city daylight",
+   "kind": "video"
+  },
+  {
+   "name": "g6_4_1",
+   "q": "smartphone camera hand",
+   "kind": "video"
+  },
+  {
+   "name": "g6_5_0",
+   "q": "phone privacy lock screen",
+   "kind": "video"
+  }
+ ]
+}

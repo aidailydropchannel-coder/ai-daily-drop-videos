@@ -7,7 +7,7 @@
  "music": "anno-domini-beats-all-for-you",
  "title": "How to Change ChatGPT Voice (New Voices 2026 Tutorial)",
  "description_intro": "How to change ChatGPT voice, step by step: Settings → Voice → Voice on the app and the website, the 15 new ChatGPT voices and accents (free users too), how to pick a male or female sounding voice, how to change the voice language and speed, Read Aloud and other voice settings, and what is free vs paid.\n\nWhich voice did you pick? Tell us in the comments!\n\nNew AI tutorial every Sunday on our channel, plus new AI Shorts during the week. 🔔 Subscribe to AI Daily Drop.",
- "sources_text": "Sources:\n- OpenAI Help Center, \"GPT-Live FAQ\" (checked Dec 27, 2026): Settings → Voice → Voice; 9 standard voices (Arbor, Breeze, Cove, Ember, Juniper, Maple, Sol, Spruce, Vale) + language voices; Settings → Voice → Language; pick a voice the first time; Start with Voice; background conversations; voices vary by region and account; plan limits (Free limited, Go 3 hours per rolling 24 hours)\n- OpenAI Help Center, \"Changing your voice settings in ChatGPT\" (checked Dec 27, 2026): Advanced and Standard Voice retired Dec 11, 2026; Read Aloud (web) Settings → Voice → Model: Latest or Legacy, Legacy until Jan 5, 2027\n- OpenAI, \"Introducing GPT-Live-1.2 with full-duplex video\" (Dec 18, 2026): 15 new voices, 41 voices across 11 languages; Free and Go get GPT-Live-1.2 Quip; live video and screen sharing on Plus, Pro, Business and Enterprise\n- AI for Mortals, \"ChatGPT Voice Mode Can Now See: How to Use GPT-Live-1.2\" (Dec 18, 2026): new voices incl. Free and Go (English UK/India/Australia/Ireland, Egyptian Arabic, Mandarin, Spanish (Spain), Turkish); switching voice mid-call starts a new call in the same chat\n- What is ChatGPT UK, \"How to Change ChatGPT Voice: Every Voice Option\" (updated Dec 14, 2026): voices are not labelled male or female; ask ChatGPT to speak slower or faster, no exact speed control\nProduct images: OpenAI. Stock footage: Pixabay.",
+ "sources_text": "Sources:\n- OpenAI Help Center, \"GPT-Live FAQ\" (checked Dec 27, 2026): Settings → Voice → Voice; 9 standard voices (Arbor, Breeze, Cove, Ember, Juniper, Maple, Sol, Spruce, Vale) + language voices; Settings → Voice → Language; pick a voice the first time; Start with Voice; background conversations; voices vary by region and account; voice chats can use web search and memory; audio clips kept 30 days, used for training only if you turn it on in Settings → Data controls; plan limits (Free limited, Go 3 hours per rolling 24 hours)\n- OpenAI Help Center, \"Changing your voice settings in ChatGPT\" (checked Dec 27, 2026): Advanced and Standard Voice retired Dec 11, 2026; Read Aloud (web) Settings → Voice → Model: Latest or Legacy, Legacy until Jan 5, 2027\n- OpenAI, \"Introducing GPT-Live-1.2 with full-duplex video\" (Dec 18, 2026): 15 new voices, 41 voices across 11 languages; Free and Go get GPT-Live-1.2 Quip; live video and screen sharing on Plus, Pro, Business and Enterprise\n- AI for Mortals, \"ChatGPT Voice Mode Can Now See: How to Use GPT-Live-1.2\" (Dec 18, 2026): new voices incl. Free and Go (English UK/India/Australia/Ireland, Egyptian Arabic, Mandarin, Spanish (Spain), Turkish); switching voice mid-call starts a new call in the same chat\n- What is ChatGPT UK, \"How to Change ChatGPT Voice: Every Voice Option\" (updated Dec 14, 2026): voices are not labelled male or female; ask ChatGPT to speak slower or faster, no exact speed control\nProduct images: OpenAI. Stock footage: Pixabay.",
  "hashtags": "#ChatGPT #ChatGPTVoice #AItools #ChatGPTTutorial #FreeAI",
  "tags": [
   "how to change chatgpt voice",
@@ -57,12 +57,13 @@
       "accent": 1
      },
      "clips": [
-      "g0_0_0.png",
+      "g0_1_0.png",
       "g0_0_1.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     },
     {
-     "say": "Let's start with step one.",
+     "say": "The path is Settings, Voice, then Voice. Here it is, step by step.",
      "footage": [
       {
        "url": "https://images.ctfassets.net/kftzwdyauwt9/54glGpDpS58mKdx6Y3GobW/6ea5121851a36b8cf0505a96be2de994/bidi-art-card_16_9__1_.png?w=1600&h=900&fit=fill",
@@ -70,8 +71,15 @@
       }
      ],
      "clips": [
-      "g0_1_0.png"
-     ]
+      "g1_2_0.mp4@1"
+     ],
+     "graphic": {
+      "type": "feature",
+      "icon": "mic",
+      "title": "Settings → Voice → Voice",
+      "subtitle": "Pick your new voice there."
+     },
+     "clips_locked": true
     }
    ]
   },
@@ -113,9 +121,10 @@
       "icon_right": "chat"
      },
      "clips": [
-      "g1_1_0.mp4@1",
-      "g1_1_1.mp4@1"
-     ]
+      "g0_1_0.png",
+      "g1_1_0.mp4@1"
+     ],
+     "clips_locked": true
     },
     {
      "say": "Pick the one you like. It becomes your voice for every new voice chat.",
@@ -124,9 +133,9 @@
       "man smiling phone daylight"
      ],
      "clips": [
-      "g1_2_0.mp4@1",
-      "g1_2_1.mp4@1"
-     ]
+      "g2_0_0.png"
+     ],
+     "clips_locked": true
     },
     {
      "say": "On the website, it's the same path: Settings, then Voice. And the very first time you start a voice chat, ChatGPT asks you to pick a voice anyway.",
@@ -225,9 +234,10 @@
       "traveler airport phone"
      ],
      "clips": [
-      "g2_4_0.mp4@1",
-      "g2_4_1.mp4@1"
-     ]
+      "g2_4_1.mp4@1",
+      "g2_3_0.mp4@4"
+     ],
+     "clips_locked": true
     },
     {
      "say": "They're rolling out gradually, and the list can be different by region and account. So if you don't see them yet, update the app and check again soon.",
@@ -279,8 +289,9 @@
       ]
      },
      "clips": [
-      "g3_1_0.mp4@1"
-     ]
+      "g3_0_1.mp4@3"
+     ],
+     "clips_locked": true
     },
     {
      "say": "The easy way: pick one, start a short voice chat, say hello, and listen. Then try the next one.",
@@ -309,9 +320,10 @@
       "man phone park bench sunny"
      ],
      "clips": [
-      "g3_4_0.mp4@1",
-      "g3_4_1.mp4@1"
-     ]
+      "g3_4_1.mp4@1",
+      "g2_0_1.mp4@4"
+     ],
+     "clips_locked": true
     }
    ]
   },
@@ -333,8 +345,9 @@
       "icon_right": "chat"
      },
      "clips": [
-      "g4_0_0.mp4@1"
-     ]
+      "g1_2_1.mp4@4"
+     ],
+     "clips_locked": true
     },
     {
      "say": "This helps a lot if voice mode keeps hearing the wrong language.",
@@ -376,8 +389,9 @@
      ],
      "clips": [
       "g4_4_0.mp4@1",
-      "g4_4_1.mp4@1"
-     ]
+      "g2_0_0.png"
+     ],
+     "clips_locked": true
     },
     {
      "say": "Want it slower or faster? There's no exact speed slider. Just say: speak a bit slower, please.",
@@ -448,7 +462,8 @@
      ],
      "clips": [
       "g5_3_0.mp4@1"
-     ]
+     ],
+     "clips_locked": true
     }
    ]
   },
@@ -480,7 +495,7 @@
       "type": "feature",
       "icon": "lock",
       "title": "Free plan",
-      "subtitle": "GPT-Live-1.2 Quip, limited time"
+      "subtitle": "GPT-Live-1.2 Quip, limited minutes"
      },
      "clips": [
       "g6_1_0.mp4@1"
@@ -532,8 +547,9 @@
       "subtitle": "Settings → Data controls"
      },
      "clips": [
-      "g6_5_0.mp4@1"
-     ]
+      "g0_1_0.png"
+     ],
+     "clips_locked": true
     }
    ]
   },
@@ -578,5 +594,72 @@
     }
    ]
   }
- ]
+ ],
+ "thumbs": [
+  {
+   "name": "A",
+   "idea": "benefit + real number: OpenAI's own languages screen as hero",
+   "lines": [
+    "15 NEW",
+    "VOICES"
+   ],
+   "accent": 1,
+   "accent_color": "yellow",
+   "badge": "FREE",
+   "hero": {
+    "type": "image",
+    "src": "g2_0_0.png"
+   }
+  },
+  {
+   "name": "B",
+   "idea": "personal choice: pick your accent, voice orb hero",
+   "lines": [
+    "PICK YOUR",
+    "ACCENT"
+   ],
+   "accent": 1,
+   "accent_color": "yellow",
+   "badge": "NEW",
+   "hero": {
+    "type": "image",
+    "src": "g0_1_0.png"
+   }
+  },
+  {
+   "name": "C",
+   "idea": "giant 15 + brand name (review fix: ChatGPT on the thumbnail, no double FREE)",
+   "lines": [
+    "CHATGPT",
+    "NEW VOICES"
+   ],
+   "accent": 1,
+   "accent_color": "yellow",
+   "badge": "FREE",
+   "hero": {
+    "type": "number",
+    "text": "15",
+    "icons": [
+     "mic",
+     "chat",
+     "spark"
+    ],
+    "font": 400,
+    "cx": 975,
+    "cy": 300
+   }
+  }
+ ],
+ "thumb_choice": "C",
+ "chapters": [
+  "00:00 Intro",
+  "00:11 Step 1: Change ChatGPT voice in Settings",
+  "00:46 Step 2: Try the 15 new ChatGPT voices",
+  "01:28 Step 3: Male or female voice",
+  "02:04 Step 4: Change ChatGPT voice language and speed",
+  "02:46 Step 5: Read Aloud voice and other voice settings",
+  "03:16 Step 6: Free vs paid ChatGPT voice",
+  "04:04 Recap"
+ ],
+ "description": "How to change ChatGPT voice, step by step: Settings → Voice → Voice on the app and the website, the 15 new ChatGPT voices and accents (free users too), how to pick a male or female sounding voice, how to change the voice language and speed, Read Aloud and other voice settings, and what is free vs paid.\n\nWhich voice did you pick? Tell us in the comments!\n\nNew AI tutorial every Sunday on our channel, plus new AI Shorts during the week. 🔔 Subscribe to AI Daily Drop.\n\nChapters:\n00:00 Intro\n00:11 Step 1: Change ChatGPT voice in Settings\n00:46 Step 2: Try the 15 new ChatGPT voices\n01:28 Step 3: Male or female voice\n02:04 Step 4: Change ChatGPT voice language and speed\n02:46 Step 5: Read Aloud voice and other voice settings\n03:16 Step 6: Free vs paid ChatGPT voice\n04:04 Recap\n\nSources:\n- OpenAI Help Center, \"GPT-Live FAQ\" (checked Dec 27, 2026): Settings → Voice → Voice; 9 standard voices (Arbor, Breeze, Cove, Ember, Juniper, Maple, Sol, Spruce, Vale) + language voices; Settings → Voice → Language; pick a voice the first time; Start with Voice; background conversations; voices vary by region and account; voice chats can use web search and memory; audio clips kept 30 days, used for training only if you turn it on in Settings → Data controls; plan limits (Free limited, Go 3 hours per rolling 24 hours)\n- OpenAI Help Center, \"Changing your voice settings in ChatGPT\" (checked Dec 27, 2026): Advanced and Standard Voice retired Dec 11, 2026; Read Aloud (web) Settings → Voice → Model: Latest or Legacy, Legacy until Jan 5, 2027\n- OpenAI, \"Introducing GPT-Live-1.2 with full-duplex video\" (Dec 18, 2026): 15 new voices, 41 voices across 11 languages; Free and Go get GPT-Live-1.2 Quip; live video and screen sharing on Plus, Pro, Business and Enterprise\n- AI for Mortals, \"ChatGPT Voice Mode Can Now See: How to Use GPT-Live-1.2\" (Dec 18, 2026): new voices incl. Free and Go (English UK/India/Australia/Ireland, Egyptian Arabic, Mandarin, Spanish (Spain), Turkish); switching voice mid-call starts a new call in the same chat\n- What is ChatGPT UK, \"How to Change ChatGPT Voice: Every Voice Option\" (updated Dec 14, 2026): voices are not labelled male or female; ask ChatGPT to speak slower or faster, no exact speed control\nProduct images: OpenAI. Stock footage: Pixabay.\n\n#ChatGPT #ChatGPTVoice #AItools #ChatGPTTutorial #FreeAI"
 }

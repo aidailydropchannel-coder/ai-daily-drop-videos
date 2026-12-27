@@ -55,7 +55,11 @@
        "VOICE"
       ],
       "accent": 1
-     }
+     },
+     "clips": [
+      "g0_0_0.png",
+      "g0_0_1.mp4@1"
+     ]
     },
     {
      "say": "Let's start with step one.",
@@ -64,6 +68,9 @@
        "url": "https://images.ctfassets.net/kftzwdyauwt9/54glGpDpS58mKdx6Y3GobW/6ea5121851a36b8cf0505a96be2de994/bidi-art-card_16_9__1_.png?w=1600&h=900&fit=fill",
        "q": "OpenAI GPT-Live art card"
       }
+     ],
+     "clips": [
+      "g0_1_0.png"
      ]
     }
    ]
@@ -86,7 +93,11 @@
       "right": "Settings",
       "icon_left": "pin",
       "icon_right": "gauge"
-     }
+     },
+     "clips": [
+      "g1_0_0.mp4@1",
+      "g1_0_1.mp4@1"
+     ]
     },
     {
      "say": "Tap Voice, and then tap Voice again. Now you see the full list of voices.",
@@ -100,13 +111,21 @@
       "right": "Voice",
       "icon_left": "mic",
       "icon_right": "chat"
-     }
+     },
+     "clips": [
+      "g1_1_0.mp4@1",
+      "g1_1_1.mp4@1"
+     ]
     },
     {
      "say": "Pick the one you like. It becomes your voice for every new voice chat.",
      "footage": [
       "young woman smiling phone",
       "man listening phone earbuds"
+     ],
+     "clips": [
+      "g1_2_0.mp4@1",
+      "g1_2_1.mp4@1"
      ]
     },
     {
@@ -114,6 +133,10 @@
      "footage": [
       "woman laptop home daylight",
       "hands typing laptop keyboard"
+     ],
+     "clips": [
+      "g1_3_0.mp4@1",
+      "g1_3_1.mp4@1"
      ]
     },
     {
@@ -121,6 +144,10 @@
      "footage": [
       "phone app store download",
       "woman phone sofa smiling"
+     ],
+     "clips": [
+      "g1_4_0.mp4@1",
+      "g1_4_1.mp4@1"
      ]
     }
    ]
@@ -144,13 +171,21 @@
       "value": 15,
       "label": "new voices",
       "note": "41 voices in 11 languages"
-     }
+     },
+     "clips": [
+      "g2_0_0.png",
+      "g2_0_1.mp4@1"
+     ]
     },
     {
      "say": "That makes forty one voices, in eleven languages.",
      "footage": [
       "world map globe",
       "people city street sunny"
+     ],
+     "clips": [
+      "g2_1_0.mp4@1",
+      "g2_1_1.mp4@1"
      ]
     },
     {
@@ -168,12 +203,19 @@
        "Mandarin Chinese",
        "Spanish (Spain) · Turkish"
       ]
-     }
+     },
+     "clips": [
+      "g2_2_0.mp4@1",
+      "g2_2_1.mp4@1"
+     ]
     },
     {
      "say": "And the good news: they're included for free users too.",
      "footage": [
       "happy woman phone outdoors"
+     ],
+     "clips": [
+      "g2_3_0.mp4@1"
      ]
     },
     {
@@ -181,6 +223,10 @@
      "footage": [
       "young man interview practice",
       "traveler airport phone"
+     ],
+     "clips": [
+      "g2_4_0.mp4@1",
+      "g2_4_1.mp4@1"
      ]
     },
     {
@@ -188,6 +234,10 @@
      "footage": [
       "phone app update screen",
       "man phone park daylight"
+     ],
+     "clips": [
+      "g2_5_0.mp4@1",
+      "g2_5_1.mp4@1"
      ]
     }
    ]
@@ -208,7 +258,11 @@
       "icon": "mic",
       "title": "No labels",
       "subtitle": "OpenAI doesn't mark voices male or female."
-     }
+     },
+     "clips": [
+      "g3_0_0.mp4@1",
+      "g3_0_1.mp4@1"
+     ]
     },
     {
      "say": "The main English voices are Arbor, Breeze, Cove, Ember, Juniper, Maple, Sol, Spruce and Vale.",
@@ -223,19 +277,29 @@
        "Ember · Juniper · Maple",
        "Sol · Spruce · Vale"
       ]
-     }
+     },
+     "clips": [
+      "g3_1_0.mp4@1"
+     ]
     },
     {
      "say": "The easy way: pick one, start a short voice chat, say hello, and listen. Then try the next one.",
      "footage": [
       "woman speaking smartphone voice",
       "young man phone smiling"
+     ],
+     "clips": [
+      "g3_2_0.mp4@1",
+      "g3_2_1.mp4@1"
      ]
     },
     {
      "say": "Tip: remember the two you like best, so you can switch back fast.",
      "footage": [
       "notebook pen desk bright"
+     ],
+     "clips": [
+      "g3_3_0.mp4@1"
      ]
     },
     {
@@ -243,6 +307,10 @@
      "footage": [
       "smartphone chat messages",
       "man sitting bench phone"
+     ],
+     "clips": [
+      "g3_4_0.mp4@1",
+      "g3_4_1.mp4@1"
      ]
     }
    ]
@@ -263,18 +331,27 @@
       "right": "Language",
       "icon_left": "mic",
       "icon_right": "chat"
-     }
+     },
+     "clips": [
+      "g4_0_0.mp4@1"
+     ]
     },
     {
      "say": "This helps a lot if voice mode keeps hearing the wrong language.",
      "footage": [
       "confused man phone"
+     ],
+     "clips": [
+      "g4_1_0.mp4@1"
      ]
     },
     {
      "say": "If your accent gets misheard, set the language first, then speak a little slower and closer to the phone.",
      "footage": [
       "man speaking phone close"
+     ],
+     "clips": [
+      "g4_2_0.mp4@1"
      ]
     },
     {
@@ -286,13 +363,20 @@
       "type": "prompt",
       "label": "SAY THIS",
       "text": "Please answer in Hindi now."
-     }
+     },
+     "clips": [
+      "g4_3_0.mp4@1"
+     ]
     },
     {
      "say": "Some languages have their own native voices, like French, German, Hindi, Japanese, Korean, Brazilian Portuguese and Mexican Spanish.",
      "footage": [
       "students talking campus",
       "people talking market"
+     ],
+     "clips": [
+      "g4_4_0.mp4@1",
+      "g4_4_1.mp4@1"
      ]
     },
     {
@@ -304,7 +388,10 @@
       "type": "prompt",
       "label": "SAY THIS",
       "text": "Speak a bit slower, please."
-     }
+     },
+     "clips": [
+      "g4_5_0.mp4@1"
+     ]
     }
    ]
   },
@@ -317,6 +404,9 @@
      "say": "Step five: three more settings worth knowing.",
      "footage": [
       "hand holding phone window light"
+     ],
+     "clips": [
+      "g5_0_0.mp4@1"
      ]
     },
     {
@@ -330,7 +420,11 @@
       "icon": "chat",
       "title": "Read Aloud",
       "subtitle": "Settings → Voice → Model: Latest or Legacy"
-     }
+     },
+     "clips": [
+      "g5_1_0.mp4@1",
+      "g5_1_1.mp4@1"
+     ]
     },
     {
      "say": "Second, on your phone, turn on Start with Voice, and every new chat opens straight in voice mode.",
@@ -342,12 +436,18 @@
       "icon": "mic",
       "title": "Start with Voice",
       "subtitle": "New chats open in voice mode."
-     }
+     },
+     "clips": [
+      "g5_2_0.mp4@1"
+     ]
     },
     {
      "say": "Third, background conversations are also controlled in Settings, Voice.",
      "footage": [
       "woman walking phone city daylight"
+     ],
+     "clips": [
+      "g5_3_0.mp4@1"
      ]
     }
    ]
@@ -365,6 +465,10 @@
        "q": "OpenAI GPT-Live art card"
       },
       "woman talking phone balcony"
+     ],
+     "clips": [
+      "g6_0_0.png",
+      "g6_0_1.mp4@1"
      ]
     },
     {
@@ -377,7 +481,10 @@
       "icon": "lock",
       "title": "Free plan",
       "subtitle": "GPT-Live-1.2 Quip, limited time"
-     }
+     },
+     "clips": [
+      "g6_1_0.mp4@1"
+     ]
     },
     {
      "say": "Voice chats can also use web search and memory, so you can ask about today's weather out loud.",
@@ -387,12 +494,19 @@
        "q": "OpenAI GPT-Live weather card"
       },
       "sunny blue sky clouds"
+     ],
+     "clips": [
+      "g6_2_0.png",
+      "g6_2_1.mp4@1"
      ]
     },
     {
      "say": "Go gives you up to three hours, in a rolling twenty four hours.",
      "footage": [
       "clock time watch"
+     ],
+     "clips": [
+      "g6_3_0.mp4@1"
      ]
     },
     {
@@ -400,6 +514,10 @@
      "footage": [
       "man phone camera outdoors",
       "smartphone camera hand"
+     ],
+     "clips": [
+      "g6_4_0.mp4@1",
+      "g6_4_1.mp4@1"
      ]
     },
     {
@@ -412,7 +530,10 @@
       "icon": "shield",
       "title": "Privacy",
       "subtitle": "Settings → Data controls"
-     }
+     },
+     "clips": [
+      "g6_5_0.mp4@1"
+     ]
     }
    ]
   },
@@ -434,7 +555,10 @@
        "Settings → Voice → Language",
        "Ask: speak slower, please"
       ]
-     }
+     },
+     "clips": [
+      "g7_0_0.mp4@1"
+     ]
     }
    ]
   },

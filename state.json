@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 6,
+ "next_music_index": 0,
  "videos": [
   {
    "id": "001v2",
@@ -594,7 +594,7 @@
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 18
+  "2026-12": 19
  },
  "hook_styles": [
   "shock-claim",
@@ -689,9 +689,34 @@
    ],
    "review": "FIX (applied: bright Cora templates grid at frame 0 instead of dim dragon, thumbnail B '1 PROMPT FULL DESIGN' with templates hero instead of A 'TEXT TO VIDEO', Seedance UI on the video-models line, allowance chapter shows Dream Lab model menu, sources added for 'replaces Canva AI', model makers and 16 reference images)",
    "youtube_id": "JrBRWfhw_9I"
+  },
+  {
+   "id": "L005-how-to-change-chatgpt-voice",
+   "episode": 5,
+   "format": "tutorial",
+   "title": "How to Change ChatGPT Voice (New Voices 2026 Tutorial)",
+   "topic": "Search tutorial: Settings → Voice → Voice (app + web), 15 new GPT-Live-1.2 voices (UK/India/Australia/Ireland English, Egyptian Arabic, Mandarin, Spain Spanish, Turkish; free too), male/female (no labels, 9 standard names), language + speed (Settings → Voice → Language, ask mid-chat), Read Aloud Latest/Legacy (until 5 Jan 2027), Start with Voice, free vs paid (Quip, Go 3 h, live video paid), privacy. Facts: OpenAI Help GPT-Live FAQ + Changing your voice settings; OpenAI GPT-Live-1.2 announcement (18 Dec); AI for Mortals; whatischatgpt.co.uk",
+   "keyword": "how to change chatgpt voice (vidIQ 27 Dec: volume 65, competition 25, ~23k/month, +56.6%); related 'how to change voice in chatgpt' 63/31 ~17.8k, 'chatgpt voice' 81/47 ~264k (+130%, IN 25% US 23%), 'chatgpt voice mode' 69/55 ~45k (IN 43%, PK 14%), 'how to change chatgpt voice to male or female' comp 14 (<750)",
+   "length_s": 263.7,
+   "voice": "bm_george",
+   "music": "anno-domini-beats-all-for-you",
+   "thumbnail_choice": "C",
+   "ai_image": null,
+   "slot_pkt": "2026-12-27T21:00",
+   "status": "scheduled",
+   "metricool_post_id": 487777295,
+   "metricool_uuid": "1228708895985780298",
+   "cloudinary": "ai-daily-drop/L005-how-to-change-chatgpt-voice",
+   "thumbnail": "ai-daily-drop/L005-how-to-change-chatgpt-voice-thumb",
+   "related_shorts": [
+    "024-chatgpt-voice-gpt-live",
+    "028-chatgpt-15-new-voices (O5I6QqZNzzY)",
+    "030-chatgpt-santa-voice (IWJ9Ly1L6c0)"
+   ],
+   "review": "FIX (applied: frame 0 = official GPT-Live voice screen instead of weather card, Settings → Voice → Voice card in the intro, official screens behind Step 1, thumbnail C names ChatGPT (no double FREE), sources for web search/memory + 30-day audio, 'limited minutes' wording, repeated shots replaced)"
   }
  ],
- "next_long_number": 5,
+ "next_long_number": 6,
  "series_counters": {
   "Free AI Tool": 4,
   "3 AI Tools You Missed": 1

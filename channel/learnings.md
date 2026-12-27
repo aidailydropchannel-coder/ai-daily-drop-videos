@@ -545,3 +545,18 @@
 - Frames at 1 s look hazy in 027/029/030 too, but 026 (best) is also hazy: no link to views, rule 13 stays, no engine change.
 - vidIQ: 15 credits used (80 left until 12 Jan). Outliers: everyday AI tasks (Gemini dining-space layout 5M, exam questions 124k,
   photo-fix commands 16.5k).
+
+## 2026-12-27 (Sun, weekly tutorial) - L005 How to Change ChatGPT Voice (Sun 27 Dec 21:00 PKT, Metricool 487777295)
+- Topic from latest.md rule H, one vidIQ check (5 credits, 75 left until 12 Jan): "how to change chatgpt voice" volume 65,
+  competition 25 (~23k/month, +57%) = lowest competition of any tutorial so far (L002 54, L003 48, L004 47). "chatgpt voice" 81/47
+  (+130%) shows the cluster is rising; "... to male or female" comp 14 became a chapter.
+- OpenAI's GPT-Live FAQ still says GPT-Live-1.1 (stored copy); the 18 Dec 1.2 announcement on OpenAI's developer forum gives 15 new /
+  41 voices / Free+Go = Quip. openai.com/index pages need approval in scheduled runs (no answer): use the forum announcement + help centre.
+- No official screenshot of the voice picker exists; the 3 OpenAI GPT-Live images (orb, weather, itinerary) were the only product
+  screens. Reviewer: the weather card at frame 0 "doesn't show the result" -> orb voice screen + "Settings → Voice → Voice" card in the intro.
+- Stock: one retry returned 5 duplicates of clips already used (the robot picks the same Pixabay file for similar words): check the sheet
+  for repeats, not only bad shots, and lock clips. "interview practice" -> guitar, "privacy lock screen" -> social-media logos.
+- Review FIX (5, applied once): frame 0, product screens in Step 1, thumbnail without brand + double FREE, 2 unsourced facts, repeats.
+  Length 4:23, -14.2 LUFS, TP -4.0. Cloudinary image generation not used (quota 0 until January).
+- Metricool: 030 PUBLISHED (YT IWJ9Ly1L6c0). Views 19-24 Dec: 37, 26, 19, 105, 151, 130 (25-26 not in yet); subscribers 8.
+  December posts: 19 of 20 (Tue 29 Dec Short = 20; 30 + 31 Dec by hand).

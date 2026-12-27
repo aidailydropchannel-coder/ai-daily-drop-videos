@@ -1,0 +1,281 @@
+{
+ "id": "L005-how-to-change-chatgpt-voice",
+ "orientation": "landscape",
+ "items": [
+  {
+   "name": "g0_0_0",
+   "url": "https://images.ctfassets.net/kftzwdyauwt9/38TRAE6B8AS3hNkoQuKSOl/729b7c415ed4c1b62027449799cead86/gpt-live-visual-answer-weather.png?w=1600&q=90",
+   "q": "OpenAI GPT-Live voice weather card",
+   "kind": "url"
+  },
+  {
+   "name": "g0_0_1",
+   "q": "woman talking to smartphone daylight",
+   "kind": "video"
+  },
+  {
+   "name": "g0_1_0",
+   "url": "https://images.ctfassets.net/kftzwdyauwt9/54glGpDpS58mKdx6Y3GobW/6ea5121851a36b8cf0505a96be2de994/bidi-art-card_16_9__1_.png?w=1600&h=900&fit=fill",
+   "q": "OpenAI GPT-Live art card",
+   "kind": "url"
+  },
+  {
+   "name": "g1_0_0",
+   "q": "hand holding smartphone bright",
+   "kind": "video"
+  },
+  {
+   "name": "g1_0_1",
+   "q": "woman using phone sofa daylight",
+   "kind": "video"
+  },
+  {
+   "name": "g1_1_0",
+   "q": "finger tapping phone screen",
+   "kind": "video"
+  },
+  {
+   "name": "g1_1_1",
+   "q": "man scrolling phone smiling",
+   "kind": "video"
+  },
+  {
+   "name": "g1_2_0",
+   "q": "young woman smiling phone",
+   "kind": "video"
+  },
+  {
+   "name": "g1_2_1",
+   "q": "man listening phone earbuds",
+   "kind": "video"
+  },
+  {
+   "name": "g1_3_0",
+   "q": "woman laptop home daylight",
+   "kind": "video"
+  },
+  {
+   "name": "g1_3_1",
+   "q": "hands typing laptop keyboard",
+   "kind": "video"
+  },
+  {
+   "name": "g1_4_0",
+   "q": "phone app store download",
+   "kind": "video"
+  },
+  {
+   "name": "g1_4_1",
+   "q": "woman phone sofa smiling",
+   "kind": "video"
+  },
+  {
+   "name": "g2_0_0",
+   "url": "https://images.ctfassets.net/kftzwdyauwt9/7IWfPZwH8SaJVikq4PScQP/f327d0d73d35b3989b8d504d5e9fa782/gpt-live-visual-answer-sports.png?w=1600&q=90",
+   "q": "OpenAI GPT-Live sports card",
+   "kind": "url"
+  },
+  {
+   "name": "g2_0_1",
+   "q": "woman talking phone smiling",
+   "kind": "video"
+  },
+  {
+   "name": "g2_1_0",
+   "q": "world map globe",
+   "kind": "video"
+  },
+  {
+   "name": "g2_1_1",
+   "q": "people city street sunny",
+   "kind": "video"
+  },
+  {
+   "name": "g2_2_0",
+   "q": "friends talking cafe daylight",
+   "kind": "video"
+  },
+  {
+   "name": "g2_2_1",
+   "q": "woman video call laptop smiling",
+   "kind": "video"
+  },
+  {
+   "name": "g2_3_0",
+   "q": "happy woman phone outdoors",
+   "kind": "video"
+  },
+  {
+   "name": "g2_4_0",
+   "q": "young man interview practice",
+   "kind": "video"
+  },
+  {
+   "name": "g2_4_1",
+   "q": "traveler airport phone",
+   "kind": "video"
+  },
+  {
+   "name": "g2_5_0",
+   "q": "phone app update screen",
+   "kind": "video"
+  },
+  {
+   "name": "g2_5_1",
+   "q": "man phone park daylight",
+   "kind": "video"
+  },
+  {
+   "name": "g3_0_0",
+   "q": "man talking phone office",
+   "kind": "video"
+  },
+  {
+   "name": "g3_0_1",
+   "q": "woman talking phone office",
+   "kind": "video"
+  },
+  {
+   "name": "g3_1_0",
+   "q": "headphones music listening",
+   "kind": "video"
+  },
+  {
+   "name": "g3_2_0",
+   "q": "woman speaking smartphone voice",
+   "kind": "video"
+  },
+  {
+   "name": "g3_2_1",
+   "q": "young man phone smiling",
+   "kind": "video"
+  },
+  {
+   "name": "g3_3_0",
+   "q": "notebook pen desk bright",
+   "kind": "video"
+  },
+  {
+   "name": "g3_4_0",
+   "q": "smartphone chat messages",
+   "kind": "video"
+  },
+  {
+   "name": "g3_4_1",
+   "q": "man sitting bench phone",
+   "kind": "video"
+  },
+  {
+   "name": "g4_0_0",
+   "q": "woman phone kitchen morning",
+   "kind": "video"
+  },
+  {
+   "name": "g4_1_0",
+   "q": "confused man phone",
+   "kind": "video"
+  },
+  {
+   "name": "g4_2_0",
+   "q": "man speaking phone close",
+   "kind": "video"
+  },
+  {
+   "name": "g4_3_0",
+   "q": "family talking home daylight",
+   "kind": "video"
+  },
+  {
+   "name": "g4_4_0",
+   "q": "students talking campus",
+   "kind": "video"
+  },
+  {
+   "name": "g4_4_1",
+   "q": "people talking market",
+   "kind": "video"
+  },
+  {
+   "name": "g4_5_0",
+   "q": "woman listening phone smiling",
+   "kind": "video"
+  },
+  {
+   "name": "g5_0_0",
+   "q": "hand holding phone window light",
+   "kind": "video"
+  },
+  {
+   "name": "g5_1_0",
+   "q": "woman laptop reading",
+   "kind": "video"
+  },
+  {
+   "name": "g5_1_1",
+   "q": "laptop screen website bright",
+   "kind": "video"
+  },
+  {
+   "name": "g5_2_0",
+   "q": "man phone morning coffee",
+   "kind": "video"
+  },
+  {
+   "name": "g5_3_0",
+   "q": "woman walking phone city daylight",
+   "kind": "video"
+  },
+  {
+   "name": "g6_0_0",
+   "url": "https://images.ctfassets.net/kftzwdyauwt9/54glGpDpS58mKdx6Y3GobW/6ea5121851a36b8cf0505a96be2de994/bidi-art-card_16_9__1_.png?w=1600&h=900&fit=fill",
+   "q": "OpenAI GPT-Live art card",
+   "kind": "url"
+  },
+  {
+   "name": "g6_0_1",
+   "q": "woman talking phone balcony",
+   "kind": "video"
+  },
+  {
+   "name": "g6_1_0",
+   "q": "student phone library",
+   "kind": "video"
+  },
+  {
+   "name": "g6_2_0",
+   "url": "https://images.ctfassets.net/kftzwdyauwt9/38TRAE6B8AS3hNkoQuKSOl/729b7c415ed4c1b62027449799cead86/gpt-live-visual-answer-weather.png?w=1600&q=90",
+   "q": "OpenAI GPT-Live weather card",
+   "kind": "url"
+  },
+  {
+   "name": "g6_2_1",
+   "q": "sunny blue sky clouds",
+   "kind": "video"
+  },
+  {
+   "name": "g6_3_0",
+   "q": "clock time watch",
+   "kind": "video"
+  },
+  {
+   "name": "g6_4_0",
+   "q": "man phone camera outdoors",
+   "kind": "video"
+  },
+  {
+   "name": "g6_4_1",
+   "q": "smartphone camera hand",
+   "kind": "video"
+  },
+  {
+   "name": "g6_5_0",
+   "q": "phone privacy lock screen",
+   "kind": "video"
+  },
+  {
+   "name": "g7_0_0",
+   "q": "sunny city timelapse",
+   "kind": "video"
+  }
+ ]
+}

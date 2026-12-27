@@ -121,7 +121,7 @@
      "say": "Pick the one you like. It becomes your voice for every new voice chat.",
      "footage": [
       "young woman smiling phone",
-      "man listening phone earbuds"
+      "man smiling phone daylight"
      ],
      "clips": [
       "g1_2_0.mp4@1",
@@ -221,7 +221,7 @@
     {
      "say": "Practising English for an interview or a trip? Pick the accent you will hear most, and talk with it every day.",
      "footage": [
-      "young man interview practice",
+      "woman practicing speaking phone",
       "traveler airport phone"
      ],
      "clips": [
@@ -267,7 +267,7 @@
     {
      "say": "The main English voices are Arbor, Breeze, Cove, Ember, Juniper, Maple, Sol, Spruce and Vale.",
      "footage": [
-      "headphones music listening"
+      "woman headphones smiling bright"
      ],
      "graphic": {
       "type": "bullets",
@@ -305,8 +305,8 @@
     {
      "say": "If you switch voices during a call, ChatGPT starts a new voice call in the same chat, and your text chat stays where it is.",
      "footage": [
-      "smartphone chat messages",
-      "man sitting bench phone"
+      "woman texting phone cafe",
+      "man phone park bench sunny"
      ],
      "clips": [
       "g3_4_0.mp4@1",
@@ -323,7 +323,7 @@
     {
      "say": "Step four: the language. Go to Settings, Voice, and then Language, and choose your main language.",
      "footage": [
-      "woman phone kitchen morning"
+      "woman phone kitchen daylight"
      ],
      "graphic": {
       "type": "flow",
@@ -372,7 +372,7 @@
      "say": "Some languages have their own native voices, like French, German, Hindi, Japanese, Korean, Brazilian Portuguese and Mexican Spanish.",
      "footage": [
       "students talking campus",
-      "people talking market"
+      "people talking office meeting"
      ],
      "clips": [
       "g4_4_0.mp4@1",
@@ -403,7 +403,7 @@
     {
      "say": "Step five: three more settings worth knowing.",
      "footage": [
-      "hand holding phone window light"
+      "hand holding smartphone white"
      ],
      "clips": [
       "g5_0_0.mp4@1"
@@ -444,7 +444,7 @@
     {
      "say": "Third, background conversations are also controlled in Settings, Voice.",
      "footage": [
-      "woman walking phone city daylight"
+      "woman phone street sunny"
      ],
      "clips": [
       "g5_3_0.mp4@1"
@@ -513,7 +513,7 @@
      "say": "Live video and screen sharing are only on paid plans, like Plus and Pro, in the phone app.",
      "footage": [
       "man phone camera outdoors",
-      "smartphone camera hand"
+      "man video call phone"
      ],
      "clips": [
       "g6_4_0.mp4@1",
@@ -523,7 +523,7 @@
     {
      "say": "One privacy note: audio clips are kept for thirty days, and they're only used to train models if you turn that on in Settings, Data controls.",
      "footage": [
-      "phone privacy lock screen"
+      "woman phone sofa bright"
      ],
      "graphic": {
       "type": "feature",

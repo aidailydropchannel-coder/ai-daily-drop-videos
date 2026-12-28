@@ -59,8 +59,8 @@
    ],
    "clips": [
     "s0_0.jpg",
-    "s0_1.mp4@1",
-    "s0_2.mp4@1"
+    "s1_1.mp4@1",
+    "s0_2.mp4@4"
    ],
    "kicker_y": 250
   },
@@ -75,8 +75,7 @@
     "woman looking at phone smiling"
    ],
    "clips": [
-    "s1_0.mp4@1",
-    "s1_1.mp4@1"
+    "s1_1.mp4@7"
    ]
   },
   {
@@ -109,9 +108,7 @@
     "gardener plants sunny"
    ],
    "clips": [
-    "s3_0.mp4@1",
-    "s3_1.mp4@1",
-    "s3_2.mp4@1"
+    "s3_1.mp4@1"
    ]
   },
   {
@@ -127,7 +124,6 @@
     "woman choosing photos smartphone"
    ],
    "clips": [
-    "s4_0.mp4@1",
     "s4_1.mp4@1"
    ]
   },
@@ -146,8 +142,7 @@
     "friends laughing park sunny"
    ],
    "clips": [
-    "s5_0.mp4@1",
-    "s5_1.mp4@1"
+    "s5_0.mp4@1"
    ]
   }
  ]

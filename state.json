@@ -3,7 +3,7 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 1,
+ "next_voice_index": 0,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 0,
+ "next_music_index": 1,
  "videos": [
   {
    "id": "001v2",
@@ -590,11 +590,34 @@
    "review": "FIX (applied once: Santa opens frame 0 instead of an unrelated couple, Santa thumbnail bg, hand-with-phone for the snowflake step, Christmas living room for the stat + 'UNTIL JAN 1' label, CTA loops back to Santa with full question and lower headline; t2online removed from sources)",
    "related_long": "L002-how-to-use-chatgpt-for-free",
    "youtube_id": "IWJ9Ly1L6c0"
+  },
+  {
+   "id": "031-google-photos-recap",
+   "title": "Google Photos Recap 2026: How to Find Your Free Year Video 📸",
+   "format": "demo (official Google Recap 2026 image, cropped; no generation: Cloudinary quota 0)",
+   "pillar": "free-ai-tool",
+   "series": "Free AI Tool #5",
+   "story": "Google Photos Recap 2026 (7 Dec 2026): year recap video from your 2026 photos, stats (moments, selfies, most-photographed person), with Gemini on (eligible users, select countries) captions + playful stories like a career guess; find it at the top of Photos / Memories / Collections; edit: swap photos, remove moments, hide people, soundtrack, CapCut templates (blog.google 'Relive your favorite 2026 moments with Google Photos Recap'; 9to5Google + Digital Trends 7 Dec)",
+   "hook_style": "shock-claim",
+   "voice": "bf_emma",
+   "music": "pulsar-the-grey-room-density-time",
+   "accent": "coral",
+   "headline_y": 390,
+   "length_s": 23.2,
+   "slot": "A",
+   "slot_pkt": "2026-12-29T16:00",
+   "metricool_post_id": 490625539,
+   "metricool_uuid": "-1009638032817436153",
+   "cloudinary": "ai-daily-drop/031-google-photos-recap",
+   "thumbnail": "ai-daily-drop/031-google-photos-recap-thumb",
+   "related_long": null,
+   "review": "FIX (5) applied once",
+   "status": "scheduled"
   }
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 19
+  "2026-12": 20
  },
  "hook_styles": [
   "shock-claim",
@@ -604,7 +627,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 31,
+ "next_video_number": 32,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",
@@ -703,7 +726,7 @@
    "thumbnail_choice": "C",
    "ai_image": null,
    "slot_pkt": "2026-12-27T21:00",
-   "status": "scheduled",
+   "status": "published",
    "metricool_post_id": 487777295,
    "metricool_uuid": "1228708895985780298",
    "cloudinary": "ai-daily-drop/L005-how-to-change-chatgpt-voice",
@@ -713,12 +736,13 @@
     "028-chatgpt-15-new-voices (O5I6QqZNzzY)",
     "030-chatgpt-santa-voice (IWJ9Ly1L6c0)"
    ],
-   "review": "FIX (applied: frame 0 = official GPT-Live voice screen instead of weather card, Settings → Voice → Voice card in the intro, official screens behind Step 1, thumbnail C names ChatGPT (no double FREE), sources for web search/memory + 30-day audio, 'limited minutes' wording, repeated shots replaced)"
+   "review": "FIX (applied: frame 0 = official GPT-Live voice screen instead of weather card, Settings → Voice → Voice card in the intro, official screens behind Step 1, thumbnail C names ChatGPT (no double FREE), sources for web search/memory + 30-day audio, 'limited minutes' wording, repeated shots replaced)",
+   "youtube_id": "lXCmOUa2GvQ"
   }
  ],
  "next_long_number": 6,
  "series_counters": {
-  "Free AI Tool": 4,
+  "Free AI Tool": 5,
   "3 AI Tools You Missed": 1
  },
  "long_voice": "bm_george",
@@ -730,7 +754,7 @@
   "orange",
   "cyan"
  ],
- "next_accent_index": 1,
+ "next_accent_index": 2,
  "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake.",
  "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 23 Dec 2026, get-usage-details). Still 0 left: use official product example media or NEWS until it resets."
 }

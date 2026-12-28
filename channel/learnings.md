@@ -560,3 +560,18 @@
   Length 4:23, -14.2 LUFS, TP -4.0. Cloudinary image generation not used (quota 0 until January).
 - Metricool: 030 PUBLISHED (YT IWJ9Ly1L6c0). Views 19-24 Dec: 37, 26, 19, 105, 151, 130 (25-26 not in yet); subscribers 8.
   December posts: 19 of 20 (Tue 29 Dec Short = 20; 30 + 31 Dec by hand).
+
+## 2026-12-28 (Mon night) - 031 Google Photos Recap 2026 (Tue 29 Dec 16:00 PKT, Metricool 490625539)
+- Research (holiday week, very quiet for consumer AI): ChatGPT sound generation (paid), Dot meetings (Business), YouTube Effect Maker
+  "Make with AI" (desktop + creators only, rule 15), ChatGPT 2026 year recap (not released). Picked Google Photos Recap 2026 (7 Dec):
+  phone-first, free, 1.7B users, perfect timing at year end; Google allowed again from 29 Dec (rule 5; last Google Short 023 on 15 Dec).
+- Official media: the one Google blog image (Recap card fan) is not reachable from the workspace proxy (storage.googleapis.com 403),
+  but the stock robot downloads url footage fine. Cropping it locally into 9:16 (center phone for frame 0, "main cast / 348 selfies"
+  cards for the stats scene) worked well; note: `stock --retry` re-downloads url files (overwrote the crop) and RESETS `clips` in
+  script.json - redo crops and clips after every stock run. A retry letter that was already used returns the old manifest: use a new letter.
+- Frame 0 brightness 90 / detail 1.5 (upscaled official still): accepted for the real product at frame 0.
+- Review FIX (5, applied once): washed-out stock under the hook (added a 3rd clip), bread/tree shots for "career guess" (photographer only),
+  thumbnail "GEMINI GUESSED MY CAREER" overstated (now "YOUR 2026 / RECAP IS / READY"), dance crowd for "swap photos" (selfie clip),
+  CTA logo over headline (headline_y 480). Length 23.2 s.
+- Metricool: L005 PUBLISHED (YT lXCmOUa2GvQ); 029/030 published. Views 21-25 Dec: 19, 105, 151, 130, 54; subscribers 8 (+2 on 24-25 Dec).
+  December posts: 20 of 20 used. Wed 30 + Thu 31 Dec Shorts: make and commit, upload by hand.

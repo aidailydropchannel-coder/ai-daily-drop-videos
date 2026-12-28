@@ -25,22 +25,41 @@
   "https://digitaltrends.com/phones/google-photos-recap-is-back-and-gemini-can-guess-a-career-from-your-camera-roll"
  ],
  "first_comment": "Would you share your Recap or keep it private? 👇",
- "thumb": {"lines": ["GEMINI", "GUESSED", "MY CAREER"], "accent": 1, "badge": "FREE"},
+ "thumb": {
+  "lines": [
+   "GEMINI",
+   "GUESSED",
+   "MY CAREER"
+  ],
+  "accent": 1,
+  "badge": "FREE"
+ },
  "hook_style": "shock-claim",
  "related_long": null,
  "scenes": [
   {
    "type": "hook",
    "kicker": "GOOGLE PHOTOS · FREE",
-   "headline": ["YOUR 2026", "IN ONE", "VIDEO"],
+   "headline": [
+    "YOUR 2026",
+    "IN ONE",
+    "VIDEO"
+   ],
    "accent_line": 0,
    "headline_y": 340,
    "hook_cut": 1.0,
    "say": "Google Photos turned your 2026 into a free recap video. Here's where it is.",
    "footage": [
-    {"url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Launch_video_Cover.width-1300.jpg", "q": "Google official Photos Recap 2026 image"},
-    "friends taking selfie sunny",
+    {
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Launch_video_Cover.width-1300.jpg",
+     "q": "Google official Photos Recap 2026 image"
+    },
+    "two friends selfie sunny day",
     "woman smiling smartphone daylight"
+   ],
+   "clips": [
+    "s0_0.jpg",
+    "s0_2.mp4@1"
    ]
   },
   {
@@ -49,15 +68,29 @@
    "label": "FIND IT",
    "prompt": "Photos → top of the screen → Recap",
    "say": "Update the app and look at the top of Photos, or in Collections.",
-   "footage": ["hand scrolling smartphone photos", "woman looking at phone smiling"]
+   "footage": [
+    "woman scrolling phone daylight",
+    "woman looking at phone smiling"
+   ],
+   "clips": [
+    "s1_0.mp4@1",
+    "s1_1.mp4@1"
+   ]
   },
   {
-   "type": "feature",
-   "icon": "chart",
-   "title": "YOUR STATS",
-   "subtitle": "Moments · selfies · top person",
+   "type": "result",
+   "label": "YOUR STATS",
+   "label_y": 240,
+   "note": "Moments · selfies · top person",
+   "note_pill": true,
+   "note_y": 1170,
    "say": "It counts your moments, selfies and who you photographed most.",
-   "footage": ["friends selfie beach", "girl taking selfie park"]
+   "footage": [
+    {
+     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Launch_video_Cover.width-1300.jpg",
+     "q": "Google official Photos Recap 2026 image"
+    }
+   ]
   },
   {
    "type": "feature",
@@ -65,7 +98,16 @@
    "title": "GEMINI GUESS",
    "subtitle": "A career your photos fit",
    "say": "With Gemini on, in some countries, it guesses a career your photos fit.",
-   "footage": ["chef cooking kitchen smiling", "photographer camera outdoors", "gardener plants sunny"]
+   "footage": [
+    "baker smiling bakery",
+    "photographer camera outdoors",
+    "gardener plants sunny"
+   ],
+   "clips": [
+    "s3_0.mp4@1",
+    "s3_1.mp4@1",
+    "s3_2.mp4@1"
+   ]
   },
   {
    "type": "result",
@@ -75,15 +117,33 @@
    "note_pill": true,
    "note_y": 1170,
    "say": "Swap photos, hide people, or change the song.",
-   "footage": ["family photo album smiling", "friends dancing party daylight"]
+   "footage": [
+    "family photo album smiling",
+    "friends dancing party daylight"
+   ],
+   "clips": [
+    "s4_0.mp4@1",
+    "s4_1.mp4@1"
+   ]
   },
   {
    "type": "cta",
    "kicker": "YOUR TURN",
-   "headline": ["What career", "did your", "2026 get?"],
+   "headline": [
+    "What career",
+    "did your",
+    "2026 get?"
+   ],
    "headline_y": 560,
    "say": "What career did yours get? Follow for a free AI tool weekly.",
-   "footage": ["young woman laughing phone outdoors", "friends laughing city day"]
+   "footage": [
+    "young woman laughing phone outdoors",
+    "friends laughing park sunny"
+   ],
+   "clips": [
+    "s5_0.mp4@1",
+    "s5_1.mp4@1"
+   ]
   }
  ]
 }

@@ -1,0 +1,31 @@
+{
+ "id": "031-google-photos-recap-b",
+ "items": [
+  {
+   "name": "s0_1",
+   "q": "two friends selfie sunny day",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "q": "woman scrolling phone daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Launch_video_Cover.width-1300.jpg",
+   "q": "Google official Photos Recap 2026 image",
+   "kind": "url"
+  },
+  {
+   "name": "s3_0",
+   "q": "baker smiling bakery",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "friends laughing park sunny",
+   "kind": "video"
+  }
+ ]
+}

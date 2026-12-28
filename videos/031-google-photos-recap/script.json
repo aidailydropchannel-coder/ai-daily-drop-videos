@@ -27,9 +27,9 @@
  "first_comment": "Would you share your Recap or keep it private? 👇",
  "thumb": {
   "lines": [
-   "GEMINI",
-   "GUESSED",
-   "MY CAREER"
+   "YOUR 2026",
+   "RECAP IS",
+   "READY"
   ],
   "accent": 1,
   "badge": "FREE"
@@ -46,7 +46,7 @@
     "VIDEO"
    ],
    "accent_line": 0,
-   "headline_y": 340,
+   "headline_y": 390,
    "hook_cut": 1.0,
    "say": "Google Photos turned your 2026 into a free recap video. Here's where it is.",
    "footage": [
@@ -59,8 +59,10 @@
    ],
    "clips": [
     "s0_0.jpg",
-    "s0_2.mp4@1"
-   ]
+    "s1_1.mp4@1",
+    "s0_2.mp4@4"
+   ],
+   "kicker_y": 250
   },
   {
    "type": "prompt",
@@ -73,8 +75,7 @@
     "woman looking at phone smiling"
    ],
    "clips": [
-    "s1_0.mp4@1",
-    "s1_1.mp4@1"
+    "s1_1.mp4@7"
    ]
   },
   {
@@ -90,6 +91,9 @@
      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Launch_video_Cover.width-1300.jpg",
      "q": "Google official Photos Recap 2026 image"
     }
+   ],
+   "clips": [
+    "s2_0.jpg"
    ]
   },
   {
@@ -104,9 +108,7 @@
     "gardener plants sunny"
    ],
    "clips": [
-    "s3_0.mp4@1",
-    "s3_1.mp4@1",
-    "s3_2.mp4@1"
+    "s3_1.mp4@1"
    ]
   },
   {
@@ -118,12 +120,12 @@
    "note_y": 1170,
    "say": "Swap photos, hide people, or change the song.",
    "footage": [
-    "family photo album smiling",
-    "friends dancing party daylight"
+    "hand editing photos phone",
+    "woman choosing photos smartphone"
    ],
    "clips": [
     "s4_0.mp4@1",
-    "s4_1.mp4@1"
+    "s4_1.mp4@2"
    ]
   },
   {
@@ -134,15 +136,14 @@
     "did your",
     "2026 get?"
    ],
-   "headline_y": 560,
+   "headline_y": 480,
    "say": "What career did yours get? Follow for a free AI tool weekly.",
    "footage": [
     "young woman laughing phone outdoors",
     "friends laughing park sunny"
    ],
    "clips": [
-    "s5_0.mp4@1",
-    "s5_1.mp4@1"
+    "s5_0.mp4@1"
    ]
   }
  ]

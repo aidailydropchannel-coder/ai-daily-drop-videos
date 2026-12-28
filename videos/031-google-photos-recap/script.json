@@ -1,0 +1,89 @@
+{
+ "id": "031-google-photos-recap",
+ "format": "demo",
+ "voice": "bf_emma",
+ "speed": 1.15,
+ "music": "pulsar-the-grey-room-density-time",
+ "accent": "coral",
+ "title": "Google Photos Recap 2026: How to Find Your Free Year Video 📸",
+ "description": "Google Photos Recap 2026 turns the photos and videos you took this year into a free recap video, on Android and iPhone.\nUpdate the Google Photos app, then look for your Recap at the top of Photos, in the Memories carousel, or in the Collections tab. It shows how many moments you captured, your selfie count and the person you photographed most. With Gemini in Google Photos turned on (eligible users in select countries), it adds personal captions and playful stories, like a career your photos say you qualify for. Tap Edit to swap photos, remove moments, hide certain people or pick a new song, and you can edit it with CapCut templates.\nNew AI tutorial every Sunday on our channel.\n\nWhat career did your 2026 get? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for a free AI tool every week.\n\nSource: Google, \"Relive your favorite 2026 moments with Google Photos Recap\" (December 7, 2026); 9to5Google, \"Google Photos Recap 2026\" (December 7, 2026); Digital Trends (December 7, 2026). Stock footage: Pixabay.\n\n#AItools #AInews #Shorts #GooglePhotos #GooglePhotosRecap",
+ "tags": [
+  "Google Photos Recap",
+  "Google Photos Recap 2026",
+  "Google Photos",
+  "Gemini Google Photos",
+  "year in review 2026",
+  "recap video",
+  "Google Gemini",
+  "free AI tools",
+  "AI photo",
+  "AI news"
+ ],
+ "sources": [
+  "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
+  "https://9to5google.com/2026/12/07/google-photos-recap-2026/",
+  "https://digitaltrends.com/phones/google-photos-recap-is-back-and-gemini-can-guess-a-career-from-your-camera-roll"
+ ],
+ "first_comment": "Would you share your Recap or keep it private? 👇",
+ "thumb": {"lines": ["GEMINI", "GUESSED", "MY CAREER"], "accent": 1, "badge": "FREE"},
+ "hook_style": "shock-claim",
+ "related_long": null,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "GOOGLE PHOTOS · FREE",
+   "headline": ["YOUR 2026", "IN ONE", "VIDEO"],
+   "accent_line": 0,
+   "headline_y": 340,
+   "hook_cut": 1.0,
+   "say": "Google Photos turned your 2026 into a free recap video. Here's where it is.",
+   "footage": [
+    {"url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Launch_video_Cover.width-1300.jpg", "q": "Google official Photos Recap 2026 image"},
+    "friends taking selfie sunny",
+    "woman smiling smartphone daylight"
+   ]
+  },
+  {
+   "type": "prompt",
+   "kicker": "HOW TO",
+   "label": "FIND IT",
+   "prompt": "Photos → top of the screen → Recap",
+   "say": "Update the app and look at the top of Photos, or in Collections.",
+   "footage": ["hand scrolling smartphone photos", "woman looking at phone smiling"]
+  },
+  {
+   "type": "feature",
+   "icon": "chart",
+   "title": "YOUR STATS",
+   "subtitle": "Moments · selfies · top person",
+   "say": "It counts your moments, selfies and who you photographed most.",
+   "footage": ["friends selfie beach", "girl taking selfie park"]
+  },
+  {
+   "type": "feature",
+   "icon": "spark",
+   "title": "GEMINI GUESS",
+   "subtitle": "A career your photos fit",
+   "say": "With Gemini on, in some countries, it guesses a career your photos fit.",
+   "footage": ["chef cooking kitchen smiling", "photographer camera outdoors", "gardener plants sunny"]
+  },
+  {
+   "type": "result",
+   "label": "MAKE IT YOURS",
+   "label_y": 240,
+   "note": "Swap photos · hide people · new song",
+   "note_pill": true,
+   "note_y": 1170,
+   "say": "Swap photos, hide people, or change the song.",
+   "footage": ["family photo album smiling", "friends dancing party daylight"]
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR TURN",
+   "headline": ["What career", "did your", "2026 get?"],
+   "headline_y": 560,
+   "say": "What career did yours get? Follow for a free AI tool weekly.",
+   "footage": ["young woman laughing phone outdoors", "friends laughing city day"]
+  }
+ ]
+}

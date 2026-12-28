@@ -1,0 +1,76 @@
+{
+ "id": "031-google-photos-recap",
+ "items": [
+  {
+   "name": "s0_0",
+   "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Launch_video_Cover.width-1300.jpg",
+   "q": "Google official Photos Recap 2026 image",
+   "kind": "url"
+  },
+  {
+   "name": "s0_1",
+   "q": "friends taking selfie sunny",
+   "kind": "video"
+  },
+  {
+   "name": "s0_2",
+   "q": "woman smiling smartphone daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "q": "hand scrolling smartphone photos",
+   "kind": "video"
+  },
+  {
+   "name": "s1_1",
+   "q": "woman looking at phone smiling",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "friends selfie beach",
+   "kind": "video"
+  },
+  {
+   "name": "s2_1",
+   "q": "girl taking selfie park",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "q": "chef cooking kitchen smiling",
+   "kind": "video"
+  },
+  {
+   "name": "s3_1",
+   "q": "photographer camera outdoors",
+   "kind": "video"
+  },
+  {
+   "name": "s3_2",
+   "q": "gardener plants sunny",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "family photo album smiling",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "friends dancing party daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "young woman laughing phone outdoors",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "friends laughing city day",
+   "kind": "video"
+  }
+ ]
+}

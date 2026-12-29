@@ -1,0 +1,15 @@
+{
+ "id": "032-claude-free-sonnet-5-6-b",
+ "items": [
+  {
+   "name": "s2_1",
+   "q": "woman reading paper documents",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "q": "laptop screen charts office",
+   "kind": "video"
+  }
+ ]
+}

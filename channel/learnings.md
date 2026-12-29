@@ -575,3 +575,17 @@
   CTA logo over headline (headline_y 480). Length 23.2 s.
 - Metricool: L005 PUBLISHED (YT lXCmOUa2GvQ); 029/030 published. Views 21-25 Dec: 19, 105, 151, 130, 54; subscribers 8 (+2 on 24-25 Dec).
   December posts: 20 of 20 used. Wed 30 + Thu 31 Dec Shorts: make and commit, upload by hand.
+
+## 2026-12-29 (Tue night) - 032 Claude Free Just Got Smarter (Wed 30 Dec, HAND UPLOAD: December Metricool posts 20/20)
+- Research (holiday week, still very quiet for consumer AI): OpenAI Skydive (Mac control, Pro only), ChatGPT sound generation (paid),
+  Claude 3D Builds (Pro+ only), TikTok AI content checker (20 Nov, old). Picked Claude Sonnet 5.6 = new Free default (21 Dec):
+  free, everyday benefit with real numbers (94% vs 65% of planted mistakes; 1,048 slide edits). Google skipped (031 was Google).
+- assets.claude.com is blocked from the workspace proxy, but the stock robot downloads it. Anthropic's og:video is a static
+  Opus/Sonnet title card (16:9, two halves): cropped the Sonnet half locally + mirrored the leaf texture to fill 9:16 (sharp, detail 2.1,
+  brightness 95 after eq). The Sonnet 5.6 design-bug demo video is dark: used for ~1.3 s only.
+- Headline lines at 138/168 px: "GOT SMARTER" as the accent line (168) overflows 1080 px; keep 11-char lines non-accent or split.
+  Captions sit at y=1300 fixed: on a frame-0 image with its own text, fit the headline between that text and ~1240.
+- Review FIX (5, applied once): frame-0 claim now concrete ("CAUGHT 94% / OF MISTAKES"), scene 1 shows the official demo instead of
+  the same stock man, hook cut on a sharp frame, CTA kicker overlap (headline_y 420), 65% shown bigger ("VS 65% BEFORE").
+  frame 0 -> 1.3 s change only 16 (real cut, similar brightness): accepted. Length 21.8 s.
+- Metricool: 031 PUBLISHED (YT bc2pl4Ty_LQ). Views 22-26 Dec: 105, 151, 130, 54, 20; subscribers 8.

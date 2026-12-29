@@ -3,7 +3,7 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 0,
+ "next_voice_index": 1,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 1,
+ "next_music_index": 2,
  "videos": [
   {
    "id": "001v2",
@@ -613,6 +613,28 @@
    "related_long": null,
    "review": "FIX (5) applied once",
    "status": "scheduled"
+  },
+  {
+   "id": "032-claude-free-sonnet-5-6",
+   "title": "Claude Free Just Got Smarter: Sonnet 5.6 Checks Your Docs 🧠",
+   "format": "news (official Anthropic launch card + Sonnet 5.6 demo video; no generation: Cloudinary quota 0)",
+   "pillar": "ai-trick",
+   "story": "Claude Sonnet 5.6 became the default model on Claude's Free plan (21 Dec 2026); outside tester 540-page document audit: 94% of planted errors found vs 65% (Sonnet 5.5); Anthropic slide-deck test: all 1,048 edits right, Sonnet 5.5 missed 44 (anthropic.com 'Introducing Claude Opus 5.6 and Claude Sonnet 5.6'; 9to5Mac 21 Dec; Analytics Insight 23 Dec). 3D Builds left out (paid only).",
+   "hook_style": "vs",
+   "voice": "am_michael",
+   "music": "laniakea-the-grey-room-density-time",
+   "accent": "lime",
+   "headline_y": 900,
+   "length_s": 21.8,
+   "slot": "hand upload",
+   "slot_pkt": "2026-12-30T16:00 (by hand: December 20/20 Metricool posts used)",
+   "metricool_post_id": null,
+   "cloudinary": "ai-daily-drop/032-claude-free-sonnet-5-6",
+   "cloudinary_url": "https://res.cloudinary.com/dvnpfpvn/video/upload/v1798570839/ai-daily-drop/032-claude-free-sonnet-5-6.mp4",
+   "thumbnail": "ai-daily-drop/032-claude-free-sonnet-5-6-thumb",
+   "related_long": null,
+   "review": "FIX (5) applied once",
+   "status": "ready - upload by hand"
   }
  ],
  "posts_this_month": {
@@ -627,7 +649,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 32,
+ "next_video_number": 33,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",
@@ -754,7 +776,7 @@
   "orange",
   "cyan"
  ],
- "next_accent_index": 2,
+ "next_accent_index": 3,
  "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake.",
  "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 23 Dec 2026, get-usage-details). Still 0 left: use official product example media or NEWS until it resets."
 }

@@ -46,7 +46,7 @@
     "SMARTER"
    ],
    "accent_line": 2,
-   "headline_y": 560,
+   "headline_y": 1180,
    "hook_cut": 1.0,
    "say": "Free Claude just got a smarter brain, at zero cost.",
    "footage": [
@@ -58,9 +58,8 @@
     "woman laptop office bright"
    ],
    "clips": [
-    "s0_0.mp4@1",
-    "s0_1.mp4@1",
-    "s0_2.mp4@1"
+    "s0_card.jpg",
+    "s0_1.mp4@1"
    ]
   },
   {
@@ -74,10 +73,10 @@
      "url": "https://assets.claude.com/638ef4ec070f74ecbbe7c53ffe365095e1c7a57e.mp4",
      "q": "Anthropic official Sonnet 5.6 demo"
     },
-    "woman typing laptop cafe"
+    "woman smiling laptop bright window"
    ],
    "clips": [
-    "s1_0.mp4@1",
+    "s1_0.mp4@3",
     "s1_1.mp4@1"
    ]
   },
@@ -95,8 +94,8 @@
     "businesswoman reading report"
    ],
    "clips": [
-    "s2_0.mp4@1",
-    "s2_1.mp4@1"
+    "s2_1.mp4@1",
+    "s2_0.mp4@1"
    ]
   },
   {
@@ -112,7 +111,6 @@
     "team meeting presentation bright"
    ],
    "clips": [
-    "s3_0.mp4@1",
     "s3_1.mp4@1"
    ]
   },
@@ -129,8 +127,7 @@
     "hand holding smartphone typing"
    ],
    "clips": [
-    "s4_0.mp4@1",
-    "s4_1.mp4@1"
+    "s4_0.mp4@1"
    ]
   },
   {

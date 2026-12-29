@@ -1,0 +1,77 @@
+{
+ "id": "032-claude-free-sonnet-5-6",
+ "items": [
+  {
+   "name": "s0_0",
+   "url": "https://assets.claude.com/e7298ac26fe725c382fd9a1b15e6cb70eb71c65f.mp4",
+   "q": "Anthropic official Claude Sonnet 5.6 video",
+   "kind": "url"
+  },
+  {
+   "name": "s0_1",
+   "q": "young man smiling smartphone daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s0_2",
+   "q": "woman laptop office bright",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "url": "https://assets.claude.com/638ef4ec070f74ecbbe7c53ffe365095e1c7a57e.mp4",
+   "q": "Anthropic official Sonnet 5.6 demo",
+   "kind": "url"
+  },
+  {
+   "name": "s1_1",
+   "q": "woman typing laptop cafe",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "man reading documents desk",
+   "kind": "video"
+  },
+  {
+   "name": "s2_1",
+   "q": "papers documents office desk",
+   "kind": "video"
+  },
+  {
+   "name": "s2_2",
+   "q": "businesswoman reading report",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "q": "presentation slides meeting room",
+   "kind": "video"
+  },
+  {
+   "name": "s3_1",
+   "q": "team meeting presentation bright",
+   "kind": "video"
+  },
+  {
+   "name": "s4_0",
+   "q": "student writing essay laptop",
+   "kind": "video"
+  },
+  {
+   "name": "s4_1",
+   "q": "hand holding smartphone typing",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "young woman laughing phone outdoors",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "friends looking at phone smiling",
+   "kind": "video"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": "032-claude-free-sonnet-5-6",
+ "format": "news",
+ "voice": "am_michael",
+ "speed": 1.15,
+ "music": "laniakea-the-grey-room-density-time",
+ "accent": "lime",
+ "title": "Claude Free Just Got Smarter: Sonnet 5.6 Checks Your Docs 🧠",
+ "description": "Claude's free plan just got smarter: Anthropic made Claude Sonnet 5.6 the new default model for free Claude accounts on December 21, 2026.\nIn a test by an outside tester, Sonnet 5.6 audited 540 pages of company documents and found 94% of the planted errors, up from 65% for Sonnet 5.5. In Anthropic's slide-deck test it made all 1,048 red-pen edits correctly, while Sonnet 5.5 missed 44. Try it by opening Claude, starting a chat and pasting your text or adding a file or screenshot, then asking it to find the mistakes. Usage limits apply on the free plan.\nNew AI tutorial every Sunday on our channel.\n\nWould you let free Claude check your work? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for a free AI tool every week.\n\nSource: Anthropic, \"Introducing Claude Opus 5.6 and Claude Sonnet 5.6\" (December 21, 2026); 9to5Mac, \"Claude Opus 5.6 and Sonnet 5.6\" (December 21, 2026); Analytics Insight (December 23, 2026). Product video: Anthropic. Stock footage: Pixabay.\n\n#AItools #AInews #Shorts #Claude #ClaudeAI",
+ "tags": [
+  "Claude",
+  "Claude Sonnet 5.6",
+  "Claude free",
+  "Claude AI",
+  "Anthropic",
+  "Sonnet 5.6",
+  "Claude new model",
+  "free AI tools",
+  "AI news",
+  "proofread with AI"
+ ],
+ "sources": [
+  "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
+  "https://www.analyticsinsight.net/artificial-intelligence/claude-sonnet-56-becomes-the-default-free-model-what-more-can-users-do-with-it"
+ ],
+ "first_comment": "Quick poll: what would you ask free Claude to check first? 1) Homework 2) CV 3) Emails 4) Work docs 👇",
+ "thumb": {
+  "lines": [
+   "FREE CLAUDE",
+   "CAUGHT 94%",
+   "OF MISTAKES"
+  ],
+  "accent": 2,
+  "badge": "FREE"
+ },
+ "hook_style": "vs",
+ "related_long": null,
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "CLAUDE · FREE",
+   "headline": [
+    "FREE CLAUDE",
+    "JUST GOT",
+    "SMARTER"
+   ],
+   "accent_line": 2,
+   "headline_y": 560,
+   "hook_cut": 1.0,
+   "say": "Free Claude just got a smarter brain, at zero cost.",
+   "footage": [
+    {
+     "url": "https://assets.claude.com/e7298ac26fe725c382fd9a1b15e6cb70eb71c65f.mp4",
+     "q": "Anthropic official Claude Sonnet 5.6 video"
+    },
+    "young man smiling smartphone daylight",
+    "woman laptop office bright"
+   ]
+  },
+  {
+   "type": "feature",
+   "icon": "spark",
+   "title": "SONNET 5.6",
+   "subtitle": "New default on the free plan",
+   "say": "Anthropic made Sonnet five point six the free default.",
+   "footage": [
+    {
+     "url": "https://assets.claude.com/638ef4ec070f74ecbbe7c53ffe365095e1c7a57e.mp4",
+     "q": "Anthropic official Sonnet 5.6 demo"
+    },
+    "woman typing laptop cafe"
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "540-PAGE TEST",
+   "value": 94,
+   "suffix": "%",
+   "label": "MISTAKES FOUND",
+   "note": "old model: 65%",
+   "say": "It caught ninety four percent of hidden mistakes in a big test. The old model? Sixty five.",
+   "footage": [
+    "man reading documents desk",
+    "papers documents office desk",
+    "businesswoman reading report"
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "SLIDE TEST",
+   "value": 1048,
+   "suffix": "",
+   "label": "EDITS, ALL RIGHT",
+   "note": "old model missed 44",
+   "say": "And it got all one thousand forty eight slide edits right.",
+   "footage": [
+    "presentation slides meeting room",
+    "team meeting presentation bright"
+   ]
+  },
+  {
+   "type": "flow",
+   "kicker": "TRY IT FREE",
+   "left": "Paste your doc",
+   "right": "Find the mistakes",
+   "icon_left": "chat",
+   "icon_right": "spark",
+   "say": "Paste your essay into Claude and ask it to find the mistakes.",
+   "footage": [
+    "student writing essay laptop",
+    "hand holding smartphone typing"
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "YOUR TURN",
+   "headline": [
+    "Smarter",
+    "than you",
+    "think?"
+   ],
+   "headline_y": 330,
+   "say": "Is free Claude smarter now? Follow for a free AI tool weekly.",
+   "footage": [
+    "young woman laughing phone outdoors",
+    "friends looking at phone smiling"
+   ]
+  }
+ ]
+}

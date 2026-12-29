@@ -589,3 +589,13 @@
   the same stock man, hook cut on a sharp frame, CTA kicker overlap (headline_y 420), 65% shown bigger ("VS 65% BEFORE").
   frame 0 -> 1.3 s change only 16 (real cut, similar brightness): accepted. Length 21.8 s.
 - Metricool: 031 PUBLISHED (YT bc2pl4Ty_LQ). Views 22-26 Dec: 105, 151, 130, 54, 20; subscribers 8.
+
+## 2026-12-30 (Wed 02:10) - growth analysis
+- Numbers (data to ~27 Dec): 3,867 views (+211 since 26 Dec), 733 engaged, 8 subscribers (+0 in 5 days). Search 63%, Shorts feed 36%.
+  Growing: 028 (+46), 018 Christmas card how-to (+33 in week 4), 026 (+16), L004 (+12). News Shorts flat. 029 19% engaged, 030 32 views.
+- Measuring mistake found: the engine's 0.12 s white flash on every clip cut sits exactly on the 1.00 s frame when hook_cut = 1.0
+  (2nd-percentile brightness 4 -> 88 at 1.00 s -> 5 at 1.15 s in 025-032). The "hazy at 1 s" findings in reviews and the 26 Dec analysis
+  were that flash. Check frames at 1.3 s (CLAUDE.md 5b + latest.md rule 13 updated). No engine change.
+- New rule 16: Thursday how-to = numbered series "Free AI Fix #N" with a follow promise (subscriber test). Rule 17: concept stories
+  need a task the viewer can do today. Next Google Short from 12 Jan.
+- vidIQ: 10 credits used (75 -> 65), outliers skipped to keep the month above 20 credits until the 12 Jan reset.

@@ -134,3 +134,15 @@ Sources: https://blog.youtube/news-and-events/made-on-youtube-creators-shorts-se
 https://techcrunch.com/2026/09/23/youtubes-new-short-series-feature-brings-episodic-viewing-to-shorts/ ;
 https://outlierkit.com/resources/youtube-shorts-algorithm/
 Next topics to rotate: titles/thumbnails CTR (long video); what monetised faceless channels did; posting cadence; Shorts hooks; retention editing.
+
+## 2026-12-30 - Posting cadence / breaks (evidence: one official YouTube statement via press; guides = opinion)
+- Todd Beaupré (YouTube Senior Director, Growth & Discovery), VidCon panel "Decoding the Algorithm", reported 27 Jun 2026: a study of
+  millions of channels found "virtually no relationship" between posting frequency and views, and "the longer the break, the more
+  likely it was that somebody could come back with even more views". Also: "Almost every channel has a click-through rate of less
+  than 10% in their subscriptions"; "audience reactions do influence your distribution".
+- Third-party 2026 pages (Meikuio, TubeMind etc.) repeat "quality over upload count, breaks are not penalised" without a primary link.
+- For us: the 20-post Metricool cap is not a growth risk. Skipping a weak slot (or a hand-upload day nobody uploads) does not hurt;
+  a weak Short only teaches the audience to swipe. Spend the effort on fewer, better how-to's, not on filling every slot.
+Sources: https://www.yahoo.com/entertainment/tv/articles/youtube-says-secret-success-not-230830752.html ;
+https://meikuio.com/youtube-algorithm-2026/
+Next topics to rotate: titles/thumbnails CTR (long video); what monetised faceless channels did; Shorts hooks; retention editing.

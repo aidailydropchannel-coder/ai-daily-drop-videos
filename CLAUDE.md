@@ -78,7 +78,7 @@ Copy the format of `videos/001v2/script.json`. Rules that make people stay:
 
 ### 3a. Two formats (alternate; Tue + Thu = DEMO, Wed + Fri = NEWS)
 Since 2026-12-26 the Thursday Short (Wed-night run) is an **EVERGREEN HOW-TO** in DEMO style: a lasting everyday task + a free
-phone AI + the result, title = the exact search phrase, no "new" claim (see channel/analysis/latest.md rule 14). Tuesday stays a DEMO of a new feature.
+phone AI + the result, title = the exact search phrase, no "new" claim (see channel/analysis/latest.md rule 14); since 2026-12-31 it is the numbered series "Free AI Fix #N" (rule 16). Tuesday stays a DEMO of a new feature.
 - **DEMO ("show the result")**: show a real, surprising AI result on screen. Make it with Cloudinary
   `generate-image` (managed_asset, public_id `ai-daily-drop/<id>-result`, aspect 9:16, model family nano-banana) or
   `generate-image-from-images` (before -> after, e.g. a Pixabay photo turned into a cartoon/3D/painting).
@@ -120,7 +120,7 @@ Fix any word printed in "spelled-out words" warning.
 ### 5b. Independent review (quality gate) - REQUIRED before publishing
 Spawn a fresh subagent (Agent tool, general-purpose, run_in_background false) that did NOT make the video. Give it only:
 the path of videos/<id>/final.mp4, videos/<id>/script.json, videos/<id>/thumb.jpg and channel/analysis/latest.md, and ask it
-to act as a strict YouTube Shorts viewer and editor: extract frames at 0, 0.5, 1, 2, 4 s and every 3 s after (ffmpeg),
+to act as a strict YouTube Shorts viewer and editor: extract frames at 0, 0.5, 1.3, 2, 4 s and every 3 s after (ffmpeg; not exactly 1.0 s: the hook cut has a 0.12 s white flash there),
 look at them, read the script, and answer PASS or FIX with at most 5 concrete fixes, checking: does frame 0 make you stop
 scrolling; is the payoff clear in 3 s; any dull/slow part; text readable and not overlapping; footage matches the words;
 looks generic or low-effort; facts plausible and sourced; title/thumbnail true to the video.

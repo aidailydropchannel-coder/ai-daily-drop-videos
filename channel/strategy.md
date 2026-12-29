@@ -155,3 +155,11 @@ compliance audit is approved (unaudited API uploads are locked to private, so it
 - YouTube "Shorts series" (seasons/episodes, Sep 2026) is for YPP channels only: not available to us yet. Public playlists are the
   free substitute (owner, in Studio, optional).
 - January: 17 Shorts + 5 Sundays = 22 posts; the Thu 28 + Fri 29 Jan Shorts are hand uploads.
+
+## Update 2026-12-30 (growth analysis: 3,867 views, 8 subscribers)
+- Biggest problem: subscribers flat (0 new in 5 days, 0.21% of views); views come in bursts after one good Short, then decay.
+- Thursday evergreen how-to becomes a numbered series **"Free AI Fix #N"** (title: search phrase first, then "| Free AI Fix #N"; CTA
+  promises the next number next Thursday) = a reason to follow. 3-week test with the how-to format; judge on subscribers per video.
+- Concept features (AI agents talking to each other, 029: 19% engaged) need one task the viewer can do today, or skip them.
+- The "hazy 1 s frame" was our 0.12 s cut flash; check clips at 1.3 s. No engine change.
+- Official (YouTube, Jun 2026): posting frequency has virtually no relationship with views; breaks are not punished.

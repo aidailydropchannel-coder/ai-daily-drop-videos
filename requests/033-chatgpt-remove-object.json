@@ -1,0 +1,68 @@
+{
+ "id": "033-chatgpt-remove-object",
+ "items": [
+  {
+   "name": "s0_0",
+   "url": "https://persistent.oaistatic.com/user-acquisition-landing-pages/seo-pages/media/task-completion/439156832781/f94e18d044f31568933eaa2500c40f781edd42e41c9dfbfceb1de0ed84fa1c91.webp",
+   "q": "OpenAI example: bucket removed",
+   "kind": "url"
+  },
+  {
+   "name": "s0_1",
+   "q": "woman taking photo smartphone daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s0_2",
+   "q": "young woman smiling phone outdoors",
+   "kind": "video"
+  },
+  {
+   "name": "s1_0",
+   "q": "hand holding smartphone bright",
+   "kind": "video"
+  },
+  {
+   "name": "s1_1",
+   "q": "man using phone cafe daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s2_0",
+   "q": "woman typing phone sofa",
+   "kind": "video"
+  },
+  {
+   "name": "s2_1",
+   "q": "hands typing smartphone daylight",
+   "kind": "video"
+  },
+  {
+   "name": "s3_0",
+   "url": "https://persistent.oaistatic.com/user-acquisition-landing-pages/seo-pages/media/task-completion/439156832781/f94e18d044f31568933eaa2500c40f781edd42e41c9dfbfceb1de0ed84fa1c91.webp",
+   "q": "OpenAI example: bucket removed",
+   "kind": "url"
+  },
+  {
+   "name": "s4_0",
+   "url": "https://persistent.oaistatic.com/user-acquisition-landing-pages/seo-pages/media/task-completion/439156832781/11bf2ffb362d4919f5bc4cb4697397d3bf105925d2e11024397c92daa28e598b.webp",
+   "q": "OpenAI example: box removed",
+   "kind": "url"
+  },
+  {
+   "name": "s4_1",
+   "q": "finger touching phone screen",
+   "kind": "video"
+  },
+  {
+   "name": "s5_0",
+   "q": "friends looking at phone laughing",
+   "kind": "video"
+  },
+  {
+   "name": "s5_1",
+   "q": "happy woman phone park",
+   "kind": "video"
+  }
+ ]
+}

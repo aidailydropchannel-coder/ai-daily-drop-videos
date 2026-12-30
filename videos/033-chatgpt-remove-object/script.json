@@ -1,20 +1,41 @@
 {
  "id": "033-chatgpt-remove-object",
- "format": "demo (evergreen how-to, Free AI Fix #1; official OpenAI example results, no generation: Cloudinary quota 0)",
+ "format": "demo (evergreen how-to, Free AI Fix #1; BACKUP stock-only version: GitHub stock robot stuck, official OpenAI example images not downloadable)",
  "voice": "bf_emma",
  "speed": 1.15,
  "music": "singularity-the-grey-room-density-time",
  "accent": "orange",
  "title": "ChatGPT Remove Object From Photo | Free AI Fix #1 🧹",
- "description": "ChatGPT remove object from photo: Free AI Fix #1 - a new everyday fix with free AI every Thursday.\nFull step-by-step tutorial: How to Use ChatGPT for Free (2026 Beginner Tutorial) on our channel.\nOpen the ChatGPT app, upload your photo and type what to remove, for example \"Remove the bucket. Keep everything else the same.\" ChatGPT fills the gap to match the rest of the picture. Something left over? Open the new image, tap Edit → Remove, brush over it and tap Send. Image tools are on every ChatGPT plan, including free, in supported countries, with usage limits; check the result, because edits can spread a little beyond the spot you picked.\nNew AI tutorial every Sunday on our channel.\n\nWhat should we erase next? Tell us in the comments!\n\n🔔 Follow AI Daily Drop: Free AI Fix #2 next Thursday.\n\nSource: OpenAI Help Center, \"Images in ChatGPT\"; OpenAI, \"Remove an object from a photo\" (chatgpt.com); Dataconomy, \"How To Create And Edit Images In ChatGPT On Desktop And Mobile\" (December 18, 2026). Example images: OpenAI. Stock footage: Pixabay.\n\n#AItools #AInews #Shorts #ChatGPT #PhotoEditing",
- "tags": ["ChatGPT", "remove object from photo", "ChatGPT remove object", "ChatGPT photo editing", "remove object from photo free", "ChatGPT image edit", "AI photo editor free", "free AI tools", "Free AI Fix", "ChatGPT tips", "photo editing AI"],
+ "description": "ChatGPT remove object from photo: Free AI Fix #1 - a new everyday fix with free AI every Thursday.\nFull step-by-step tutorial: How to Use ChatGPT for Free (2026 Beginner Tutorial) on our channel.\nOpen the ChatGPT app, upload your photo and type what to remove, for example \"Remove the bucket. Keep everything else the same.\" ChatGPT fills the gap to match the rest of the picture. Something left over? Open the new image, tap Edit → Remove, brush over it and tap Send. Image tools are on every ChatGPT plan, including free, in supported countries, with usage limits; check the result, because edits can spread a little beyond the spot you picked.\nNew AI tutorial every Sunday on our channel.\n\nWhat should we erase next? Tell us in the comments!\n\n🔔 Follow AI Daily Drop: Free AI Fix #2 next Thursday.\n\nSource: OpenAI Help Center, \"Images in ChatGPT\"; OpenAI, \"Remove an object from a photo\" (chatgpt.com); Dataconomy, \"How To Create And Edit Images In ChatGPT On Desktop And Mobile\" (December 18, 2026). Stock footage: Pixabay.\n\n#AItools #AInews #Shorts #ChatGPT #PhotoEditing",
+ "tags": [
+  "ChatGPT",
+  "remove object from photo",
+  "ChatGPT remove object",
+  "ChatGPT photo editing",
+  "remove object from photo free",
+  "ChatGPT image edit",
+  "AI photo editor free",
+  "free AI tools",
+  "Free AI Fix",
+  "ChatGPT tips",
+  "photo editing AI"
+ ],
  "sources": [
   "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
   "https://chatgpt.com/ask/images/remove-an-object-from-a-photo/439156832781/",
   "https://dataconomy.com/2026/12/18/chatgpt-edit-photo-desktop-mobile/"
  ],
  "first_comment": "Quick poll: what do you want gone from your photos? 1) Strangers 2) Bins and wires 3) Messy rooms 4) Photobombing pets 👇",
- "thumb": {"lines": ["ONE LINE", "ERASES", "THE JUNK"], "accent": 2, "badge": "FIX #1"},
+ "thumb": {
+  "lines": [
+   "ONE LINE",
+   "ERASES",
+   "THE JUNK"
+  ],
+  "accent": 2,
+  "badge": "FIX #1",
+  "bg": "a_womanphoto.mp4@2"
+ },
  "hook_style": "number",
  "series": "Free AI Fix #1",
  "related_long": "L002-how-to-use-chatgpt-for-free",
@@ -22,15 +43,26 @@
   {
    "type": "hook",
    "kicker": "CHATGPT · FREE",
-   "headline": ["1 LINE", "ERASES", "THE JUNK"],
+   "headline": [
+    "1 LINE",
+    "ERASES",
+    "THE JUNK"
+   ],
    "accent_line": 2,
-   "headline_y": 340,
+   "headline_y": 420,
    "hook_cut": 1.0,
-   "say": "ChatGPT erases the junk from your photo with one sentence.",
+   "say": "ChatGPT can erase the junk from your photo with just one sentence.",
    "footage": [
-    {"url": "https://persistent.oaistatic.com/user-acquisition-landing-pages/seo-pages/media/task-completion/439156832781/f94e18d044f31568933eaa2500c40f781edd42e41c9dfbfceb1de0ed84fa1c91.webp", "q": "OpenAI example: bucket removed"},
+    {
+     "url": "https://persistent.oaistatic.com/user-acquisition-landing-pages/seo-pages/media/task-completion/439156832781/f94e18d044f31568933eaa2500c40f781edd42e41c9dfbfceb1de0ed84fa1c91.webp",
+     "q": "OpenAI example: bucket removed"
+    },
     "woman taking photo smartphone daylight",
     "young woman smiling phone outdoors"
+   ],
+   "clips": [
+    "a_womanphoto.mp4@2",
+    "d_typing.mp4@4"
    ]
   },
   {
@@ -41,23 +73,39 @@
    "icon_left": "chat",
    "icon_right": "spark",
    "say": "Step one: open the free ChatGPT app and upload your photo.",
-   "footage": ["hand holding smartphone bright", "man using phone cafe daylight"]
+   "footage": [
+    "hand holding smartphone bright",
+    "man using phone cafe daylight"
+   ],
+   "clips": [
+    "g_womansmile.mp4@3"
+   ]
   },
   {
    "type": "prompt",
    "kicker": "STEP 2",
    "label": "TYPE THIS",
    "prompt": "Remove the bucket. Keep everything else the same.",
-   "say": "Step two: type, remove the bucket, keep everything else.",
-   "footage": ["woman typing phone sofa", "hands typing smartphone daylight"]
+   "say": "Step two: type, remove the bucket, and keep everything else the same.",
+   "footage": [
+    "woman typing phone sofa",
+    "hands typing smartphone daylight"
+   ],
+   "clips": [
+    "d_typing.mp4@1"
+   ]
   },
   {
-   "type": "result",
-   "label": "BUCKET GONE",
-   "note": "Example result by OpenAI",
-   "say": "It fills the gap so it matches the rest of the photo.",
+   "type": "feature",
+   "icon": "spark",
+   "title": "GAP FILLED",
+   "subtitle": "Matches the rest of your photo",
+   "say": "It fills the gap so it matches the rest of your photo.",
    "footage": [
-    {"url": "https://persistent.oaistatic.com/user-acquisition-landing-pages/seo-pages/media/task-completion/439156832781/f94e18d044f31568933eaa2500c40f781edd42e41c9dfbfceb1de0ed84fa1c91.webp", "q": "OpenAI example: bucket removed"}
+    "phone photo gallery"
+   ],
+   "clips": [
+    "b_phonephoto.mp4@1"
    ]
   },
   {
@@ -67,19 +115,34 @@
    "right": "Brush over it",
    "icon_left": "spark",
    "icon_right": "chat",
-   "say": "Something left? Tap Edit, pick Remove, and brush over it.",
+   "say": "Something still left? Tap Edit, pick Remove, and brush right over it.",
    "footage": [
-    {"url": "https://persistent.oaistatic.com/user-acquisition-landing-pages/seo-pages/media/task-completion/439156832781/11bf2ffb362d4919f5bc4cb4697397d3bf105925d2e11024397c92daa28e598b.webp", "q": "OpenAI example: box removed"},
+    {
+     "url": "https://persistent.oaistatic.com/user-acquisition-landing-pages/seo-pages/media/task-completion/439156832781/11bf2ffb362d4919f5bc4cb4697397d3bf105925d2e11024397c92daa28e598b.webp",
+     "q": "OpenAI example: box removed"
+    },
     "finger touching phone screen"
+   ],
+   "clips": [
+    "c_handssofa.mp4@4"
    ]
   },
   {
    "type": "cta",
    "kicker": "FREE AI FIX #1",
-   "headline": ["Junk", "gone."],
+   "headline": [
+    "Junk",
+    "gone."
+   ],
    "headline_y": 560,
    "say": "Junk gone. Follow for Free AI Fix number two, next Thursday.",
-   "footage": ["friends looking at phone laughing", "happy woman phone park"]
+   "footage": [
+    "friends looking at phone laughing",
+    "happy woman phone park"
+   ],
+   "clips": [
+    "f_friends.mp4@1"
+   ]
   }
  ]
 }

@@ -599,3 +599,18 @@
 - New rule 16: Thursday how-to = numbered series "Free AI Fix #N" with a follow promise (subscriber test). Rule 17: concept stories
   need a task the viewer can do today. Next Google Short from 12 Jan.
 - vidIQ: 10 credits used (75 -> 65), outliers skipped to keep the month above 20 credits until the 12 Jan reset.
+
+## 2026-12-30 (Wed night) - 033 ChatGPT Remove Object From Photo | Free AI Fix #1 (Thu 31 Dec, HAND UPLOAD: December 20/20)
+- Research: quiet holiday week (aiweekly 25 Dec: local-LLM apps, Puppetry Santa talking photos, Praktika 4.0). Rule 14/16 evergreen
+  how-to picked: remove an object from a photo with ChatGPT (phone, free with limits, steps in OpenAI Help Center + Dataconomy 18 Dec).
+  OpenAI's own chatgpt.com page "Remove an object from a photo" has official example results (bucket/box/wrapper removed), "after" only.
+- BLOCKER: the fetch-stock Action stayed "queued" for 2.5 h+ (run 52814702181, and a retry -b stayed "pending"); no runner picked it up.
+  Workspace proxy blocks pixabay, oaistatic, res.cloudinary.com and huggingface; only github.com works. Cloudinary upload-asset CAN fetch
+  outside URLs server-side (the 2 OpenAI images are now in ai-daily-drop/033-openai-*-removed.png) but we cannot download them here.
+- Fallback that worked: reuse older Pixabay clips from earlier stock releases (github.com/.../releases/download/stock-<id>/<file>, older
+  than 7 days), check them on a local sheet. Watch out: 013-b s2_0 "smartphone camera hand" is a cartoon shopping-cart animation, and
+  003-c s0_0 selfie has text on a shirt (caption "JUNK" over a person read badly) - avoid both.
+- Review FIX (5, applied once): frame 0 was a bare brick wall (now woman photographing a city), kicker hidden behind headline
+  (headline_y 420), grey blur at 4 s, CTA/thumbnail on the brick wall (now friends / city shot). Two dark-run warnings fixed by clip swaps.
+  Frame 0 brightness 87, detail 2.2. No real before/after result in this version (weak spot of the backup).
+- Metricool: views 24-27 Dec 130, 54, 20, 10; subscribers 8.

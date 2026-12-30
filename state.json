@@ -3,7 +3,7 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 1,
+ "next_voice_index": 0,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 2,
+ "next_music_index": 3,
  "videos": [
   {
    "id": "001v2",
@@ -636,6 +636,26 @@
    "related_long": null,
    "review": "FIX (5) applied once",
    "status": "ready - upload by hand"
+  },
+  {
+   "id": "033-chatgpt-remove-object",
+   "title": "ChatGPT Remove Object From Photo | Free AI Fix #1 🧹",
+   "format": "demo (evergreen how-to; BACKUP stock-only: GitHub stock robot stuck in queue, official OpenAI example images not downloadable)",
+   "pillar": "evergreen-how-to",
+   "series": "Free AI Fix #1",
+   "story": "How to remove an object from a photo with ChatGPT (evergreen): upload photo + 'Remove the bucket. Keep everything else the same.'; touch-up: open image, Edit → Remove, brush, Send; image tools on all plans incl. free with limits (OpenAI Help Center 'Images in ChatGPT'; chatgpt.com 'Remove an object from a photo'; Dataconomy 18 Dec 2026)",
+   "hook_style": "number",
+   "voice": "bf_emma",
+   "music": "singularity-the-grey-room-density-time",
+   "accent": "orange",
+   "slot": "2026-12-31 16:00 PKT (hand upload)",
+   "metricool_post_id": null,
+   "cloudinary": "https://res.cloudinary.com/dvnpfpvn/video/upload/v1798663578/ai-daily-drop/033-chatgpt-remove-object.mp4",
+   "thumb_cloudinary": "https://res.cloudinary.com/dvnpfpvn/image/upload/v1798663580/ai-daily-drop/033-chatgpt-remove-object-thumb.jpg",
+   "related_long": "L002-how-to-use-chatgpt-for-free",
+   "review": "FIX (5) applied once",
+   "status": "ready - upload by hand (December Metricool 20/20)",
+   "length_s": 22.6
   }
  ],
  "posts_this_month": {
@@ -650,7 +670,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 33,
+ "next_video_number": 34,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",
@@ -766,7 +786,8 @@
  "next_long_number": 6,
  "series_counters": {
   "Free AI Tool": 5,
-  "3 AI Tools You Missed": 1
+  "3 AI Tools You Missed": 1,
+  "Free AI Fix": 1
  },
  "long_voice": "bm_george",
  "voice_note": "2 Dec 2026 growth analysis: bm_george dropped from Shorts (lowest engaged % in every week, 4 Shorts); he stays the narrator of the Sunday long video (long_voice).",
@@ -777,7 +798,7 @@
   "orange",
   "cyan"
  ],
- "next_accent_index": 3,
+ "next_accent_index": 4,
  "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake.",
  "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 23 Dec 2026, get-usage-details). Still 0 left: use official product example media or NEWS until it resets."
 }

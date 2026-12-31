@@ -3,7 +3,7 @@
   "am_michael",
   "bf_emma"
  ],
- "next_voice_index": 0,
+ "next_voice_index": 1,
  "music_rotation": [
   "pulsar-the-grey-room-density-time",
   "laniakea-the-grey-room-density-time",
@@ -13,7 +13,7 @@
   "resolution-or-reflection-the-grey-room-clark-sims",
   "anno-domini-beats-all-for-you"
  ],
- "next_music_index": 3,
+ "next_music_index": 4,
  "videos": [
   {
    "id": "001v2",
@@ -656,11 +656,36 @@
    "review": "FIX (5) applied once",
    "status": "ready - upload by hand (December Metricool 20/20)",
    "length_s": 22.6
+  },
+  {
+   "id": "034-2026-vs-2027-ai-photo-trend",
+   "title": "ChatGPT 2026 vs 2027 Photo Trend: Free Prompt 🤝",
+   "format": "news/trend demo (own example made with free Z-Image Turbo on Hugging Face; Cloudinary image quota 0)",
+   "pillar": "biggest-ai-news",
+   "story": "2026 vs 2027 AI photo trend (Instagram, New Year): split image, tired 2026 you vs smiling 2027 you shaking hands; ChatGPT: + selfie + prompt, 'keep my face the same', add year text later; ChatGPT images on free plan with lower limits (Gizbot 28 Dec 2026; OpenAI Help Center 'Images in ChatGPT'; Marden AI prompt pack)",
+   "hook_style": "you-can-now",
+   "voice": "am_michael",
+   "music": "fascination-gregory-allison",
+   "accent": "cyan",
+   "headline_y": 860,
+   "length_s": 24.2,
+   "slot": "A",
+   "slot_pkt": "2027-01-01T16:00",
+   "metricool_post_id": 496684872,
+   "metricool_uuid": "8362861795259730658",
+   "cloudinary": "ai-daily-drop/034-2026-vs-2027-ai-photo-trend",
+   "thumbnail": "ai-daily-drop/034-2026-vs-2027-ai-photo-trend-thumb",
+   "result_image": "ai-daily-drop/034-2026-vs-2027-ai-photo-trend-result",
+   "is_ai_generated": true,
+   "related_long": "L002-how-to-use-chatgpt-for-free",
+   "review": "FIX (5, applied once: result scene held longer + note names Z-Image, selfie clip for step 1, prompt scene 2 bright phone clips instead of blurry shirt, 'HAS LIMITS' on screen + 2027-self crop instead of meadow, thumbnail faces clear of text)",
+   "status": "scheduled"
   }
  ],
  "posts_this_month": {
   "2026-11": 16,
-  "2026-12": 20
+  "2026-12": 20,
+  "2027-01": 1
  },
  "hook_styles": [
   "shock-claim",
@@ -670,7 +695,7 @@
   "vs",
   "warning"
  ],
- "next_video_number": 34,
+ "next_video_number": 35,
  "long_videos": [
   {
    "id": "L001-ai-news-this-week",
@@ -798,7 +823,7 @@
   "orange",
   "cyan"
  ],
- "next_accent_index": 4,
+ "next_accent_index": 0,
  "subscribers_note": "Metricool YTEV01 is the CURRENT subscriber total (aggregation LAST), not new subs per day: 4 subscribers on 4 Dec 2026. Earlier reports of ~29 summed the daily totals by mistake.",
- "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 23 Dec 2026, get-usage-details). Still 0 left: use official product example media or NEWS until it resets."
+ "image_quota_note": "Cloudinary image generation: 50 of 50 used (checked 31 Dec 2026). Free alternative that worked on 31 Dec: Hugging Face Z-Image Turbo space (mcp__Huggingface_MCP__gr3_z_image_turbo_generate, 864x1536), then Cloudinary upload-asset from the returned URL (upload, not generation). Check Cloudinary quota again after the monthly reset."
 }

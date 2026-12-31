@@ -614,3 +614,17 @@
   (headline_y 420), grey blur at 4 s, CTA/thumbnail on the brick wall (now friends / city shot). Two dark-run warnings fixed by clip swaps.
   Frame 0 brightness 87, detail 2.2. No real before/after result in this version (weak spot of the backup).
 - Metricool: views 24-27 Dec 130, 54, 20, 10; subscribers 8.
+
+## 2026-12-31 (Thu night) - 034 ChatGPT 2026 vs 2027 Photo Trend: Free Prompt (Fri 1 Jan 16:00 PKT, Metricool 496684872)
+- Research (New Year's Eve, quiet): Higgsfield MCP 3.0 in Claude, Gemini offline chat (rumour), Grok 4.8 (code leak), flyhigh Mac voice app,
+  Google Maps Timeline video trend. Picked the "2026 vs 2027" handshake photo trend (Gizbot 28 Dec): phone-first, ChatGPT free, perfect
+  timing for 1 Jan, broad. Google skipped (rule 5).
+- Cloudinary generation still 50/50, BUT the free Hugging Face Z-Image Turbo space made a sharp 864x1536 result in ~10 s (made-up person,
+  declared isAiGeneratedContent TRUE + note "made with Z-Image" on screen and in the description). Use it for DEMO results until the quota
+  resets. Its file URL is temporary: upload it to Cloudinary at once (upload-asset works) and save a copy in the repo.
+- Stock: the robot ran in ~3 min tonight (last night's queue problem gone). "new year fireworks" returned a "Happy New Year 2025" text
+  clip, "confetti" returns black overlay loops (unusable), "woman taking selfie" returned a girl reading. s2 hands close-up was dark at 7.5 s.
+- Review FIX (5, applied once): result scene too short (1.5 s -> ~3 s), washed step-1 clip, dull blurry prompt scene, duplicate
+  "FREE PLAN WORKS" text + generic meadow, thumbnail text over the faces (made a padded thumb_bg.jpg: result at 75% on a blurred copy).
+  Frame 0 brightness 87, detail 1.7 (soft AI image, accepted for the real result). Length 24.2 s.
+- Metricool: 031 PUBLISHED. Week 21-27 Dec 489 views (+83% vs 267 on 14-20 Dec), subscribers 8. January posts: 1 of 20.

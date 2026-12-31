@@ -7,14 +7,34 @@
  "accent": "cyan",
  "title": "ChatGPT 2026 vs 2027 Photo Trend: Free Prompt 🤝",
  "description": "ChatGPT 2026 vs 2027 photo trend: shake hands with your 2027 self, free.\nFull step-by-step tutorial: How to Use ChatGPT for Free (2026 Beginner Tutorial) on our channel.\nThe New Year trend on Instagram: one split photo with a tired 2026 you on the left and a smiling 2027 you on the right, shaking hands in the middle. Open ChatGPT, tap + and add a clear selfie, then paste the prompt below. Add \"Keep my face the same\" so both sides look like you, and add the 2026 / 2027 text later in Instagram, because AI often gets text wrong. ChatGPT makes images on the free plan too, with lower limits than paid plans.\nPrompt: \"A realistic 9:16 split image. Left: me in 2026, a little tired, dark jacket, cloudy evening. Right: me in 2027, smiling, bright clothes, sunrise. We shake hands in the middle. Keep my face, skin tone and hairstyle the same on both sides. No text.\"\nThe example in this video is AI-made (a made-up person, Z-Image Turbo, free on Hugging Face).\nNew AI tutorial every Sunday on our channel.\n\nWhat would your 2027 self wear? Tell us in the comments!\n\n🔔 Follow AI Daily Drop for a free AI trick every week.\n\nSource: Gizbot, \"2026 vs 2027 Photo Trend: How To Shake Hands With Your Future Self Using Gemini Or ChatGPT\" (December 28, 2026); OpenAI Help Center, \"Images in ChatGPT\"; Marden AI, \"7 Viral New Year 2027 AI Photo Prompts\". Stock footage: Pixabay.\n\n#AItools #AInews #Shorts #ChatGPT #NewYear2027",
- "tags": ["ChatGPT", "2026 vs 2027 photo trend", "2026 vs 2027 AI photo", "New Year 2027 AI photo", "ChatGPT photo trend", "AI photo trend", "ChatGPT prompt", "future self photo", "free AI tools", "Instagram trend", "New Year 2027"],
+ "tags": [
+  "ChatGPT",
+  "2026 vs 2027 photo trend",
+  "2026 vs 2027 AI photo",
+  "New Year 2027 AI photo",
+  "ChatGPT photo trend",
+  "AI photo trend",
+  "ChatGPT prompt",
+  "future self photo",
+  "free AI tools",
+  "Instagram trend",
+  "New Year 2027"
+ ],
  "sources": [
   "https://www.gizbot.com/how-to/tips-tricks/2026-vs-2027-ai-photo-trend-handshake-prompt-gemini-chatgpt-130719.html",
   "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
   "https://www.mardenai.com/blog/new-year-2027-ai-prompt-pack/"
  ],
  "first_comment": "Be honest: is your 2027 self 1) richer 2) fitter 3) happier 4) still tired 😅 👇",
- "thumb": {"lines": ["SHAKE HANDS", "WITH YOUR", "2027 SELF"], "accent": 2, "badge": "FREE"},
+ "thumb": {
+  "lines": [
+   "SHAKE HANDS",
+   "WITH YOUR",
+   "2027 SELF"
+  ],
+  "accent": 2,
+  "badge": "FREE"
+ },
  "hook_style": "you-can-now",
  "related_long": "L002-how-to-use-chatgpt-for-free",
  "is_ai_generated": true,
@@ -22,14 +42,24 @@
   {
    "type": "hook",
    "kicker": "CHATGPT · FREE",
-   "headline": ["MEET YOUR", "2027 SELF"],
+   "headline": [
+    "MEET YOUR",
+    "2027 SELF"
+   ],
    "accent_line": 1,
    "headline_y": 860,
    "hook_cut": 1.0,
    "say": "ChatGPT can make you shake hands with your 2027 self.",
    "footage": [
-    {"url": "https://res.cloudinary.com/dvnpfpvn/image/upload/v1798742903/ai-daily-drop/034-2026-vs-2027-ai-photo-trend-result.jpg", "q": "AI result"},
+    {
+     "url": "https://res.cloudinary.com/dvnpfpvn/image/upload/v1798742903/ai-daily-drop/034-2026-vs-2027-ai-photo-trend-result.jpg",
+     "q": "AI result"
+    },
     "young man smiling phone daylight"
+   ],
+   "clips": [
+    "s0_0.jpg",
+    "s0_1.mp4@1"
    ]
   },
   {
@@ -40,7 +70,14 @@
    "icon_left": "chat",
    "icon_right": "spark",
    "say": "It's the 2026 versus 2027 trend. Open ChatGPT, add a clear selfie.",
-   "footage": ["woman taking selfie daylight", "girl selfie smartphone park"]
+   "footage": [
+    "young woman selfie smartphone outdoor",
+    "man taking selfie smiling"
+   ],
+   "clips": [
+    "s1_0.mp4@1",
+    "s1_1.mp4@1"
+   ]
   },
   {
    "type": "prompt",
@@ -48,14 +85,29 @@
    "label": "TYPE THIS",
    "prompt": "Split photo: me tired in 2026, me smiling in 2027 at sunrise. We shake hands. Keep my face the same.",
    "say": "Ask for a split photo: tired you in 2026, smiling you in 2027, shaking hands.",
-   "footage": ["hands typing smartphone bright", "man typing phone sofa"]
+   "footage": [
+    "hands typing smartphone bright",
+    "man typing phone sofa"
+   ],
+   "clips": [
+    "s2_0.mp4@1",
+    "s2_1.mp4@1"
+   ]
   },
   {
    "type": "result",
    "label": "AI RESULT",
    "note": "Example: made-up person, free AI",
    "say": "Add: keep my face the same.",
-   "footage": [{"url": "https://res.cloudinary.com/dvnpfpvn/image/upload/v1798742903/ai-daily-drop/034-2026-vs-2027-ai-photo-trend-result.jpg", "q": "AI result"}]
+   "footage": [
+    {
+     "url": "https://res.cloudinary.com/dvnpfpvn/image/upload/v1798742903/ai-daily-drop/034-2026-vs-2027-ai-photo-trend-result.jpg",
+     "q": "AI result"
+    }
+   ],
+   "clips": [
+    "s3_0.jpg"
+   ]
   },
   {
    "type": "feature",
@@ -64,15 +116,31 @@
    "title": "FREE PLAN WORKS",
    "subtitle": "Add the year text later",
    "say": "Free plan works, with limits. Add the year text later.",
-   "footage": ["sunrise city skyline", "new year fireworks sparklers"]
+   "footage": [
+    "sunrise sun rays morning",
+    "confetti celebration party"
+   ],
+   "clips": [
+    "s4_0.mp4@1",
+    "s4_1.mp4@1"
+   ]
   },
   {
    "type": "cta",
    "kicker": "HAPPY 2027",
-   "headline": ["Your 2027", "self?"],
+   "headline": [
+    "Your 2027",
+    "self?"
+   ],
    "headline_y": 380,
    "say": "Your 2027 self is waiting. Follow for a free AI trick weekly.",
-   "footage": ["friends celebrating sparklers", "happy friends laughing outdoors"]
+   "footage": [
+    "friends celebrating party confetti",
+    "happy friends laughing outdoors"
+   ],
+   "clips": [
+    "s5_1.mp4@1"
+   ]
   }
  ]
 }

@@ -33,7 +33,8 @@
    "2027 SELF"
   ],
   "accent": 2,
-  "badge": "FREE"
+  "badge": "FREE",
+  "bg": "thumb_bg.jpg"
  },
  "hook_style": "you-can-now",
  "related_long": "L002-how-to-use-chatgpt-for-free",
@@ -69,14 +70,13 @@
    "right": "Add a selfie",
    "icon_left": "chat",
    "icon_right": "spark",
-   "say": "It's the 2026 versus 2027 trend. Open ChatGPT, add a clear selfie.",
+   "say": "Open ChatGPT and add a clear selfie.",
    "footage": [
     "young woman selfie smartphone outdoor",
     "man taking selfie smiling"
    ],
    "clips": [
-    "s1_0.mp4@1",
-    "s1_1.mp4@1"
+    "s1_0.mp4@0.3"
    ]
   },
   {
@@ -90,15 +90,15 @@
     "man typing phone sofa"
    ],
    "clips": [
-    "s2_0.mp4@1",
-    "s2_1.mp4@1"
+    "s2_1.mp4@3",
+    "s0_1.mp4@6"
    ]
   },
   {
    "type": "result",
    "label": "AI RESULT",
-   "note": "Example: made-up person, free AI",
-   "say": "Add: keep my face the same.",
+   "note": "Example: made-up person, made with Z-Image",
+   "say": "Add: keep my face the same. And you get this.",
    "footage": [
     {
      "url": "https://res.cloudinary.com/dvnpfpvn/image/upload/v1798742903/ai-daily-drop/034-2026-vs-2027-ai-photo-trend-result.jpg",
@@ -111,9 +111,9 @@
   },
   {
    "type": "feature",
-   "kicker": "TIP",
+   "kicker": "FREE PLAN",
    "icon": "spark",
-   "title": "FREE PLAN WORKS",
+   "title": "HAS LIMITS",
    "subtitle": "Add the year text later",
    "say": "Free plan works, with limits. Add the year text later.",
    "footage": [
@@ -121,8 +121,7 @@
     "confetti celebration party"
    ],
    "clips": [
-    "s4_0.mp4@1",
-    "s4_1.mp4@1"
+    "s4_crop.jpg"
    ]
   },
   {

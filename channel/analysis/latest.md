@@ -1,11 +1,11 @@
-# Latest growth analysis - 2026-12-30 (Wed, automated)
+# Latest growth analysis - 2027-01-02 (Sat, automated)
 
-## Numbers (YouTube Analytics via vidIQ, data to ~27 Dec; 031 not in yet, L005 only 1 day)
-**3,867 views** lifetime (733 engaged), **8 subscribers** (+0 since 25 Dec). +211 views since 26 Dec (holiday week: 20 and 10 views on 26/27 Dec).
-Traffic 24-30 Dec: search 134 (63%), Shorts feed 78 (36%). Growing: 028 ChatGPT 15 voices 157 (+46), 018 Christmas card how-to 139 (+33, week 4),
-026 Meta Muse photo edits 209 (+16), L004 43 (+12). News Shorts flat. New: 029 Meta Muse Network 64 (19% engaged), 030 Santa 32.
-**Biggest problem: subscribers do not grow (0.21% of views); views come in bursts from one good Short and decay, nothing brings viewers back.**
-Also found: the "hazy frame at 1 s" (old rule 13) was our own 0.12 s white cut-flash, not bad footage. Full table: 2026-12-30.md.
+## Numbers (YouTube Analytics via vidIQ, data to ~31 Dec; 034 not in yet)
+**4,536 views** lifetime (1,041 engaged), **9 subscribers** (+1 since 30 Dec). **+669 views in ~4 days**: 29 Dec 321 and 30 Dec 336 views
+(best days ever). **031 Google Photos Recap 2026: How to Find Your Free Year Video = 636 views, 46% engaged, 439 of them from YouTube SEARCH.**
+028 166, 026 212 (flattening). L005 tutorial 12 views, avg 20 s (7.9%). 032 and 033 (hand uploads) are not on YouTube yet.
+**Biggest problem: subscribers (0.2% of views). Biggest lesson: a title that matches what people search THIS WEEK wins (rule 18).**
+Full table: 2027-01-02.md.
 
 ## Rules for the next videos
 1. **Frame-0 claim = what changes FOR THE VIEWER.** A gain or a loss on something millions use, in <= 4 words, a number helps:
@@ -14,7 +14,7 @@ Also found: the "hazy frame at 1 s" (old rule 13) was our own 0.12 s white cut-f
    scene 0 clip 1 or 2. Still image only when no official video exists. Stock is never scene 0 clip 1.
 3. **Something changes at 1 s**: 2 clips in scene 0, `hook_cut` 0.8-1.2 s, change 20+. A bright human face on a phone works as clip 2 (024, 028).
 4. **Keep 2-8 s bright and pleasant**: no dark/grim shot; before/after in one bright frame. Fix every dark-run RULE WARNING.
-5. **Gemini/Google: max 1 Short every 2 weeks**, only for a big consumer launch (last: 031 Google Photos Recap, 29 Dec, so next from 12 Jan).
+5. **Gemini/Google: max 1 Short every 2 weeks** (exception: a rule-18 search-moment how-to, e.g. 031), only for a big consumer launch (last: 031 Google Photos Recap, 29 Dec, so next from 12 Jan).
    An evergreen how-to with the free Gemini app (rule 14) counts toward this limit. Prefer ChatGPT, Canva, Instagram/WhatsApp,
    CapCut/TikTok, YouTube, Meta AI, Claude, phones.
 6. **Link Shorts to the tutorials.** When a Short's brand/topic matches a Sunday tutorial (ChatGPT -> L002 or L005 if it is about ChatGPT;
@@ -30,7 +30,9 @@ Also found: the "hazy frame at 1 s" (old rule 13) was our own 0.12 s white cut-f
     until then use official example media or a free in-app result you can show honestly.
 11. Length 22-25 s, 62-70 words; voices am_michael / bf_emma; brand in the kicker and first 4 spoken words; post 16:00 PKT; check the
     previous Metricool post for ERROR; description line "New AI tutorial every Sunday on our channel."
-12. **Post budget:** December: 18 of 20 used to 030 (25 Dec); L005 (27 Dec) + Tue 29 Dec Short = 20. The Shorts for Wed 30 and Thu 31 Dec are
+12. **(2 Jan) 032 and 033 were never uploaded by hand.** 032 is stale news: leave it. 033 (Free AI Fix #1) is evergreen; the owner was asked
+    to upload it. The next Free AI Fix (Thu 7 Jan) is still **#2** if 033 is up by then, otherwise make it #1 again and keep 033 as a spare.
+    **Post budget:** December: 18 of 20 used to 030 (25 Dec); L005 (27 Dec) + Tue 29 Dec Short = 20. The Shorts for Wed 30 and Thu 31 Dec are
     made and committed but NOT scheduled; tell the owner they are ready to upload by hand. **January: 17 Shorts (Fri 1 Jan included) +
     5 Sundays = 22**: schedule everything up to 20; the Shorts for Thu 28 and Fri 29 Jan are made but uploaded by hand.
 13. **Check the frame at 1.3 s, not 1.0 s** (fixed 30 Dec). The engine puts a 0.12 s white flash on every clip cut, so a frame taken
@@ -59,6 +61,17 @@ Also found: the "hazy frame at 1 s" (old rule 13) was our own 0.12 s white cut-f
 17. **NEW: concept stories need a task the viewer can do today.** 029 (an AI agent that talks to friends' AI) got the lowest engaged %
     (19%) of the week. If the feature is a concept, show one concrete thing a person does with it on the phone, or pick another story.
 
+18. **NEW (2 Jan): SEARCH MOMENTS - one Short a week aims at what people are searching THIS week.** 031 got 439 search views in 3 days
+    (54% engaged) because its title was the phrase millions typed at year end. Each week, pick a phrase with a peak in the next 1-7 days
+    (a feature people already know about and look for, a seasonal task, a viral trend) and post 1-3 days BEFORE the peak.
+    Title starts with the exact phrase (incl. the year if people type it), then "How to <find/make/get> ..."; first description line
+    repeats it; frame 0 = the thing itself (official image). Check the phrase in YouTube autocomplete wording (web search is enough).
+    Fits any slot: a Tuesday DEMO, the Thursday Free AI Fix, or the Friday NEWS slot. Calendar (check dates before using):
+    New Year resolutions / "AI planner" (first week of Jan); board-exam season study help (India/Pakistan, Feb-Mar);
+    Valentine's Day 14 Feb (post ~10-12 Feb: AI card/poem/photo); Ramadan 2027 (expected to begin around 8 Feb - confirm:
+    AI Ramadan planner/greeting card, post a few days before); Eid al-Fitr (~10 Mar, confirm); any app's "recap"/"wrapped" launch.
+    Not a reason to post stale news: the phrase must be rising now.
+
 ## Rules for the Sunday long tutorial (L004+)
 A. Intro <= 10 s, then step 1 (no "in the next N minutes", no sting or chapter card before step 1).
 B. Real product screen in the first 5 s and every chapter (official help-centre/newsroom media, `prompt` graphic, our result); stock only as cutaways.
@@ -75,3 +88,6 @@ H. **Suggestion for L005 (27 Dec):** ChatGPT voice is our strongest recent clust
    030 Santa voice): e.g. "How to Change ChatGPT Voice" (new voices, accents, settings, free vs paid) so 024/028/030 can link to it.
    Let the one vidIQ check pick the exact phrase; if competition is high, pick another new feature from rule F. Santa leaves on
    1 Jan, so do not build the tutorial around Santa.
+I. **NEW (2 Jan): the first 20 s of a tutorial = the answer itself.** L005 kept viewers 20 s on average (7.9%), L004 13%, L002 18%.
+   At 0-20 s show the finished result AND do step 1 on the real screen; say the search phrase once; no recap of what the video covers.
+   Pick the topic with a rising search moment (rule 18) when one fits the brands our Shorts cover.

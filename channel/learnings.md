@@ -628,3 +628,11 @@
   "FREE PLAN WORKS" text + generic meadow, thumbnail text over the faces (made a padded thumb_bg.jpg: result at 75% on a blurred copy).
   Frame 0 brightness 87, detail 1.7 (soft AI image, accepted for the real result). Length 24.2 s.
 - Metricool: 031 PUBLISHED. Week 21-27 Dec 489 views (+83% vs 267 on 14-20 Dec), subscribers 8. January posts: 1 of 20.
+
+## 2027-01-02 (Sat 02:10) - growth analysis
+- Numbers (data to ~31 Dec): 4,536 views (+669 since 30 Dec), 1,041 engaged, 9 subscribers (+1). 29 Dec 321 and 30 Dec 336 views = best days.
+- 031 Google Photos Recap 2026 (how to find it): 636 views, 46% engaged, 439 from YouTube search. Search moment + exact phrase title = our
+  biggest lever (pattern with 018, 026, 028). New rule 18 with a Jan-Feb calendar; rule 5 exception.
+- L005 tutorial: avg view 20 s (7.9%); all tutorials lose viewers in the intro. New long rule I.
+- 032/033 hand uploads never happened (not on the channel). 034 PUBLISHED 1 Jan (YT YBoz15f-eFI).
+- vidIQ: 10 credits (65 -> 55). Frames of 031/028/029 look alike; no engine change.

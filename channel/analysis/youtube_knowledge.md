@@ -146,3 +146,16 @@ Next topics to rotate: titles/thumbnails CTR (long video); what monetised facele
 Sources: https://www.yahoo.com/entertainment/tv/articles/youtube-says-secret-success-not-230830752.html ;
 https://meikuio.com/youtube-algorithm-2026/
 Next topics to rotate: titles/thumbnails CTR (long video); what monetised faceless channels did; Shorts hooks; retention editing.
+
+## 2027-01-02 - Shorts in YouTube search (evidence: YouTube help pages, partly via a third-party summary; our own traffic data)
+- YouTube Help "How YouTube search works" and "Search and discovery tips" (as summarised by CapsAI, 2026): search ranks a video on how
+  well its title, description and content match the query, plus engagement (do people click and watch). Tags play a minimal role.
+  Hashtags: up to 3 show above the title; more than 60 and YouTube ignores all of them.
+- YouTube Help "Performance FAQ" (read directly): reach depends on "topic interest" (how many people worldwide watch the topic) and
+  creators should "expect fluctuations in viewership during major holidays"; the system "doesn't favor any particular format".
+- Our data (27 Dec-2 Jan): 031 got 439 search views (54% engaged) vs 192 Shorts-feed views (26% engaged). A Short whose title is the
+  exact phrase people type during a seasonal peak can get most of its views from search, and search viewers stay longer.
+- For us: time how-to Shorts to search peaks (latest.md rule 18); exact phrase first in the title and first description line.
+Sources: https://capsai.co/blogs/how-to-optimize-youtube-shorts-for-seo-a-complete-guide ;
+https://support.google.com/youtube/answer/11914225?hl=en
+Next topics to rotate: titles/thumbnails CTR (long video); what monetised faceless channels did; Shorts hooks; retention editing (tutorial intros).

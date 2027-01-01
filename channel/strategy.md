@@ -163,3 +163,10 @@ compliance audit is approved (unaudited API uploads are locked to private, so it
 - Concept features (AI agents talking to each other, 029: 19% engaged) need one task the viewer can do today, or skip them.
 - The "hazy 1 s frame" was our 0.12 s cut flash; check clips at 1.3 s. No engine change.
 - Official (YouTube, Jun 2026): posting frequency has virtually no relationship with views; breaks are not punished.
+
+## Update 2027-01-02 (growth analysis: 4,536 views, 9 subscribers)
+- 031 Google Photos Recap 2026 (how to find it) = 636 views in 3 days, 439 from YouTube search: the best Short ever came from a
+  search moment, not from a new look. New latest.md rule 18: one Short a week targets a phrase people search this week
+  (calendar Jan-Feb inside). Rule 5 (Google limit) does not block a search-moment how-to.
+- Tutorials lose viewers in the first 20 s (L005 7.9%): new rule I, the answer in the first 20 s.
+- Pillars unchanged; DEMO Tue, Free AI Fix Thu, NEWS Wed/Fri, with one of them a search moment each week.
